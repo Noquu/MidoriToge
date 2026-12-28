@@ -22,7 +22,7 @@
 
 ### 峠 Der Bergpass
 
-Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall oder eine rote Bogenbrücke. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP.
+Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall oder eine rote Bogenbrücke. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP.
 
 | | |
 |:-:|:-:|
@@ -33,9 +33,11 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Ku
 | ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
 
+<p align="center"><img src="bilder/bande.jpg" alt="Drift dicht an der Leitplanke im Abendlicht" width="100%"></p>
+
 ### 東京 Tokio Traffic
 
-Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu.
+Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu.
 
 | | |
 |:-:|:-:|
@@ -85,7 +87,7 @@ Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du
 
 </details>
 
-Mit <kbd>C</kbd> setzt du dich ans Steuer. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei.
+Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit der Maus im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei.
 
 <p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz, Hände am Lenkrad" width="100%"></p>
 
@@ -97,7 +99,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto
-- **Technik:** Motor, Reifen, Lenkung und Karosserie in mehreren Stufen
+- **Technik:** Motor, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu das **Ansaug-Kit R26**, das saugt, pfeift und flattert
 
 ## Deine Garage
 
@@ -135,11 +137,12 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen.
 | <kbd>Leertaste</kbd> | Driften (halten) | A / Kreuz |
 | <kbd>W</kbd> | Vollgas halten, sonst gibt das Auto selbst Gas | RT / R2 |
 | <kbd>S</kbd> | Bremsen | LT / L2 |
-| <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
+| <kbd>V</kbd> oder <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
+| Maus | Im Fahrersitz umsehen | Rechter Stick |
 | <kbd>L</kbd> | Licht an und aus | |
 | <kbd>G</kbd> | Driftmodus in Tokio | |
 | <kbd>O</kbd> | Fotomodus | |
-| <kbd>V</kbd> | Crash in Zeitlupe | |
+| <kbd>V</kbd> nach dem Crash | Crash in Zeitlupe | |
 | <kbd>R</kbd> | Neu starten | |
 | <kbd>F</kbd> | Bilder pro Sekunde anzeigen | |
 | <kbd>F11</kbd> | Vollbild | |
