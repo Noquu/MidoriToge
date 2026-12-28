@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#berg-autobahn-parkhaus">Strecken</a> ·
-  <a href="#22-autos">Autos</a> ·
+  <a href="#14-autos">Autos</a> ·
   <a href="#tuning">Tuning</a> ·
   <a href="#deine-garage">Garage</a> ·
   <a href="#mit-freunden-cruisen">Freunde</a> ·
@@ -22,7 +22,7 @@
 
 ### 峠 Der Bergpass
 
-Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall oder eine rote Bogenbrücke. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP.
+Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall oder eine rote Bogenbrücke. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
 
 | | |
 |:-:|:-:|
@@ -32,6 +32,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Ku
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
 | ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
+
+<p align="center"><img src="bilder/donut.jpg" alt="Donut im eigenen Reifenrauch" width="100%"></p>
 
 <p align="center"><img src="bilder/bande.jpg" alt="Drift dicht an der Leitplanke im Abendlicht" width="100%"></p>
 
@@ -43,6 +45,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 |:-:|:-:|
 | ![Tokio bei Nacht mit beleuchtetem Zug](bilder/tokio.jpg) | ![Streifenwagen im Neonviertel](bilder/streifenwagen.jpg) |
 | **Züge** fahren über die Autobahn | **Reklamen** spiegeln sich auf dem nassen Asphalt |
+
+<p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, davor die Hängebrücke" width="100%"></p>
 
 <p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
 
@@ -57,15 +61,15 @@ Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>E</kbd> aus, lauf h
 | ![Drift neben der runden Rampe im Parkhaus](bilder/parkhaus-rampe.jpg) | ![Dach des Parkhauses bei Nacht mit Blick auf Tokio](bilder/parkhaus-dach.jpg) |
 | **Runde Rampen** zum Driften | **Das Dach** mit Blick über die Stadt |
 
-## 22 Autos
+## 14 Autos
 
 Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du dir, vom winzigen Pico über die vier Falken bis zum Oni GT. Und wer wirklich alles hat, driftet mit der **Müllabfuhr** den Berg hinunter.
 
-<p align="center"><img src="bilder/falken.jpg" alt="Die Falken in der Tuning-Werkstatt" width="100%"></p>
+<p align="center"><img src="bilder/oni-gt.jpg" alt="Roter Oni GT mit breitem Bodykit auf der Bergstraße" width="100%"></p>
 
 | | |
 |:-:|:-:|
-| ![Autohaus mit allen 22 Autos](bilder/autohaus.jpg) | ![Gomi Titan, die Müllabfuhr, in der Hafenhalle](bilder/hafenhalle.jpg) |
+| ![Autohaus mit allen 14 Autos](bilder/autohaus.jpg) | ![Gomi Titan, die Müllabfuhr, in der Hafenhalle](bilder/hafenhalle.jpg) |
 | Alle Autos auf einen Blick im **Autohaus** | **Gomi Titan** in der Hafenhalle |
 
 <details>
@@ -77,22 +81,14 @@ Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du
 | **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
 | **Pico** | Winziger Zweisitzer für die Stadt | 9.000 DP |
 | **Kuma GT 71** | Klassiker aus den Siebzigern | 20.000 DP |
-| **Mame R** | Kleiner Flitzer, dreht hoch | 25.000 DP |
-| **Sylph S15** | Drift-Coupé mit Turbo | 30.000 DP |
 | **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
-| **Yama Kombi** | Familienkombi mit Turbo | 42.000 DP |
 | **Falke C3** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
 | **Falke 88** | Kantige Rennlegende mit Backen | 55.000 DP |
-| **Kitsune V6** | Breites Coupé mit kurzem Heck | 60.000 DP |
 | **Rotary FD** | Runde Form, Wankelmotor | 65.000 DP |
 | **Hayate RS** | Rallye-Limousine mit großem Flügel | 72.000 DP |
 | **Falke V8** | Hochdreher-Coupé mit Achtzylinder | 80.000 DP |
-| **Taifun RZ** | Rundes Turbo-Coupé mit Reihensechser | 90.000 DP |
-| **Baron V8** | Breites Muskelcoupé mit Achtzylinder | 98.000 DP |
 | **Falke K2** | Kurzes Kraftpaket mit Biturbo | 105.000 DP |
 | **Raijin R34** | Kantiger Kraftprotz | 120.000 DP |
-| **Falke S8** | Viertürer mit großem Doppelgrill | 140.000 DP |
-| **Ryu GT** | Leichter Mittelmotor-Sportler | 170.000 DP |
 | **Oni GT** | Flacher Supersportler | 240.000 DP |
 | **Gomi Titan** | Müllabfuhr für alle, die schon alles haben | 500.000 DP |
 
@@ -151,7 +147,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen 
 | <kbd>S</kbd> | Bremsen, im Stand halten für rückwärts | LT / L2 |
 | <kbd>V</kbd> oder <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
 | Rechte Maustaste halten | Umsehen, im Fahrersitz und hinter dem Auto | Rechter Stick |
-| <kbd>Q</kbd> | Drehung um 360 Grad, gehalten für Donuts | |
+| <kbd>Q</kbd> | Drehung um 360 Grad, beim Lenken gehalten für Donuts | |
 | <kbd>E</kbd> | Beim Carmeet aus- und einsteigen | |
 | <kbd>L</kbd> | Licht an und aus | |
 | <kbd>G</kbd> | Driftmodus in Tokio | |

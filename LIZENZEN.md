@@ -130,7 +130,7 @@ SOFTWARE.
 ## Fahrzeugmodelle
 
 ```text
-Innenraum (Sitze und Lenkrad) in Raijin R34 und Falke C3
+Innenraum (Sitze und Lenkrad) in Oni GT, Raijin R34 und Falke C3
 Bearbeitung von "Car Concept" aus den glTF Sample Assets der Khronos Group
 https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
 Lizenz: Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
@@ -147,6 +147,12 @@ Bearbeitung von "BMW M3 E46 GTR" von Flamestroke
 https://sketchfab.com/3d-models/bmw-m3-e46-gtr-7a0e538dd533481da79a6dcc0fc05213
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Lackierung, Räder, Heckflügel, Embleme und Kennzeichen entfernt, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Oni GT" (modelle/oni.bin, modelle/oni-s.bin)
+Bearbeitung von "Fox`s Rocketbunny GT86" von Swiss_Fox
+https://sketchfab.com/3d-models/foxs-rocketbunny-gt86-815691bbc8cd459fb0fafea2d7a02df7
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Lackierung, Räder, Heckflügel, Auspuff, Embleme und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Unterboden ergänzt, Schatten eingebacken, vereinfachte Fassung ergänzt.
 ```
 
 ## Texturen und Himmel
