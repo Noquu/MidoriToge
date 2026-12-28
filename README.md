@@ -87,7 +87,7 @@ Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du
 
 </details>
 
-Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit der Maus im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei.
+Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei.
 
 <p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz, Hände am Lenkrad" width="100%"></p>
 
@@ -99,6 +99,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto
+- **Figur:** Helme, Kleidung und Farben für deinen Fahrer
 - **Technik:** Motor, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu das **Ansaug-Kit R26**, das saugt, pfeift und flattert
 
 ## Deine Garage
@@ -118,7 +119,7 @@ Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult
 
 ## Mit Freunden cruisen
 
-Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen oder in **Tokio Traffic** durch denselben Verkehr fahren. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
 
 <p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
 
@@ -136,9 +137,9 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen.
 | <kbd>A</kbd> <kbd>D</kbd> oder <kbd>←</kbd> <kbd>→</kbd> | Lenken | Linker Stick |
 | <kbd>Leertaste</kbd> | Driften (halten) | A / Kreuz |
 | <kbd>W</kbd> | Vollgas halten, sonst gibt das Auto selbst Gas | RT / R2 |
-| <kbd>S</kbd> | Bremsen | LT / L2 |
+| <kbd>S</kbd> | Bremsen, im Stand halten für rückwärts | LT / L2 |
 | <kbd>V</kbd> oder <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
-| Maus | Im Fahrersitz umsehen | Rechter Stick |
+| Rechte Maustaste halten | Umsehen, im Fahrersitz und hinter dem Auto | Rechter Stick |
 | <kbd>L</kbd> | Licht an und aus | |
 | <kbd>G</kbd> | Driftmodus in Tokio | |
 | <kbd>O</kbd> | Fotomodus | |

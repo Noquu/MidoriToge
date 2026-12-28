@@ -127,6 +127,28 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Fahrzeugmodelle
+
+```text
+Innenraum (Sitze und Lenkrad) in Raijin R34 und Falke C3
+Bearbeitung von "Car Concept" aus den glTF Sample Assets der Khronos Group
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Lizenz: Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Änderungen: nur Sitze und Lenkrad verwendet, Farben, Größe und Lage geändert.
+
+Fahrzeugmodell "Raijin R34" (modelle/raijin.bin, modelle/raijin-s.bin)
+Bearbeitung von "JDM Sport '99 - Low Poly model" von Daniel Zhabotinsky
+https://sketchfab.com/3d-models/jdm-sport-99-low-poly-model-6dd4ae19c454414d9eed2bc524515d78
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Räder, Spoiler, Embleme, Kennzeichen und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Falke C3" (modelle/falke.bin, modelle/falke-s.bin)
+Bearbeitung von "BMW M3 E46 GTR" von Flamestroke
+https://sketchfab.com/3d-models/bmw-m3-e46-gtr-7a0e538dd533481da79a6dcc0fc05213
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Lackierung, Räder, Heckflügel, Embleme und Kennzeichen entfernt, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+```
+
 ## Texturen und Himmel
 
 ```text
