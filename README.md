@@ -9,7 +9,7 @@
 **Midori Tōge** (緑峠, „grüner Bergpass“) ist ein Driftspiel für Windows. Die Straße führt endlos den Berg hinunter, durch Wälder, Dörfer und Torii. Wer quer fährt, sammelt **DP**, die DriftPoints. Damit kaufst du neue Autos, tunst sie und machst aus einem Holzschuppen eine Halle voller Neon. Wer in die Leitplanke fährt, sieht das seinem Auto auch an.
 
 <p align="center">
-  <a href="#zwei-strecken">Strecken</a> ·
+  <a href="#berg-autobahn-parkhaus">Strecken</a> ·
   <a href="#22-autos">Autos</a> ·
   <a href="#tuning">Tuning</a> ·
   <a href="#deine-garage">Garage</a> ·
@@ -18,7 +18,7 @@
   <a href="#updates">Updates</a>
 </p>
 
-## Zwei Strecken
+## Berg, Autobahn, Parkhaus
 
 ### 峠 Der Bergpass
 
@@ -45,6 +45,17 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **Züge** fahren über die Autobahn | **Reklamen** spiegeln sich auf dem nassen Asphalt |
 
 <p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
+
+### 駐車場 Carmeet
+
+Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>E</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Danach driftest du über die runden Rampen wieder hinunter.
+
+<p align="center"><img src="bilder/carmeet.jpg" alt="Spielfiguren vor einem getunten Auto im Parkhaus, daneben die Liste der Umbauten" width="100%"></p>
+
+| | |
+|:-:|:-:|
+| ![Drift neben der runden Rampe im Parkhaus](bilder/parkhaus-rampe.jpg) | ![Dach des Parkhauses bei Nacht mit Blick auf Tokio](bilder/parkhaus-dach.jpg) |
+| **Runde Rampen** zum Driften | **Das Dach** mit Blick über die Stadt |
 
 ## 22 Autos
 
@@ -119,7 +130,7 @@ Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult
 
 ## Mit Freunden cruisen
 
-Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen oder in **Tokio Traffic** durch denselben Verkehr fahren. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen oder in **Tokio Traffic** durch denselben Verkehr fahren oder euch beim **Carmeet** treffen. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
 
 <p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
 
@@ -140,6 +151,8 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen 
 | <kbd>S</kbd> | Bremsen, im Stand halten für rückwärts | LT / L2 |
 | <kbd>V</kbd> oder <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
 | Rechte Maustaste halten | Umsehen, im Fahrersitz und hinter dem Auto | Rechter Stick |
+| <kbd>Q</kbd> | Drehung um 360 Grad, gehalten für Donuts | |
+| <kbd>E</kbd> | Beim Carmeet aus- und einsteigen | |
 | <kbd>L</kbd> | Licht an und aus | |
 | <kbd>G</kbd> | Driftmodus in Tokio | |
 | <kbd>O</kbd> | Fotomodus | |
