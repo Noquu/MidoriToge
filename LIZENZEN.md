@@ -130,19 +130,19 @@ SOFTWARE.
 ## Fahrzeugmodelle
 
 ```text
-Innenraum (Sitze und Lenkrad) in Oni GT, Raijin R34, Falke C3 und Baron V8
+Innenraum (Sitze und Lenkrad) in Oni GT, Raijin, Falke und Baron V8
 Bearbeitung von "Car Concept" aus den glTF Sample Assets der Khronos Group
 https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
 Lizenz: Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
 Änderungen: nur Sitze und Lenkrad verwendet, Farben, Größe und Lage geändert.
 
-Fahrzeugmodell "Raijin R34" (modelle/raijin.bin, modelle/raijin-s.bin)
+Fahrzeugmodell "Raijin" (modelle/raijin.bin, modelle/raijin-s.bin)
 Bearbeitung von "JDM Sport '99 - Low Poly model" von Daniel Zhabotinsky
 https://sketchfab.com/3d-models/jdm-sport-99-low-poly-model-6dd4ae19c454414d9eed2bc524515d78
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Form, Leuchten und Grill verändert, Räder, Spoiler, Embleme, Kennzeichen und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
 
-Fahrzeugmodell "Falke C3" (modelle/falke.bin, modelle/falke-s.bin)
+Fahrzeugmodell "Falke" (modelle/falke.bin, modelle/falke-s.bin)
 Bearbeitung von "BMW M3 E46 GTR" von Flamestroke
 https://sketchfab.com/3d-models/bmw-m3-e46-gtr-7a0e538dd533481da79a6dcc0fc05213
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
@@ -160,7 +160,7 @@ https://sketchfab.com/3d-models/1967-ford-mustang-fastback-4096px2-02933292f4d64
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Form, Leuchten und Grill verändert, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Kennzeichen entfernt, Lampenbilder neu gezeichnet, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
 
-Fahrzeugmodell "Taifun RZ" (modelle/taifun.bin, modelle/taifun-s.bin)
+Fahrzeugmodell "Taifun Turbo" (modelle/taifun.bin, modelle/taifun-s.bin)
 Bearbeitung von "Toyota Supra MK IV (1994)" von Martin Trafas
 https://sketchfab.com/3d-models/toyota-supra-mk-iv-1994-eb9bb1eb41db431cb078088ae1ce45f8
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
@@ -184,7 +184,7 @@ https://sketchfab.com/3d-models/peugeot-106-rallye-30aac6cc818745878a5b5a0054264
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Karosserieform an Front, Haube und Kotflügeln verändert, Leuchten und Kühlergrill neu gestaltet, Flächen verfeinert, Emblemkerbe geschlossen, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
 
-Fahrzeugmodell "Falke S8" (modelle/falkes.bin, modelle/falkes-s.bin)
+Fahrzeugmodell "Falke Kaiser" (modelle/falkes.bin, modelle/falkes-s.bin)
 Bearbeitung von "BMW M3 (G80)" von Cherk
 https://sketchfab.com/3d-models/bmw-m3-g80-e7d8be35e2f34b7f84e0543fff7fda27
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
