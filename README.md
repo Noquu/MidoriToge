@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#berg-autobahn-parkhaus">Strecken</a> ·
-  <a href="#14-autos">Autos</a> ·
+  <a href="#autos">Autos</a> ·
   <a href="#tuning">Tuning</a> ·
   <a href="#deine-garage">Garage</a> ·
   <a href="#mit-freunden-cruisen">Freunde</a> ·
@@ -52,7 +52,7 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 ### 駐車場 Carmeet
 
-Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>E</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Danach driftest du über die runden Rampen wieder hinunter.
+Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>E</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen. Danach driftest du über die runden Rampen wieder hinunter.
 
 <p align="center"><img src="bilder/carmeet.jpg" alt="Spielfiguren vor einem getunten Auto im Parkhaus, daneben die Liste der Umbauten" width="100%"></p>
 
@@ -61,16 +61,18 @@ Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>E</kbd> aus, lauf h
 | ![Drift neben der runden Rampe im Parkhaus](bilder/parkhaus-rampe.jpg) | ![Dach des Parkhauses bei Nacht mit Blick auf Tokio](bilder/parkhaus-dach.jpg) |
 | **Runde Rampen** zum Driften | **Das Dach** mit Blick über die Stadt |
 
-## 14 Autos
+## Autos
 
-Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du dir, vom winzigen Pico über die vier Falken bis zum Oni GT. Und wer wirklich alles hat, driftet mit der **Müllabfuhr** den Berg hinunter.
+Du startest mit dem **Hachi 86** und dem **Kei Tora**. Fünf weitere Autos verdienst du dir, von der viertürigen Driftlimousine bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
+
+<p align="center"><img src="bilder/baron.jpg" alt="Baron V8 mit Fastback-Heck auf der Stadtautobahn in Tokio" width="100%"></p>
 
 <p align="center"><img src="bilder/oni-gt.jpg" alt="Roter Oni GT mit breitem Bodykit auf der Bergstraße" width="100%"></p>
 
 | | |
 |:-:|:-:|
-| ![Autohaus mit allen 14 Autos](bilder/autohaus.jpg) | ![Gomi Titan, die Müllabfuhr, in der Hafenhalle](bilder/hafenhalle.jpg) |
-| Alle Autos auf einen Blick im **Autohaus** | **Gomi Titan** in der Hafenhalle |
+| ![Autohaus mit allen Autos](bilder/autohaus.jpg) | ![Auswahl der ausgestellten Autos in der Garage](bilder/garage-auswahl.jpg) |
+| Alle Autos auf einen Blick im **Autohaus** | Du suchst aus, welche in der **Garage** stehen |
 
 <details>
 <summary><b>Alle Autos und Preise</b></summary>
@@ -79,18 +81,11 @@ Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du
 |:--|:--|--:|
 | **Hachi 86** | Leichtes Coupé, Heckantrieb | dabei |
 | **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
-| **Pico** | Winziger Zweisitzer für die Stadt | 9.000 DP |
-| **Kuma GT 71** | Klassiker aus den Siebzigern | 20.000 DP |
 | **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
 | **Falke C3** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
-| **Falke 88** | Kantige Rennlegende mit Backen | 55.000 DP |
-| **Rotary FD** | Runde Form, Wankelmotor | 65.000 DP |
-| **Hayate RS** | Rallye-Limousine mit großem Flügel | 72.000 DP |
-| **Falke V8** | Hochdreher-Coupé mit Achtzylinder | 80.000 DP |
-| **Falke K2** | Kurzes Kraftpaket mit Biturbo | 105.000 DP |
+| **Baron V8** | Fastback aus den Sechzigern mit Achtzylinder | 98.000 DP |
 | **Raijin R34** | Kantiger Kraftprotz | 120.000 DP |
 | **Oni GT** | Flacher Supersportler | 240.000 DP |
-| **Gomi Titan** | Müllabfuhr für alle, die schon alles haben | 500.000 DP |
 
 </details>
 

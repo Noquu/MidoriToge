@@ -130,7 +130,7 @@ SOFTWARE.
 ## Fahrzeugmodelle
 
 ```text
-Innenraum (Sitze und Lenkrad) in Oni GT, Raijin R34 und Falke C3
+Innenraum (Sitze und Lenkrad) in Oni GT, Raijin R34, Falke C3 und Baron V8
 Bearbeitung von "Car Concept" aus den glTF Sample Assets der Khronos Group
 https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
 Lizenz: Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
@@ -153,6 +153,12 @@ Bearbeitung von "Fox`s Rocketbunny GT86" von Swiss_Fox
 https://sketchfab.com/3d-models/foxs-rocketbunny-gt86-815691bbc8cd459fb0fafea2d7a02df7
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Lackierung, Räder, Heckflügel, Auspuff, Embleme und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Unterboden ergänzt, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Baron V8" (modelle/baron.bin, modelle/baron-s.bin)
+Bearbeitung von "1967 Ford Mustang Fastback - 4096px²" von Mark Peters
+https://sketchfab.com/3d-models/1967-ford-mustang-fastback-4096px2-02933292f4d64a52a9bec5923e24b0af
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Kennzeichen entfernt, Lampenbilder neu gezeichnet, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
 ```
 
 ## Texturen und Himmel
