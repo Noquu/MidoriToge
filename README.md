@@ -52,7 +52,7 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 ### 駐車場 Carmeet
 
-Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>E</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen. Danach driftest du über die runden Rampen wieder hinunter.
+Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen. Danach driftest du über die runden Rampen wieder hinunter.
 
 <p align="center"><img src="bilder/carmeet.jpg" alt="Spielfiguren vor einem getunten Auto im Parkhaus, daneben die Liste der Umbauten" width="100%"></p>
 
@@ -63,7 +63,7 @@ Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>E</kbd> aus, lauf h
 
 ## Autos
 
-Du startest mit dem **Hachi 86** und dem **Kei Tora**. Fünf weitere Autos verdienst du dir, von der viertürigen Driftlimousine bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
+Du startest mit dem **Hachi 86** und dem **Kei Tora**. Zehn weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
 
 <p align="center"><img src="bilder/baron.jpg" alt="Baron V8 mit Fastback-Heck auf der Stadtautobahn in Tokio" width="100%"></p>
 
@@ -71,8 +71,10 @@ Du startest mit dem **Hachi 86** und dem **Kei Tora**. Fünf weitere Autos verdi
 
 | | |
 |:-:|:-:|
-| ![Autohaus mit allen Autos](bilder/autohaus.jpg) | ![Auswahl der ausgestellten Autos in der Garage](bilder/garage-auswahl.jpg) |
-| Alle Autos auf einen Blick im **Autohaus** | Du suchst aus, welche in der **Garage** stehen |
+| ![Orangefarbener Taifun RZ in der Garage](bilder/taifun.jpg) | ![Orangefarbener Kitsune V6 in der Garage](bilder/kitsune.jpg) |
+| **Taifun RZ** | **Kitsune V6** |
+| ![Mintgrüner Mame R in der Garage](bilder/mame.jpg) | ![Auswahl der ausgestellten Autos in der Garage](bilder/garage-auswahl.jpg) |
+| **Mame R** | Du suchst aus, welche Autos in der **Garage** stehen |
 
 <details>
 <summary><b>Alle Autos und Preise</b></summary>
@@ -81,10 +83,15 @@ Du startest mit dem **Hachi 86** und dem **Kei Tora**. Fünf weitere Autos verdi
 |:--|:--|--:|
 | **Hachi 86** | Leichtes Coupé, Heckantrieb | dabei |
 | **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
+| **Mame R** | Kleiner Flitzer, dreht hoch | 25.000 DP |
 | **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
 | **Falke C3** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
+| **Kitsune V6** | Breites Coupé mit kurzem Heck | 60.000 DP |
+| **Taifun RZ** | Rundes Turbo-Coupé mit Reihensechser | 90.000 DP |
 | **Baron V8** | Fastback aus den Sechzigern mit Achtzylinder | 98.000 DP |
 | **Raijin R34** | Kantiger Kraftprotz | 120.000 DP |
+| **Falke S8** | Viertürer mit großem Doppelgrill | 140.000 DP |
+| **Ryu GT** | Leichter Mittelmotor-Sportler | 170.000 DP |
 | **Oni GT** | Flacher Supersportler | 240.000 DP |
 
 </details>
@@ -100,9 +107,9 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Karosserie:** 11 Bodykits, 12 Spoiler, Motorhauben mit Lufthutze, Schlitzen oder aus Carbon
 - **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle
-- **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto
+- **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
 - **Figur:** Helme, Kleidung und Farben für deinen Fahrer
-- **Technik:** Motor, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu das **Ansaug-Kit R26**, das saugt, pfeift und flattert
+- **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu das **Ansaug-Kit R26**, das saugt, pfeift und flattert
 
 ## Deine Garage
 
@@ -143,7 +150,8 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen 
 | <kbd>V</kbd> oder <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
 | Rechte Maustaste halten | Umsehen, im Fahrersitz und hinter dem Auto | Rechter Stick |
 | <kbd>Q</kbd> | Drehung um 360 Grad, beim Lenken gehalten für Donuts | |
-| <kbd>E</kbd> | Beim Carmeet aus- und einsteigen | |
+| <kbd>E</kbd> | Lichthupe, der Verkehr weicht aus | Linken Stick drücken |
+| <kbd>C</kbd> beim Carmeet | Aus- und einsteigen | |
 | <kbd>L</kbd> | Licht an und aus | |
 | <kbd>G</kbd> | Driftmodus in Tokio | |
 | <kbd>O</kbd> | Fotomodus | |

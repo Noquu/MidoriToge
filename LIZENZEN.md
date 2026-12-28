@@ -140,7 +140,7 @@ Fahrzeugmodell "Raijin R34" (modelle/raijin.bin, modelle/raijin-s.bin)
 Bearbeitung von "JDM Sport '99 - Low Poly model" von Daniel Zhabotinsky
 https://sketchfab.com/3d-models/jdm-sport-99-low-poly-model-6dd4ae19c454414d9eed2bc524515d78
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-Änderungen: Räder, Spoiler, Embleme, Kennzeichen und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+Änderungen: Form, Leuchten und Grill verändert, Räder, Spoiler, Embleme, Kennzeichen und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
 
 Fahrzeugmodell "Falke C3" (modelle/falke.bin, modelle/falke-s.bin)
 Bearbeitung von "BMW M3 E46 GTR" von Flamestroke
@@ -152,13 +152,43 @@ Fahrzeugmodell "Oni GT" (modelle/oni.bin, modelle/oni-s.bin)
 Bearbeitung von "Fox`s Rocketbunny GT86" von Swiss_Fox
 https://sketchfab.com/3d-models/foxs-rocketbunny-gt86-815691bbc8cd459fb0fafea2d7a02df7
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-Änderungen: Lackierung, Räder, Heckflügel, Auspuff, Embleme und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Unterboden ergänzt, Schatten eingebacken, vereinfachte Fassung ergänzt.
+Änderungen: Form, Leuchten und Grill verändert, Lackierung, Räder, Heckflügel, Auspuff, Embleme und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Unterboden ergänzt, Schatten eingebacken, vereinfachte Fassung ergänzt.
 
 Fahrzeugmodell "Baron V8" (modelle/baron.bin, modelle/baron-s.bin)
 Bearbeitung von "1967 Ford Mustang Fastback - 4096px²" von Mark Peters
 https://sketchfab.com/3d-models/1967-ford-mustang-fastback-4096px2-02933292f4d64a52a9bec5923e24b0af
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-Änderungen: Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Kennzeichen entfernt, Lampenbilder neu gezeichnet, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+Änderungen: Form, Leuchten und Grill verändert, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Kennzeichen entfernt, Lampenbilder neu gezeichnet, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Taifun RZ" (modelle/taifun.bin, modelle/taifun-s.bin)
+Bearbeitung von "Toyota Supra MK IV (1994)" von Martin Trafas
+https://sketchfab.com/3d-models/toyota-supra-mk-iv-1994-eb9bb1eb41db431cb078088ae1ce45f8
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Haube, Kotflügeln und Heck verändert, Leuchten und Kühlergrill neu gestaltet, Lackierung, Räder, Heckflügel, Auspuff, Embleme und Schriftzüge entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Ryu GT" (modelle/ryu.bin, modelle/ryu-s.bin)
+Bearbeitung von "Honda NSX 1990" von Lexyc16
+https://sketchfab.com/3d-models/honda-nsx-1990-1cc15628a00a4739a6b6c01128927c8d
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front und Kotflügeln verändert, Leuchten und Kühlergrill neu gestaltet, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Kitsune V6" (modelle/kitsune.bin, modelle/kitsune-s.bin)
+Bearbeitung von "Nissan 350Z" von Blue3D (Blueberry12)
+https://sketchfab.com/3d-models/nissan-350z-0b6b898a28364c389b0ac82e9b476f1a
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Haube, Kotflügeln und Heck verändert, Leuchten und Kühlergrill neu gestaltet, Flächen verfeinert, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Mame R" (modelle/mame.bin, modelle/mame-s.bin)
+Bearbeitung von "Peugeot 106 Rallye" von Ricy (ngon_3d)
+https://sketchfab.com/3d-models/peugeot-106-rallye-30aac6cc818745878a5b5a0054264c5b
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Haube und Kotflügeln verändert, Leuchten und Kühlergrill neu gestaltet, Flächen verfeinert, Emblemkerbe geschlossen, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Falke S8" (modelle/falkes.bin, modelle/falkes-s.bin)
+Bearbeitung von "BMW M3 (G80)" von Cherk
+https://sketchfab.com/3d-models/bmw-m3-g80-e7d8be35e2f34b7f84e0543fff7fda27
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Haube und Heck verändert, Kühlergrill durch einen eigenen aus einem Stück ersetzt, Leuchten neu gestaltet, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
 ```
 
 ## Texturen und Himmel
