@@ -1,0 +1,198 @@
+# Lizenzen und Dank
+
+Midori Tōge benutzt Arbeiten anderer. Danke an alle! Die vollständigen Lizenztexte liegen dem Spiel bei.
+
+## Musik
+
+```text
+Lobby-Musik in Midori Toge
+Alle Songs: Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/
+Geändert: als MP3 umgewandelt, leise Anfänge und Stille am Ende gekürzt, Lautstärke angeglichen. Lizenzangaben gelesen am 27.12.2026.
+Royalty Free Music by https://www.free-stock-music.com
+
+- tonight by Rexlambo | https://soundcloud.com/rexlambo
+  https://www.free-stock-music.com/rexlambo-tonight.html
+- With You by LiQWYD | https://www.liqwydmusic.com
+  https://www.free-stock-music.com/liqwyd-with-you.html
+- Emotional And Epic Future Bass | FEARS by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-emotional-and-epic-future-bass-fears.html
+- Ocean by Potatofries, MAITTRE, Sara Olsen | https://www.youtube.com/c/maittreofficial
+  https://www.free-stock-music.com/potatofries-maittre-sara-olsen-ocean.html
+- Vivid by Punch Deck | https://soundcloud.com/punch-deck
+  https://www.free-stock-music.com/punch-deck-vivid.html
+- Horizon by Punch Deck | https://soundcloud.com/punch-deck
+  https://www.free-stock-music.com/punch-deck-horizon.html
+- Close by Punch Deck | https://soundcloud.com/punch-deck
+  https://www.free-stock-music.com/punch-deck-close.html
+- Elektro Schock by Alwin Brauns | https://soundcloud.com/alwinmusik
+  https://www.free-stock-music.com/alwin-brauns-elektro-schock.html
+- Can’t Stop Me by BatchBug | https://soundcloud.com/batchbug
+  https://www.free-stock-music.com/batchbug-cant-stop-me.html
+- Burn Up by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-burn-up.html
+```
+
+## Geräusche
+
+```text
+Aufnahmen im Ordner klang/ (für Midori Toge geschnitten, gefiltert und als Schleife gebaut). Alle CC0 1.0 (gemeinfrei), Nennung freiwillig.
+
+regen-aussen: "Rain and Thunder Ambience Tübingen", Sheyvan, https://freesound.org/s/369547/
+regen-kabine: "Rain from Half Open Window 2", RutgerMuller, https://freesound.org/s/158689/
+wald-tag: "Forest quiet atmosphere with some birds", felix.blume, https://freesound.org/s/414098/
+wald-nacht: "Crickets (close recording)", felix.blume, https://freesound.org/s/476672/
+vogel-uguisu: "Japanese bush warbler (uguisu) in a city ambiance", warukunai, https://freesound.org/s/524526/
+vogel-kraehe: "Crow Call", qubodup, https://freesound.org/s/813114/ und "042616 ravens in Sapporo", pflanigan, https://freesound.org/s/390250/
+reifen-a, -b, -c: "palenie_opon", monosfera, https://freesound.org/s/628044/ und "Chrysler LHS tire squeal 04", audible-edge, https://freesound.org/s/71739/
+reifen-kurz: "Chrysler LHS tire squeal 01" und "03", audible-edge, https://freesound.org/s/71736/ und /s/71738/, "Car peels off", therisingorder, https://freesound.org/s/271337/
+aufprall-gross: "Car Crash", squareal, https://freesound.org/s/237375/
+aufprall-metall, leitplanke: "Impact on metal", JoMungus, https://freesound.org/s/726486/
+glas: "Car Crash (with Glass)", magnuswaker, https://freesound.org/s/592388/
+aufprall-dumpf: "Metal Impact Sounds", BMacZero, https://opengameart.org/content/metal-impact-sounds
+auspuff: "Car Antilag (No cleanup, 32float)", modusmogulus, https://freesound.org/s/797835/
+schalten: "Some sounds", Ziph, https://opengameart.org/content/some-sounds-0
+turbo-klein: "release_air_pffft", reg7783, https://freesound.org/s/131302/
+turbo-gross: "air_brakes_loud_fade_out", rabbydaw, https://freesound.org/s/504865/
+turbo-flattern: "Car drives past 4", EwanPenman11, https://freesound.org/s/659559/
+
+Bezogen über github.com/funcoder/omarchy-ambient, github.com/DeveloperDoodles/slipstreet und github.com/tamasLiptak/driftline, die diese Aufnahmen als CC0 führen.
+```
+
+## Reifen
+
+```text
+Reifenquietschen (für Midori Toge in kurze Stücke zerlegt und neu zusammengesetzt). Alle Aufnahmen CC0 1.0 (gemeinfrei), Nennung freiwillig. Ersetzt die Einträge reifen-a, -b, -c und reifen-kurz in LIZENZEN.txt.
+
+reifen-singen: "Chrysler LHS tire squeal 04", audible-edge, https://freesound.org/s/71739/, "Chrysler LHS tire squeal 01" und "03", audible-edge, https://freesound.org/s/71736/ und /s/71738/, "Car peels off", therisingorder, https://freesound.org/s/271337/, "car park skiding corner", martian, https://freesound.org/s/178889/
+reifen-schrei: "palenie_opon", monosfera, https://freesound.org/s/628044/ und "car park skiding corner", martian, https://freesound.org/s/178889/
+reifen-reiben: "car park skiding corner", martian, https://freesound.org/s/178889/
+
+Bezogen über github.com/DeveloperDoodles/slipstreet, github.com/tamasLiptak/driftline und github.com/KevinVG207/GodotUmaKart.
+```
+
+## Regen und Scheibenwischer
+
+```text
+Regenschichten und Scheibenwischer (für Midori Toge geschnitten, gefiltert und als Schleife gebaut). Alle Aufnahmen CC0 1.0 (gemeinfrei), Nennung freiwillig.
+
+regen-dach: "Rain on the roof of car inside 5", Cinetony, https://freesound.org/people/Cinetony/sounds/672703/
+regen-scheibe: "08-24-rain-car-windscreen", DanielHren, https://freesound.org/people/DanielHren/sounds/750219/ und "Light Rain inside a car, driver seat", leocb, https://freesound.org/people/leocb/sounds/849916/
+regen-gischt: "car_rain_02", nsdhhdw, https://freesound.org/people/nsdhhdw/sounds/838716/
+wischer: "Car wipers.wav", devy32, https://freesound.org/s/439248/ und "auto int wipers until dry raw squeak windshield end", kyles, https://freesound.org/s/637171/
+
+Bezogen über github.com/JodusNodus/rerbr, github.com/LuminaBench/lumina-sfx und github.com/rhythmerc/open-ac, die diese Aufnahmen als CC0 führen.
+Die Wischerstücke sind von open-ac geschnitten (tools/wiper_clips.py, MIT License, Copyright (c) 2026 the open-ac contributors):
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Motorklang (Glasspack)
+
+```text
+MIT License
+
+Copyright (c) 2026 Nathan Spady
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Texturen und Himmel
+
+```text
+Bildmaterial im Ordner tex/ (für Midori Toge zugeschnitten, gemischt und verkleinert)
+
+ambientCG (Lennart Demes), CC0 1.0: LeafSet019, LeafSet024, LeafSet027, Foliage001, Foliage006, Grass004, Asphalt024B
+https://ambientcg.com
+
+Poly Haven, CC0 1.0: forest_leaves_02, rock_wall_02, concrete_layers_02, kloppenheim_06, belfast_sunset, kloppenheim_07, kloofendal_48d_partly_cloudy
+https://polyhaven.com
+
+Rindentextur aus EZ-Tree (dgreenheck), MIT-Lizenz:
+
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## three.js
+
+```text
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+## Schriften
+
+Dela Gothic One, Zen Kaku Gothic New und Inter, alle unter der SIL Open Font License 1.1 (https://openfontlicense.org).
+
+## Programm
+
+Electron (MIT) mit Chromium. Deren Lizenzen liegen im Programmordner.

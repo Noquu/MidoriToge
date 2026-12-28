@@ -1,1 +1,136 @@
-# MidoriToge
+<p align="center"><img src="bilder/titel.jpg" alt="Midori Tōge: Eine Passstraße in Japan, endlos bergab. Du driftest, bis es kracht." width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNoquu%2FMidoriToge%2Fmain%2Fupdate%2Fupdate.json&query=%24.version&label=Version&color=c3241c&style=for-the-badge" alt="Aktuelle Spielversion">
+  <img src="https://img.shields.io/badge/Windows-10%20und%2011-1d6b45?style=for-the-badge" alt="Windows 10 und 11">
+  <img src="https://img.shields.io/badge/Controller-Xbox%20und%20PlayStation-17191b?style=for-the-badge" alt="Controller von Xbox und PlayStation">
+</p>
+
+**Midori Tōge** (緑峠, „grüner Bergpass“) ist ein Driftspiel für Windows. Die Straße führt endlos den Berg hinunter, durch Wälder, Dörfer und Torii. Wer quer fährt, sammelt **DP**, die DriftPoints. Damit kaufst du neue Autos, tunst sie und machst aus einem Holzschuppen eine Halle voller Neon. Wer in die Leitplanke fährt, sieht das seinem Auto auch an.
+
+<p align="center">
+  <a href="#zwei-strecken">Strecken</a> ·
+  <a href="#zehn-autos">Autos</a> ·
+  <a href="#tuning">Tuning</a> ·
+  <a href="#deine-garage">Garage</a> ·
+  <a href="#mit-freunden-cruisen">Freunde</a> ·
+  <a href="#steuerung">Steuerung</a> ·
+  <a href="#updates">Updates</a>
+</p>
+
+## Zwei Strecken
+
+### 峠 Der Bergpass
+
+Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall oder eine rote Bogenbrücke. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP.
+
+| | |
+|:-:|:-:|
+| ![Bambuswald mit rotem Torii](bilder/bambuswald.jpg) | ![Wasserfall neben der Straße im Herbst](bilder/wasserfall.jpg) |
+| **Bambuswald** mit Torii | **Wasserfälle** stürzen neben der Straße herab |
+| ![Lampions über der Straße vor der roten Brücke](bilder/lampions.jpg) | ![Verschneiter Berg im Winter](bilder/winter.jpg) |
+| **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
+| ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
+| **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
+
+### 東京 Tokio Traffic
+
+Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu.
+
+| | |
+|:-:|:-:|
+| ![Tokio bei Nacht mit beleuchtetem Zug](bilder/tokio.jpg) | ![Streifenwagen im Neonviertel](bilder/streifenwagen.jpg) |
+| **Züge** fahren über die Autobahn | **Reklamen** spiegeln sich auf dem nassen Asphalt |
+
+<p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
+
+## Zehn Autos
+
+Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du dir. Jedes Auto hat seine eigene Form, seinen eigenen Innenraum und seinen eigenen Motorklang.
+
+<p align="center"><img src="bilder/autos.jpg" alt="Alle zehn Autos von vorn und hinten" width="80%"></p>
+
+| Auto | Was es ist | Preis |
+|:--|:--|--:|
+| **Hachi 86** | Leichtes Coupé, Heckantrieb | dabei |
+| **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
+| **Kuma GT 71** | Klassiker aus den Siebzigern | 20.000 DP |
+| **Sylph S15** | Drift-Coupé mit Turbo | 30.000 DP |
+| **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
+| **Falke C3** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
+| **Rotary FD** | Runde Form, Wankelmotor | 65.000 DP |
+| **Taifun RZ** | Rundes Turbo-Coupé mit Reihensechser | 90.000 DP |
+| **Raijin R34** | Kantiger Kraftprotz | 120.000 DP |
+| **Oni GT** | Flacher Supersportler | 240.000 DP |
+
+Mit <kbd>C</kbd> setzt du dich ans Steuer. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei.
+
+<p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz, Hände am Lenkrad" width="100%"></p>
+
+## Tuning
+
+Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
+
+- **Karosserie:** 11 Bodykits, 12 Spoiler, Motorhauben mit Lufthutze, Schlitzen oder aus Carbon
+- **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
+- **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle
+- **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto
+- **Technik:** Motor, Reifen, Lenkung und Karosserie in mehreren Stufen
+
+## Deine Garage
+
+Fünf Garagen, vom Hinterhof-Schuppen für drei Autos bis zur Hafenhalle aus Seecontainern für zehn. Dazu über 30 Deko-Stücke, vom Reifenstapel über Koi-Aquarium und Jukebox bis zur Samurai-Rüstung, und Hallenlicht in mehreren Farben.
+
+| | |
+|:-:|:-:|
+| ![Garage bei Nacht mit spiegelndem Boden](bilder/garage.jpg) | ![Auswahl der Hallenlichter in der Garage](bilder/tuning.jpg) |
+| Der Boden spiegelt den ganzen Raum | **Hallenlicht** nach deinem Geschmack |
+
+## Crash!
+
+Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult, Scheiben reißen, Teile fliegen ab. Danach läuft der Einschlag auf Wunsch noch einmal in **Zeitlupe** aus drei Kameras. Und wenn eine Fahrt besonders schön war, hältst du sie im **Fotomodus** fest.
+
+<p align="center"><img src="bilder/crash.jpg" alt="Zerstörte Fahrzeugfront nach einem Crash" width="100%"></p>
+
+## Mit Freunden cruisen
+
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust.
+
+<p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
+
+## Und außerdem
+
+- **Tag, Nacht, Sonnenuntergang, Regen:** einstellbar oder bei jeder Fahrt anders
+- **Grafik, die sich anpasst:** automatisch passend zum PC oder über stufenlose Regler ganz nach dir
+- **Sound:** Turbos pfeifen, Reifen singen, am Tag zirpen Zikaden und nachts Grillen
+- **Zehn EDM-Songs** für Garage und Menüs
+
+## Steuerung
+
+| Taste | | Controller |
+|:-:|:--|:-:|
+| <kbd>A</kbd> <kbd>D</kbd> oder <kbd>←</kbd> <kbd>→</kbd> | Lenken | Linker Stick |
+| <kbd>Leertaste</kbd> | Driften (halten) | A / Kreuz |
+| <kbd>W</kbd> | Vollgas halten, sonst gibt das Auto selbst Gas | RT / R2 |
+| <kbd>S</kbd> | Bremsen | LT / L2 |
+| <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
+| <kbd>L</kbd> | Licht an und aus | |
+| <kbd>G</kbd> | Driftmodus in Tokio | |
+| <kbd>O</kbd> | Fotomodus | |
+| <kbd>V</kbd> | Crash in Zeitlupe | |
+| <kbd>R</kbd> | Neu starten | |
+| <kbd>F</kbd> | Bilder pro Sekunde anzeigen | |
+| <kbd>F11</kbd> | Vollbild | |
+| <kbd>Esc</kbd> | Pause | Start / Options |
+
+## Updates
+
+Der Launcher sucht bei jedem Start hier nach einer neuen Version, lädt nur, was sich geändert hat, und prüft jede Datei. Dein Spielstand bleibt dabei erhalten. Startet eine neue Version nicht, springt er von selbst auf die letzte gute zurück.
+
+Einen öffentlichen Download gibt es noch nicht. Er kommt, sobald das Spiel fertig ist.
+
+## Rechte
+
+© 2026 Noquu. Alle Rechte vorbehalten. In diesem Repo liegen nur die verschlüsselten Spieldateien für den Launcher, kein Quellcode. Spiel, Bilder und Dateien dürfen nicht kopiert, verändert oder weiterverbreitet werden.
+
+Musik, Geräusche, Schriften und Bibliotheken anderer stehen unter ihren eigenen Lizenzen, siehe [LIZENZEN.md](LIZENZEN.md).
