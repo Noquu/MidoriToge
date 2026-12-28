@@ -22,7 +22,7 @@
 
 ### 峠 Der Bergpass
 
-Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall oder eine rote Bogenbrücke. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
+Keine Runde gleicht der anderen, der Berg hört nie auf. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall oder eine rote Bogenbrücke. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
 
 | | |
 |:-:|:-:|
@@ -61,9 +61,15 @@ Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>C</kbd> aus, lauf h
 | ![Drift neben der runden Rampe im Parkhaus](bilder/parkhaus-rampe.jpg) | ![Dach des Parkhauses bei Nacht mit Blick auf Tokio](bilder/parkhaus-dach.jpg) |
 | **Runde Rampen** zum Driften | **Das Dach** mit Blick über die Stadt |
 
+### 映画 Kinomodus
+
+Zurücklehnen und zuschauen: Das Auto driftet von allein den Berg hinunter, du schaust dich um und sammelst dabei 30.000 DP pro Stunde, auch wenn das Fenster minimiert ist.
+
+<p align="center"><img src="bilder/kinomodus.jpg" alt="Raijin im Drift bei Sonnenuntergang, Herbstlaub wirbelt auf" width="100%"></p>
+
 ## Autos
 
-Du startest mit dem **Hachi 86** und dem **Kei Tora**. Zehn weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
+Du startest mit dem **Hachi** und dem **Kei Tora**. Zehn weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
 
 <p align="center"><img src="bilder/baron.jpg" alt="Baron V8 mit Fastback-Heck auf der Stadtautobahn in Tokio" width="100%"></p>
 
@@ -71,26 +77,26 @@ Du startest mit dem **Hachi 86** und dem **Kei Tora**. Zehn weitere Autos verdie
 
 | | |
 |:-:|:-:|
-| ![Orangefarbener Taifun RZ in der Garage](bilder/taifun.jpg) | ![Orangefarbener Kitsune V6 in der Garage](bilder/kitsune.jpg) |
-| **Taifun RZ** | **Kitsune V6** |
-| ![Mintgrüner Mame R in der Garage](bilder/mame.jpg) | ![Auswahl der ausgestellten Autos in der Garage](bilder/garage-auswahl.jpg) |
-| **Mame R** | Du suchst aus, welche Autos in der **Garage** stehen |
+| ![Orangefarbener Taifun Turbo in der Garage](bilder/taifun.jpg) | ![Orangefarbener Kitsune V6 in der Garage](bilder/kitsune.jpg) |
+| **Taifun Turbo** | **Kitsune V6** |
+| ![Mintgrüner Mame R in der Garage](bilder/mame.jpg) | ![Verschneiter Falke am Straßenrand](bilder/schnee.jpg) |
+| **Mame R** | Auf der höchsten Grafikstufe bleibt **Schnee** auf dem Auto liegen |
 
 <details>
 <summary><b>Alle Autos und Preise</b></summary>
 
 | Auto | Was es ist | Preis |
 |:--|:--|--:|
-| **Hachi 86** | Leichtes Coupé, Heckantrieb | dabei |
+| **Hachi** | Leichtes Coupé, Heckantrieb | dabei |
 | **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
 | **Mame R** | Kleiner Flitzer, dreht hoch | 25.000 DP |
 | **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
-| **Falke C3** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
+| **Falke** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
 | **Kitsune V6** | Breites Coupé mit kurzem Heck | 60.000 DP |
-| **Taifun RZ** | Rundes Turbo-Coupé mit Reihensechser | 90.000 DP |
+| **Taifun Turbo** | Rundes Turbo-Coupé mit Reihensechser | 90.000 DP |
 | **Baron V8** | Fastback aus den Sechzigern mit Achtzylinder | 98.000 DP |
-| **Raijin R34** | Kantiger Kraftprotz | 120.000 DP |
-| **Falke S8** | Viertürer mit großem Doppelgrill | 140.000 DP |
+| **Raijin** | Kantiger Kraftprotz | 120.000 DP |
+| **Falke Kaiser** | Viertürige Sportlimousine mit Biturbo | 140.000 DP |
 | **Ryu GT** | Leichter Mittelmotor-Sportler | 170.000 DP |
 | **Oni GT** | Flacher Supersportler | 240.000 DP |
 
@@ -106,10 +112,12 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 
 - **Karosserie:** 11 Bodykits, 12 Spoiler, Motorhauben mit Lufthutze, Schlitzen oder aus Carbon
 - **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
-- **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle
+- **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
 - **Figur:** Helme, Kleidung und Farben für deinen Fahrer
-- **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu das **Ansaug-Kit R26**, das saugt, pfeift und flattert
+- **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu das **Ansaug-Kit**, das saugt, pfeift und flattert
+
+<p align="center"><img src="bilder/drift-designs.jpg" alt="Sechs Autos mit Drift-Designs in verschiedenen Farben" width="100%"></p>
 
 ## Deine Garage
 
