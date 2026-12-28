@@ -118,7 +118,7 @@ Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult
 
 ## Mit Freunden cruisen
 
-Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust.
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
 
 <p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
 
@@ -150,7 +150,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen.
 
 ## Updates
 
-Der Launcher sucht bei jedem Start hier nach einer neuen Version, lädt nur, was sich geändert hat, und prüft jede Datei. Gibt es ein Update, lädst du es, bevor es losgeht. Dein Spielstand bleibt dabei erhalten. Startet eine neue Version nicht, springt er von selbst auf die letzte gute zurück.
+Der Launcher sucht bei jedem Start hier nach einer neuen Version, lädt nur, was sich geändert hat, und prüft jede Datei. Gibt es ein Update, lädst du es, bevor es losgeht. Dein Spielstand bleibt dabei erhalten. Startet eine neue Version nicht, springt er von selbst auf die letzte gute zurück. Auch der Launcher selbst hält sich so aktuell.
 
 Einen öffentlichen Download gibt es noch nicht. Er kommt, sobald das Spiel fertig ist.
 
