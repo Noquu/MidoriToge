@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#zwei-strecken">Strecken</a> ·
-  <a href="#zehn-autos">Autos</a> ·
+  <a href="#22-autos">Autos</a> ·
   <a href="#tuning">Tuning</a> ·
   <a href="#deine-garage">Garage</a> ·
   <a href="#mit-freunden-cruisen">Freunde</a> ·
@@ -44,24 +44,46 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
 
-## Zehn Autos
+## 22 Autos
 
-Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du dir. Jedes Auto hat seine eigene Form, seinen eigenen Innenraum und seinen eigenen Motorklang.
+Du startest mit dem **Hachi 86** und dem **Kei Tora**. Alle anderen verdienst du dir, vom winzigen Pico über die vier Falken bis zum Oni GT. Und wer wirklich alles hat, driftet mit der **Müllabfuhr** den Berg hinunter.
 
-<p align="center"><img src="bilder/autos.jpg" alt="Alle zehn Autos von vorn und hinten" width="80%"></p>
+<p align="center"><img src="bilder/falken.jpg" alt="Die Falken in der Tuning-Werkstatt" width="100%"></p>
+
+| | |
+|:-:|:-:|
+| ![Autohaus mit allen 22 Autos](bilder/autohaus.jpg) | ![Gomi Titan, die Müllabfuhr, in der Hafenhalle](bilder/hafenhalle.jpg) |
+| Alle Autos auf einen Blick im **Autohaus** | **Gomi Titan** in der Hafenhalle |
+
+<details>
+<summary><b>Alle Autos und Preise</b></summary>
 
 | Auto | Was es ist | Preis |
 |:--|:--|--:|
 | **Hachi 86** | Leichtes Coupé, Heckantrieb | dabei |
 | **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
+| **Pico** | Winziger Zweisitzer für die Stadt | 9.000 DP |
 | **Kuma GT 71** | Klassiker aus den Siebzigern | 20.000 DP |
+| **Mame R** | Kleiner Flitzer, dreht hoch | 25.000 DP |
 | **Sylph S15** | Drift-Coupé mit Turbo | 30.000 DP |
 | **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
+| **Yama Kombi** | Familienkombi mit Turbo | 42.000 DP |
 | **Falke C3** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
+| **Falke 88** | Kantige Rennlegende mit Backen | 55.000 DP |
+| **Kitsune V6** | Breites Coupé mit kurzem Heck | 60.000 DP |
 | **Rotary FD** | Runde Form, Wankelmotor | 65.000 DP |
+| **Hayate RS** | Rallye-Limousine mit großem Flügel | 72.000 DP |
+| **Falke V8** | Hochdreher-Coupé mit Achtzylinder | 80.000 DP |
 | **Taifun RZ** | Rundes Turbo-Coupé mit Reihensechser | 90.000 DP |
+| **Baron V8** | Breites Muskelcoupé mit Achtzylinder | 98.000 DP |
+| **Falke K2** | Kurzes Kraftpaket mit Biturbo | 105.000 DP |
 | **Raijin R34** | Kantiger Kraftprotz | 120.000 DP |
+| **Falke S8** | Viertürer mit großem Doppelgrill | 140.000 DP |
+| **Ryu GT** | Leichter Mittelmotor-Sportler | 170.000 DP |
 | **Oni GT** | Flacher Supersportler | 240.000 DP |
+| **Gomi Titan** | Müllabfuhr für alle, die schon alles haben | 500.000 DP |
+
+</details>
 
 Mit <kbd>C</kbd> setzt du dich ans Steuer. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei.
 
@@ -125,7 +147,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen.
 
 ## Updates
 
-Der Launcher sucht bei jedem Start hier nach einer neuen Version, lädt nur, was sich geändert hat, und prüft jede Datei. Dein Spielstand bleibt dabei erhalten. Startet eine neue Version nicht, springt er von selbst auf die letzte gute zurück.
+Der Launcher sucht bei jedem Start hier nach einer neuen Version, lädt nur, was sich geändert hat, und prüft jede Datei. Gibt es ein Update, lädst du es, bevor es losgeht. Dein Spielstand bleibt dabei erhalten. Startet eine neue Version nicht, springt er von selbst auf die letzte gute zurück.
 
 Einen öffentlichen Download gibt es noch nicht. Er kommt, sobald das Spiel fertig ist.
 
