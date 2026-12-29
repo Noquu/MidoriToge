@@ -9,7 +9,7 @@
 **Midori Tōge** (緑峠, „grüner Bergpass“) ist ein Driftspiel für Windows. Die Straße führt endlos den Berg hinunter, durch Wälder, Dörfer und Torii. Wer quer fährt, sammelt **DP**, die DriftPoints. Damit kaufst du neue Autos, tunst sie und machst aus einem Holzschuppen eine Halle voller Neon. Wer in die Leitplanke fährt, sieht das seinem Auto auch an.
 
 <p align="center">
-  <a href="#berg-autobahn-parkhaus">Strecken</a> ·
+  <a href="#berg-autobahn-parkhaus-hafen">Strecken</a> ·
   <a href="#autos">Autos</a> ·
   <a href="#tuning">Tuning</a> ·
   <a href="#deine-garage">Garage</a> ·
@@ -18,7 +18,7 @@
   <a href="#updates">Updates</a>
 </p>
 
-## Berg, Autobahn, Parkhaus
+## Berg, Autobahn, Parkhaus, Hafen
 
 ### 峠 Der Bergpass
 
@@ -91,6 +91,14 @@ Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten. Steig mit <kbd>C</k
 |:-:|:-:|
 | ![Fahrt über die runde Rampe des Parkhauses, dahinter Tokio bei Nacht](bilder/parkhaus-rampe.jpg) | ![Dach des Parkhauses bei Nacht mit Blick auf Tokio](bilder/parkhaus-dach.jpg) |
 | **Runde Rampen** zum Driften | **Das Dach** mit Blick über die Stadt |
+
+### 港 Hafen
+
+Nachtdrift zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers leuchtet die Skyline. Drifte durch sechs leuchtende Zonen, eine volle Runde bringt extra DP. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht.
+
+<p align="center"><img src="bilder/hafen-neon.jpg" alt="Nasser Kai bei Nacht, unter dem roten Kran stehen getunte Autos und Leute vor einer Neonschrift" width="100%"></p>
+
+<p align="center"><img src="bilder/hafen-bucht.jpg" alt="Blick vom Kai über das Wasser auf Riesenrad, Hängebrücke und Skyline" width="100%"></p>
 
 ### 映画 Kinomodus
 
