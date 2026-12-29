@@ -49,6 +49,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 |:-:|:-:|
 | ![Tokio bei Nacht mit beleuchtetem Zug](bilder/tokio.jpg) | ![Streifenwagen im Neonviertel](bilder/streifenwagen.jpg) |
 | **Züge** fahren über die Autobahn | **Reklamen** spiegeln sich auf dem nassen Asphalt |
+| ![Drei Taxis in Blau, Gelb und Grün bei Nacht](bilder/taxi.jpg) | ![Roter Linienbus mit Fahrgästen und leuchtender Zielanzeige](bilder/linienbus.jpg) |
+| **Taxis** in mehreren Farben | **Linienbusse** mit Fahrgästen |
 
 <p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, davor die Hängebrücke" width="100%"></p>
 
@@ -58,9 +60,9 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 ### 駐車場 Carmeet
 
-Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen. Danach driftest du über die runden Rampen wieder hinunter.
+Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen. Danach driftest du über die runden Rampen wieder hinunter.
 
-<p align="center"><img src="bilder/carmeet.jpg" alt="Spielfiguren vor einem getunten Auto im Parkhaus, daneben die Liste der Umbauten" width="100%"></p>
+<p align="center"><img src="bilder/carmeet.jpg" alt="Fahrt durch das Parkhaus, links und rechts getunte Autos mit Unterbodenlicht und Leute" width="100%"></p>
 
 | | |
 |:-:|:-:|
