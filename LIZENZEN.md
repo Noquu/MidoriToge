@@ -199,6 +199,18 @@ Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Verkehrsautos (modelle/npc.bin)
 Vereinfachte Fassungen der oben genannten Modelle Falke Kaiser, Raijin, Ryu GT, Taifun Turbo, Kitsune V6 und Mame R. Ersteller, Quellen und Lizenz (CC BY 4.0) wie dort angegeben.
 Änderungen: zusätzlich zu den dort genannten Dreiecke verringert, Teile zusammengefasst, Räder und Innenraum weggelassen, Farben des Verkehrs.
+
+Verkehrsautos Taxi (Teil "crown" in modelle/npc.bin)
+Bearbeitung von "Toyota Crown Super Deluxe Mild Hybrid" von Andrasfi Games
+https://sketchfab.com/3d-models/toyota-crown-super-deluxe-mild-hybrid-6e357d856df44d98a615cac1d0c30b56
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: nur die Form verwendet, Größe angepasst, Embleme, Schriftzüge, Kennzeichen, Räder, Innenraum und alle Bilder entfernt, Leuchten, Lackierung, Dachlaterne und Aufschriften neu gestaltet, Dreiecke verringert.
+
+Verkehrsautos Linienbus (Teil "erga" in modelle/npc.bin)
+Bearbeitung von "Isuzu Erga Mio bus" von own.guest
+https://sketchfab.com/3d-models/isuzu-erga-mio-bus-050e8acd0bbc4da0902a8a874ef10fca
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: nur die Form verwendet, Größe und Verhältnisse angepasst, Räder und das gesamte Bild entfernt, Zeichnung mit Fenstern, Türen, Leuchten, Zielanzeige und Aufschriften neu gestaltet, vereinfachte Fassung ergänzt.
 ```
 
 ## Texturen und Himmel
