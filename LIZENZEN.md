@@ -146,13 +146,13 @@ Fahrzeugmodell "Falke" (modelle/falke.bin, modelle/falke-s.bin)
 Bearbeitung von "BMW M3 E46 GTR" von Flamestroke
 https://sketchfab.com/3d-models/bmw-m3-e46-gtr-7a0e538dd533481da79a6dcc0fc05213
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-Änderungen: Lackierung, Räder, Heckflügel, Embleme und Kennzeichen entfernt, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+Änderungen: Kühlergrill durch einen breiten durchgehenden Einsatz ersetzt, Lackierung, Räder, Heckflügel, Embleme und Kennzeichen entfernt, Radkästen ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
 
 Fahrzeugmodell "Oni GT" (modelle/oni.bin, modelle/oni-s.bin)
 Bearbeitung von "Fox`s Rocketbunny GT86" von Swiss_Fox
 https://sketchfab.com/3d-models/foxs-rocketbunny-gt86-815691bbc8cd459fb0fafea2d7a02df7
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-Änderungen: Form, Leuchten und Grill verändert, Lackierung, Räder, Heckflügel, Auspuff, Embleme und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Unterboden ergänzt, Schatten eingebacken, vereinfachte Fassung ergänzt.
+Änderungen: Öffnung der Front vergrößert, eigener Kühlergrill, Nebelleuchten durch Luftschlitze ersetzt, Scheinwerfer und Rückleuchten neu gezeichnet, Schrauben an den Kotflügeln entfernt, eigene Radlaufkante, Rückstrahler unten entfernt, Form, Leuchten und Grill verändert, Lackierung, Räder, Heckflügel, Auspuff, Embleme und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Farben, Teile neu gruppiert, Unterboden ergänzt, Schatten eingebacken, vereinfachte Fassung ergänzt.
 
 Fahrzeugmodell "Baron V8" (modelle/baron.bin, modelle/baron-s.bin)
 Bearbeitung von "1967 Ford Mustang Fastback - 4096px²" von Mark Peters
@@ -188,7 +188,13 @@ Fahrzeugmodell "Falke Kaiser" (modelle/falkes.bin, modelle/falkes-s.bin)
 Bearbeitung von "BMW M3 (G80)" von Cherk
 https://sketchfab.com/3d-models/bmw-m3-g80-e7d8be35e2f34b7f84e0543fff7fda27
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-Änderungen: Karosserieform an Front, Haube und Heck verändert, Kühlergrill durch einen eigenen aus einem Stück ersetzt, Leuchten neu gestaltet, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+Änderungen: Öffnung der Front verkleinert, flacher breiter Kühlergrill, neues Lichtmuster vorn, Luftschlitze am Kotflügel geschlossen, Karosserieform an Front, Haube und Heck verändert, Kühlergrill durch einen eigenen aus einem Stück ersetzt, Leuchten neu gestaltet, Lackierung, Räder, Auspuff, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Yoru Turbo" (modelle/yoru.bin, modelle/yoru-s.bin)
+Bearbeitung von "Nissan 180SX Game Ready" von Losson
+https://sketchfab.com/3d-models/nissan-180sx-game-ready-0d599d12d6fb4b12b4f5497265c6be02
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Haube, Kotflügeln, Dach und Heckschürze verändert, Klappscheinwerfer halb geöffnet, Leuchten und Kühlergrill neu gestaltet, Flächen verfeinert, Lackierung, Räder, Bremsen, Heckflügel, Auspuff, Kennzeichen und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken.
 ```
 
 ## Texturen und Himmel
