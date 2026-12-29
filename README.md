@@ -122,13 +122,22 @@ Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter
 Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 
 - **Karosserie:** 11 Bodykits, 12 Spoiler, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
+- **Scheiben:** Tönung für jedes Auto, nur hinten oder rundum
+- **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop
 - **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
 - **Figur:** Helme, Kleidung und Farben für deinen Fahrer
 - **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
 
+Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
+
 <p align="center"><img src="bilder/drift-designs.jpg" alt="Sechs Autos mit Drift-Designs in verschiedenen Farben" width="100%"></p>
+
+| | |
+|:-:|:-:|
+| ![Roter Yoru Turbo mit ausgeklappten Scheinwerfern im Parkhaus](bilder/klappscheinwerfer.jpg) | ![Roter Yoru Turbo von hinten mit Hardtop und dunklen Scheiben](bilder/hardtop.jpg) |
+| **Klappscheinwerfer** | **Hardtop** und Scheibentönung |
 
 ## Deine Garage
 
