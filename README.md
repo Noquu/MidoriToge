@@ -54,6 +54,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
 
+<p align="center"><img src="bilder/tokio-winter.jpg" alt="Winter in Tokio, Schnee liegt am Fahrbahnrand und auf den Mauern" width="100%"></p>
+
 ### 駐車場 Carmeet
 
 Ein Parkhaus in Tokio voller Autos und Leute. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen. Danach driftest du über die runden Rampen wieder hinunter.
@@ -121,7 +123,7 @@ Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter
 
 Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 
-- **Karosserie:** 11 Bodykits, 12 Spoiler, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
+- **Karosserie:** 11 Bodykits, 11 Spoiler, dazu eine Heckjalousie, die zu jedem davon passt, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
 - **Scheiben:** Tönung für jedes Auto, nur hinten oder rundum
 - **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop
 - **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
