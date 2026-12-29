@@ -65,6 +65,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **Taxis** in mehreren Farben | **Linienbusse** mit Fahrgästen |
 | ![Fahrt auf die beleuchtete Hängebrücke, links das bunte Riesenrad](bilder/bruecke-nacht.jpg) | ![Tunnelportal in Tokio mit Warntafeln und grünen Pfeilen über den Spuren](bilder/tunnelportal.jpg) |
 | **Hängebrücke** im Licht der Nacht | **Tunnel** mit eigenem Portal |
+| ![Riesige Leuchtwand an einer Hausecke, darin schwimmen Koi](bilder/leuchtwand.jpg) | ![Mautstelle mit leuchtendem Dach auf nasser Straße](bilder/maut.jpg) |
+| **3D-Leuchtwände** um die Hausecke | **Mautstellen** mit leuchtendem Dach |
 
 <p align="center"><img src="bilder/riesenrad.jpg" alt="Riesenrad in Regenbogenfarben auf einer Insel in der Bucht, es spiegelt sich im Wasser" width="100%"></p>
 
