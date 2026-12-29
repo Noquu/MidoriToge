@@ -69,7 +69,9 @@ Zurücklehnen und zuschauen: Das Auto driftet von allein den Berg hinunter, du s
 
 ## Autos
 
-Du startest mit dem **Hachi** und dem **Kei Tora**. Zehn weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
+Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
+
+<p align="center"><img src="bilder/autohaus.jpg" alt="Autohaus mit allen 13 Autos" width="100%"></p>
 
 <p align="center"><img src="bilder/baron.jpg" alt="Baron V8 mit Fastback-Heck auf der Stadtautobahn in Tokio" width="100%"></p>
 
@@ -79,8 +81,10 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Zehn weitere Autos verdienst
 |:-:|:-:|
 | ![Orangefarbener Taifun Turbo in der Garage](bilder/taifun.jpg) | ![Orangefarbener Kitsune V6 in der Garage](bilder/kitsune.jpg) |
 | **Taifun Turbo** | **Kitsune V6** |
-| ![Mintgrüner Mame R in der Garage](bilder/mame.jpg) | ![Verschneiter Falke am Straßenrand](bilder/schnee.jpg) |
-| **Mame R** | Auf der höchsten Grafikstufe bleibt **Schnee** auf dem Auto liegen |
+| ![Mintgrüner Mame R in der Garage](bilder/mame.jpg) | ![Weißer Falke in der Garage](bilder/falke.jpg) |
+| **Mame R** | **Falke** |
+| ![Weißer Yoru Turbo mit Supercharger in der Garage](bilder/yoru.jpg) | ![Grüner Falke Kaiser in der Garage](bilder/falke-kaiser.jpg) |
+| **Yoru Turbo** mit Supercharger | **Falke Kaiser** |
 
 <details>
 <summary><b>Alle Autos und Preise</b></summary>
@@ -90,6 +94,7 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Zehn weitere Autos verdienst
 | **Hachi** | Leichtes Coupé, Heckantrieb | dabei |
 | **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
 | **Mame R** | Kleiner Flitzer, dreht hoch | 25.000 DP |
+| **Yoru Turbo** | Leichtes Driftcoupé mit Schlafaugen | 34.000 DP |
 | **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
 | **Falke** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
 | **Kitsune V6** | Breites Coupé mit kurzem Heck | 60.000 DP |
@@ -110,7 +115,7 @@ Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter
 
 Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 
-- **Karosserie:** 11 Bodykits, 12 Spoiler, Motorhauben mit Lufthutze, Schlitzen oder aus Carbon
+- **Karosserie:** 11 Bodykits, 12 Spoiler, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
 - **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
@@ -142,7 +147,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen 
 
 ## Und außerdem
 
-- **Tag, Nacht, Sonnenuntergang, Regen:** einstellbar oder bei jeder Fahrt anders
+- **Tag, Nacht, Sonnenuntergang, Regen:** einstellbar oder bei jeder Fahrt anders, auf der höchsten Grafikstufe bleibt Schnee auf dem Auto liegen
 - **Grafik, die sich anpasst:** automatisch passend zum PC oder über stufenlose Regler ganz nach dir
 - **Sound:** Turbos pfeifen, Reifen singen, am Tag zirpen Zikaden und nachts Grillen
 - **Zehn EDM-Songs** für Garage und Menüs
