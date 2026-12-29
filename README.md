@@ -30,7 +30,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Kirschallee** im Frühling | **Pagode** und Windräder im Abendlicht |
 | ![Treppe unter roten Toren bei Nacht](bilder/schreintreppe.jpg) | ![Badehaus mit Schornstein vor dem Berg](bilder/badehaus.jpg) |
 | **Schreintreppe** unter roten Toren | **Badehaus** am Straßenrand |
-| ![Bambuswald mit rotem Torii](bilder/bambuswald.jpg) | ![Passstraße im Herbst mit rotem Ahorn](bilder/herbst.jpg) |
+| ![Bambuswald mit rotem Torii](bilder/bambuswald.jpg) | ![Passstraße im Herbst mit rotem Ahorn und Efeu an der Stützmauer](bilder/herbst.jpg) |
 | **Bambuswald** mit Torii | **Herbst**, Ahornblätter wirbeln durch die Luft |
 | ![Lampions über der Straße vor der roten Brücke](bilder/lampions.jpg) | ![Verschneiter Berg im Winter](bilder/winter.jpg) |
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
@@ -66,7 +66,7 @@ Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten. Steig mit <kbd>C</k
 
 | | |
 |:-:|:-:|
-| ![Drift neben der runden Rampe im Parkhaus](bilder/parkhaus-rampe.jpg) | ![Dach des Parkhauses bei Nacht mit Blick auf Tokio](bilder/parkhaus-dach.jpg) |
+| ![Fahrt über die runde Rampe des Parkhauses, dahinter Tokio bei Nacht](bilder/parkhaus-rampe.jpg) | ![Dach des Parkhauses bei Nacht mit Blick auf Tokio](bilder/parkhaus-dach.jpg) |
 | **Runde Rampen** zum Driften | **Das Dach** mit Blick über die Stadt |
 
 ### 映画 Kinomodus
