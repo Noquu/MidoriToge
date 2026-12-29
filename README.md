@@ -53,7 +53,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 ### 東京 Tokio Traffic
 
-Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
+Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. In der Bucht daneben dreht sich ein Riesenrad, das nachts in vier Lichtmustern leuchtet und die echte Uhrzeit zeigt. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
 
 | | |
 |:-:|:-:|
@@ -61,8 +61,10 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **Züge** fahren über die Autobahn | **Reklamen** spiegeln sich auf dem nassen Asphalt |
 | ![Drei Taxis in Blau, Gelb und Grün bei Nacht](bilder/taxi.jpg) | ![Roter Linienbus mit Fahrgästen und leuchtender Zielanzeige](bilder/linienbus.jpg) |
 | **Taxis** in mehreren Farben | **Linienbusse** mit Fahrgästen |
-| ![Hängebrücke bei Nacht, in Blau und Violett angestrahlt](bilder/bruecke-nacht.jpg) | ![Tunnelportal in Tokio mit Warntafeln und grünen Pfeilen über den Spuren](bilder/tunnelportal.jpg) |
+| ![Fahrt auf die beleuchtete Hängebrücke, links das bunte Riesenrad](bilder/bruecke-nacht.jpg) | ![Tunnelportal in Tokio mit Warntafeln und grünen Pfeilen über den Spuren](bilder/tunnelportal.jpg) |
 | **Hängebrücke** im Licht der Nacht | **Tunnel** mit eigenem Portal |
+
+<p align="center"><img src="bilder/riesenrad.jpg" alt="Riesenrad in Regenbogenfarben auf einer Insel in der Bucht, es spiegelt sich im Wasser" width="100%"></p>
 
 <p align="center"><img src="bilder/tunnel.jpg" alt="Hell erleuchteter Tunnel in Tokio mit Ventilatoren an der Decke" width="100%"></p>
 
