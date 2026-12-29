@@ -43,7 +43,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 ### 東京 Tokio Traffic
 
-Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu.
+Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
 
 | | |
 |:-:|:-:|
@@ -56,7 +56,10 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
 
-<p align="center"><img src="bilder/tokio-winter.jpg" alt="Winter in Tokio, Schnee liegt am Fahrbahnrand und auf den Mauern" width="100%"></p>
+| | |
+|:-:|:-:|
+| ![Herbst in Tokio mit gelben Ginkgobäumen an der Stadtautobahn](bilder/tokio-herbst.jpg) | ![Winter in Tokio, Schnee liegt am Fahrbahnrand und auf den Ästen](bilder/tokio-winter.jpg) |
+| **Gelber Ginkgo** im Herbst | **Schnee** im Winter |
 
 ### 駐車場 Carmeet
 
