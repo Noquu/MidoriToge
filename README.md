@@ -57,6 +57,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **Züge** fahren über die Autobahn | **Reklamen** spiegeln sich auf dem nassen Asphalt |
 | ![Drei Taxis in Blau, Gelb und Grün bei Nacht](bilder/taxi.jpg) | ![Roter Linienbus mit Fahrgästen und leuchtender Zielanzeige](bilder/linienbus.jpg) |
 | **Taxis** in mehreren Farben | **Linienbusse** mit Fahrgästen |
+| ![Hängebrücke bei Nacht, in Blau und Violett angestrahlt](bilder/bruecke-nacht.jpg) | ![Tunnelportal in Tokio mit Warntafeln und grünen Pfeilen über den Spuren](bilder/tunnelportal.jpg) |
+| **Hängebrücke** im Licht der Nacht | **Tunnel** mit eigenem Portal |
 
 <p align="center"><img src="bilder/tunnel.jpg" alt="Hell erleuchteter Tunnel in Tokio mit Ventilatoren an der Decke" width="100%"></p>
 
