@@ -195,6 +195,10 @@ Bearbeitung von "Nissan 180SX Game Ready" von Losson
 https://sketchfab.com/3d-models/nissan-180sx-game-ready-0d599d12d6fb4b12b4f5497265c6be02
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Karosserieform an Front, Haube, Kotflügeln, Dach und Heckschürze verändert, Klappscheinwerfer halb geöffnet, Leuchten und Kühlergrill neu gestaltet, Flächen verfeinert, Lackierung, Räder, Bremsen, Heckflügel, Auspuff, Kennzeichen und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken.
+
+Verkehrsautos (modelle/npc.bin)
+Vereinfachte Fassungen der oben genannten Modelle Falke Kaiser, Raijin, Ryu GT, Taifun Turbo, Kitsune V6 und Mame R. Ersteller, Quellen und Lizenz (CC BY 4.0) wie dort angegeben.
+Änderungen: zusätzlich zu den dort genannten Dreiecke verringert, Teile zusammengefasst, Räder und Innenraum weggelassen, Farben des Verkehrs.
 ```
 
 ## Texturen und Himmel
