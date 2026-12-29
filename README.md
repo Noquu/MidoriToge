@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="#berg-autobahn-parkhaus-hafen">Strecken</a> ·
+  <a href="#対決-rivalen-und-aufträge">Rivalen</a> ·
   <a href="#autos">Autos</a> ·
   <a href="#tuning">Tuning</a> ·
   <a href="#deine-garage">Garage</a> ·
@@ -22,7 +23,7 @@
 
 ### 峠 Der Bergpass
 
-Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Kiefern zwischen Felsen. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
+Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
 
 | | |
 |:-:|:-:|
@@ -36,12 +37,16 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Bambuswald** mit Torii | **Herbst**, Ahornblätter wirbeln durch die Luft |
 | ![Weiße Burg hinter blühenden Kirschbäumen, daneben der Vulkan](bilder/burg.jpg) | ![Burg auf einem verschneiten Hügel im Abendlicht](bilder/burg-winter.jpg) |
 | **Burg** über dem Tal | **Winterabend** auf dem Burghügel |
+| ![Hang mit Blumenfeldern in Violett, Gelb und Rot neben einem Dorf](bilder/blumenfelder.jpg) | ![Dampf steigt aus dem Vulkantal, Lampions hängen über der Straße](bilder/vulkantal.jpg) |
+| **Blumenfelder** am Hang | **Vulkantal** mit heißem Dampf |
 | ![Lampions über der Straße vor der roten Brücke](bilder/lampions.jpg) | ![Verschneiter Berg im Winter](bilder/winter.jpg) |
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
 | ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
 
 <p align="center"><img src="bilder/bergbahn.jpg" alt="Zug auf der roten Eisenbahnbrücke über der Passstraße im Abendlicht, daneben Kirschblüten" width="100%"></p>
+
+<p align="center"><img src="bilder/wolkenmeer.jpg" alt="Morgennebel am Berg, unter der Straße liegt ein Wolkenmeer, dahinter der Vulkan" width="100%"></p>
 
 <p align="center"><img src="bilder/dorf.jpg" alt="Bergdorf mit Gasthaus, Strohdachhaus und weißem Speicher, dahinter der Vulkan" width="100%"></p>
 
@@ -52,6 +57,17 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 <p align="center"><img src="bilder/donut.jpg" alt="Donut im eigenen Reifenrauch" width="100%"></p>
 
 <p align="center"><img src="bilder/bande.jpg" alt="Drift dicht an der Leitplanke im Abendlicht" width="100%"></p>
+
+### 対決 Rivalen und Aufträge
+
+Zehn Rivalen warten am Berg auf ein **Drift-Duell**. Ihr fahrt nebeneinander dieselbe Strecke, Punkte gibt es für Winkel, Weg und Combo, und dicht am Rivalen zählt jeder Drift anderthalbfach. Wer im Ziel mehr Punkte hat, gewinnt. Ein Totalschaden heißt verloren. Der erste Sieg bringt je nach Gegner 2.000 bis 35.000 DP und schaltet den nächsten Rivalen frei.
+
+Dazu laufen immer drei **Aufträge** gleichzeitig, ein leichter, ein mittlerer und ein schwerer. Nach drei erledigten gibt es den Tagesbonus.
+
+| | |
+|:-:|:-:|
+| ![Mintgrüner Mame R und Hachi nebeneinander vor dem Duell](bilder/duell-start.jpg) | ![Gewonnenes Duell mit 3.000 DP, der nächste Rivale wartet](bilder/duell-gewonnen.jpg) |
+| **Mika** im Mame R vor dem Start | **Gewonnen**, der nächste Rivale ist frei |
 
 ### 東京 Tokio Traffic
 
