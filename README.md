@@ -126,7 +126,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
 - **Figur:** Helme, Kleidung und Farben für deinen Fahrer
-- **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu das **Ansaug-Kit**, das saugt, pfeift und flattert
+- **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
 
 <p align="center"><img src="bilder/drift-designs.jpg" alt="Sechs Autos mit Drift-Designs in verschiedenen Farben" width="100%"></p>
 
