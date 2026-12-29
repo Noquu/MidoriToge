@@ -86,7 +86,7 @@ Zurücklehnen und zuschauen: Das Auto driftet von allein den Berg hinunter, du s
 
 Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
 
-<p align="center"><img src="bilder/hachi.jpg" alt="Hachi auf der Passstraße, am Hang blühen Hortensien" width="100%"></p>
+<p align="center"><img src="bilder/hachi.jpg" alt="Rot-weißer Hachi auf der Passstraße, am Hang blühen Hortensien" width="100%"></p>
 
 <p align="center"><img src="bilder/autohaus.jpg" alt="Autohaus mit allen 13 Autos" width="100%"></p>
 
