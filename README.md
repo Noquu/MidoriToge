@@ -39,6 +39,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
 
+<p align="center"><img src="bilder/dorf.jpg" alt="Bergdorf mit Gasthaus, Strohdachhaus und weißem Speicher, dahinter der Vulkan" width="100%"></p>
+
 <p align="center"><img src="bilder/voegel.jpg" alt="Tauben fliegen vor dem Auto auf, dahinter ein rotes Torii und der See" width="100%"></p>
 
 <p align="center"><img src="bilder/donut.jpg" alt="Donut im eigenen Reifenrauch" width="100%"></p>
@@ -55,6 +57,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **Züge** fahren über die Autobahn | **Reklamen** spiegeln sich auf dem nassen Asphalt |
 | ![Drei Taxis in Blau, Gelb und Grün bei Nacht](bilder/taxi.jpg) | ![Roter Linienbus mit Fahrgästen und leuchtender Zielanzeige](bilder/linienbus.jpg) |
 | **Taxis** in mehreren Farben | **Linienbusse** mit Fahrgästen |
+
+<p align="center"><img src="bilder/tunnel.jpg" alt="Hell erleuchteter Tunnel in Tokio mit Ventilatoren an der Decke" width="100%"></p>
 
 <p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, davor die Hängebrücke" width="100%"></p>
 
