@@ -26,8 +26,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 | | |
 |:-:|:-:|
-| ![Allee aus blühenden Kirschbäumen](bilder/kirschallee.jpg) | ![Pagode und Windrad im Abendlicht](bilder/pagode.jpg) |
-| **Kirschallee** im Frühling | **Pagode** und Windräder im Abendlicht |
+| ![Blühende Kirschbäume an der Passstraße hinter einem roten Torii](bilder/kirschbluete.jpg) | ![Pagode und Windrad im Abendlicht](bilder/pagode.jpg) |
+| **Kirschblüte** im Frühling | **Pagode** und Windräder im Abendlicht |
 | ![Treppe unter roten Toren bei Nacht](bilder/schreintreppe.jpg) | ![Badehaus mit Schornstein vor dem Berg](bilder/badehaus.jpg) |
 | **Schreintreppe** unter roten Toren | **Badehaus** am Straßenrand |
 | ![Teehaus mit Strohdach und rotem Schirm am Waldrand](bilder/teehaus-sommer.jpg) | ![Teehaus bei Nacht, warmes Licht fällt auf die Straße](bilder/teehaus-nacht.jpg) |
