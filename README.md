@@ -47,6 +47,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 <p align="center"><img src="bilder/voegel.jpg" alt="Tauben fliegen vor dem Auto auf, dahinter ein rotes Torii und der See" width="100%"></p>
 
+<p align="center"><img src="bilder/sternenhimmel.jpg" alt="Winternacht am Berg, über dem Vulkan die Milchstraße und eine Sternschnuppe" width="100%"></p>
+
 <p align="center"><img src="bilder/donut.jpg" alt="Donut im eigenen Reifenrauch" width="100%"></p>
 
 <p align="center"><img src="bilder/bande.jpg" alt="Drift dicht an der Leitplanke im Abendlicht" width="100%"></p>
