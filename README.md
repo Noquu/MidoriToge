@@ -141,7 +141,7 @@ Fünf Garagen, vom Hinterhof-Schuppen für drei Autos bis zur Hafenhalle aus See
 
 Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult, Scheiben reißen, Teile fliegen ab. Danach läuft der Einschlag auf Wunsch noch einmal in **Zeitlupe** aus drei Kameras. Und wenn eine Fahrt besonders schön war, hältst du sie im **Fotomodus** fest.
 
-<p align="center"><img src="bilder/crash.jpg" alt="Zerstörte Fahrzeugfront nach einem Crash" width="100%"></p>
+<p align="center"><img src="bilder/crash.jpg" alt="Blauer Raijin mit verbeulter Front nach einem Crash" width="100%"></p>
 
 ## Mit Freunden cruisen
 
