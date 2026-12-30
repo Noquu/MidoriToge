@@ -235,6 +235,8 @@ Fünf Garagen, vom Hinterhof-Schuppen für drei Autos bis zur Hafenhalle aus See
 | ![Garage bei Nacht mit spiegelndem Boden](bilder/garage.jpg) | ![Auswahl der Hallenlichter in der Garage](bilder/tuning.jpg) |
 | Der Boden spiegelt den ganzen Raum | **Hallenlicht** nach deinem Geschmack |
 
+<p align="center"><img src="bilder/berg-loft.jpg" alt="Berg-Loft mit Holzwand und großen Fenstern zum Wald, davor mehrere Autos und die eigene Figur mit Helm" width="100%"></p>
+
 ## Crash!
 
 Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult, Scheiben reißen, Teile fliegen ab. Danach läuft der Einschlag auf Wunsch noch einmal in **Zeitlupe** aus drei Kameras. Und wenn eine Fahrt besonders schön war, hältst du sie im **Fotomodus** fest.
