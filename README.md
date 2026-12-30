@@ -122,6 +122,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, von der Hängebrücke aus gesehen, links das Riesenrad" width="100%"></p>
 
+<p align="center"><img src="bilder/tokio-tag.jpg" alt="Tokio am Tag, in den Glastürmen spiegeln sich die Häuser gegenüber" width="100%"></p>
+
 <p align="center"><img src="bilder/tokio-abend.jpg" alt="Tokio bei Sonnenuntergang mit hellen Fenstern, bunter Reklame und einer Leuchtwand mit Koi" width="100%"></p>
 
 <p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
@@ -153,6 +155,8 @@ Drifte bei Nacht oder im Abendrot zwischen Kränen, Containern und einem Frachts
 <p align="center"><img src="bilder/hafen-abend.jpg" alt="Gelber Sportwagen driftet im Abendrot am Hafen, dahinter jubelnde Zuschauer und das Riesenrad" width="100%"></p>
 
 <p align="center"><img src="bilder/hafen-daemmerung.jpg" alt="Abenddämmerung am Hafen, nasser Boden spiegelt Krane und Neonschrift, daneben getunte Autos und Leute" width="100%"></p>
+
+<p align="center"><img src="bilder/hafen-schiff.jpg" alt="Hachi am Kai vor dem großen Frachtschiff mit gestapelten Containern im Abendlicht" width="100%"></p>
 
 <p align="center"><img src="bilder/hafen-geist.jpg" alt="Driftzone am Sattelzug, das blaue Geisterauto fährt voraus" width="100%"></p>
 
