@@ -101,7 +101,7 @@ Dazu laufen immer drei **Aufträge** gleichzeitig, ein leichter, ein mittlerer u
 
 ### 東京 Tokio Traffic
 
-Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. In der Bucht daneben dreht sich ein Riesenrad, das nachts in vier Lichtmustern leuchtet und die echte Uhrzeit zeigt. Nachts steigen über der Brücke 1.300 Drohnen auf und malen leuchtende Bilder in den Himmel. Unterwegs steht ein ganzer Rastplatz auf Stützen über der Fahrbahn, darunter bleibt es auch bei Regen und Schnee trocken. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
+Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. In der Bucht daneben dreht sich ein Riesenrad, das nachts in vier Lichtmustern leuchtet und die echte Uhrzeit zeigt. Nachts steigen über der Brücke 1.300 Drohnen auf und malen leuchtende Bilder in den Himmel. Unterwegs steht ein ganzer Rastplatz auf Stützen über der Fahrbahn, darunter bleibt es auch bei Regen und Schnee trocken. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Am linken Rand gibt es Haltebuchten für eine Pause, und nach einem Crash geht es an derselben Stelle weiter. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
 
 | | |
 |:-:|:-:|
@@ -225,7 +225,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Karosserie:** 11 Bodykits, 11 Spoiler, dazu eine Heckjalousie, die zu jedem davon passt, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
 - **Scheiben:** Tönung für jedes Auto, nur hinten oder rundum
 - **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop
-- **Räder:** 15 Felgen in 12 Farben, bunte Bremssättel, Tieferlegung und Drift-Sturz
+- **Räder:** 28 Felgen, sechs davon in glänzendem Chrom, dazu 17 Felgenfarben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
 - **Figur:** Helme, Kleidung und Farben für deinen Fahrer
@@ -234,6 +234,8 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
 
 <p align="center"><img src="bilder/drift-designs.jpg" alt="Sechs Autos mit Drift-Designs in verschiedenen Farben" width="100%"></p>
+
+<p align="center"><img src="bilder/chromfelgen.jpg" alt="Roter Taifun Turbo in der Garage mit glänzenden Chromfelgen, rechts die Felgenauswahl" width="100%"></p>
 
 | | |
 |:-:|:-:|
@@ -267,7 +269,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 
 - **Tag, Nacht, Sonnenuntergang, Regen:** einstellbar oder bei jeder Fahrt anders, auf der höchsten Grafikstufe bleibt Schnee auf dem Auto liegen
 - **Grafik, die sich anpasst:** automatisch passend zum PC oder über stufenlose Regler ganz nach dir
-- **Sound:** Turbos pfeifen, Reifen singen, am Tag zirpen Zikaden und nachts Grillen
+- **Sound:** Fast alle Autos klingen nach echten Motoraufnahmen, Turbos pfeifen, Reifen singen, am Tag zirpen Zikaden und nachts Grillen
 - **Zehn EDM-Songs** für Garage und Menüs
 
 ## Steuerung
@@ -282,7 +284,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 | Rechte Maustaste halten | Umsehen, im Fahrersitz und hinter dem Auto | Rechter Stick |
 | <kbd>←</kbd> <kbd>→</kbd> in der Streckenwahl | Durch die Strecken blättern | LB und RB / L1 und R1 |
 | <kbd>Q</kbd> | Drehung um 360 Grad, beim Lenken gehalten für Donuts | |
-| <kbd>E</kbd> | Lichthupe, der Verkehr weicht aus | Linken Stick drücken |
+| <kbd>E</kbd> | Lichthupe mit Fernlicht, der Verkehr weicht aus | Linken Stick drücken |
 | <kbd>C</kbd> beim Carmeet | Aus- und einsteigen | |
 | <kbd>L</kbd> | Licht an und aus | |
 | <kbd>G</kbd> | Driftmodus in Tokio | |
