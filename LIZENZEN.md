@@ -5,11 +5,35 @@ Midori Tōge benutzt Arbeiten anderer. Danke an alle! Die vollständigen Lizenzt
 ## Musik
 
 ```text
-Lobby-Musik in Midori Toge
-Alle Songs: Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/
-Geändert: als MP3 umgewandelt, leise Anfänge und Stille am Ende gekürzt, Lautstärke angeglichen. Lizenzangaben gelesen am 27.12.2026.
+Musik in Midori Toge
+Songs unter Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/
+Ausnahme: Acceleration steht unter Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Geändert: als MP3 umgewandelt, leise Anfänge und Stille am Ende gekürzt, Lautstärke angeglichen. Lizenzangaben gelesen am 27.12.2026 (EDM) und 30.12.2026 (Phonk).
 Royalty Free Music by https://www.free-stock-music.com
 
+Phonk
+- Brazilian Phonk by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-brazilian-phonk.html
+- Phonk Execution by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-phonk-execution.html
+- Metaphonk by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-metaphonk.html
+- SLAY by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-slay.html
+- Fury by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-fury.html
+- Demons by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-demons.html
+- Last Call by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-last-call.html
+- Night Drive by Alex-Productions | https://onsound.eu/
+  https://www.free-stock-music.com/alex-productions-night-drive.html
+- Acceleration by FSM Team (CC BY 4.0)
+  https://www.free-stock-music.com/fsm-team-acceleration.html
+- Phxntxm by Mehul Choudhary | https://soundcloud.com/mehulchoudhary
+  https://www.free-stock-music.com/mehul-choudhary-phxntxm.html
+
+EDM
 - tonight by Rexlambo | https://soundcloud.com/rexlambo
   https://www.free-stock-music.com/rexlambo-tonight.html
 - With You by LiQWYD | https://www.liqwydmusic.com
