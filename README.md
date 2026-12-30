@@ -120,7 +120,7 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/riesenrad.jpg" alt="Riesenrad in Regenbogenfarben auf einer Insel in der Bucht, es spiegelt sich im Wasser" width="100%"></p>
 
-<p align="center"><img src="bilder/tunnel.jpg" alt="Hell erleuchteter Tunnel in Tokio mit Ventilatoren an der Decke" width="100%"></p>
+<p align="center"><img src="bilder/tunnel.jpg" alt="Hell erleuchteter Tunnel in Tokio mit gefliesten Wänden und grünem Streifen" width="100%"></p>
 
 <p align="center"><img src="bilder/rastplatz.jpg" alt="Nachtfahrt unter dem Rastplatz, der auf Stützen über der Stadtautobahn steht" width="100%"></p>
 
