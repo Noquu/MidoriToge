@@ -114,6 +114,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, davor die Hängebrücke" width="100%"></p>
 
+<p align="center"><img src="bilder/tokio-abend.jpg" alt="Tokio bei Sonnenuntergang mit hellen Fenstern, bunter Reklame und einer Leuchtwand mit Koi" width="100%"></p>
+
 <p align="center"><img src="bilder/bruecke.jpg" alt="Hängebrücke in Tokio bei Sonnenuntergang" width="100%"></p>
 
 | | |
