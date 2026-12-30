@@ -62,7 +62,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 <p align="center"><img src="bilder/sommerhimmel.jpg" alt="Sommertag am Berg mit großen Wolken, Seilbahn, Lavendel, Buddha-Statue und Vulkan" width="100%"></p>
 
-<p align="center"><img src="bilder/birkenwald.jpg" alt="Birkenwald im Herbst mit goldenem Laub, dahinter Buddha-Statue und Vulkan im Gegenlicht" width="100%"></p>
+<p align="center"><img src="bilder/birkenwald.jpg" alt="Birkenwald mit feinem grünem Laub im Frühling, dahinter Buddha-Statue und Vulkan im Gegenlicht" width="100%"></p>
 
 <p align="center"><img src="bilder/bergbahn.jpg" alt="Zug auf der roten Eisenbahnbrücke über der Passstraße im Abendlicht, daneben Kirschblüten" width="100%"></p>
 
