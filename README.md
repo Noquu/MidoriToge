@@ -45,8 +45,10 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Buddha-Statue** über dem Tal | **Nachts** wird sie angestrahlt |
 | ![Lampions über der Straße vor der roten Brücke](bilder/lampions.jpg) | ![Verschneiter Berg im Winter](bilder/winter.jpg) |
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
-| ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
+| ![Nachtfahrt durch ein rotes Torii, im Scheinwerferlicht blühen Kirschbäume](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
+| ![Kirschbäume und Lampions leuchten in der Nacht über der Straße](bilder/kirschtunnel-nacht.jpg) | ![Roter Ahorn unter Lampions in einer Herbstnacht](bilder/ahorn-nacht.jpg) |
+| **Frühlingsnacht** unter Kirschblüten | **Herbstnacht** unter rotem Ahorn |
 | ![Regenbogen über der nassen Bergstraße zwischen Blumenfeldern](bilder/regenbogen.jpg) | ![Mauer aus Feldsteinen an einer nassen Kurve vor einem roten Torii](bilder/steinmauer.jpg) |
 | **Regenbogen** im Nieselregen | **Steinmauern** am Hang |
 
@@ -101,6 +103,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **3D-Leuchtwände** um die Hausecke | **Mautstellen** mit leuchtendem Dach |
 | ![Drohnen bilden ein rotes Torii mit Kirschblüten über der Hängebrücke](bilder/drohnen-torii.jpg) | ![Drohnen bilden ein rotes Driftauto am Nachthimmel über der Bucht](bilder/drohnen-auto.jpg) |
 | **Drohnenshow** über der Brücke | **Driftauto** aus lauter Lichtern |
+
+<p align="center"><img src="bilder/tokio-nacht.jpg" alt="Regennacht in Tokio, Neonreklamen spiegeln sich auf der nassen Autobahn" width="100%"></p>
 
 <p align="center"><img src="bilder/riesenrad.jpg" alt="Riesenrad in Regenbogenfarben auf einer Insel in der Bucht, es spiegelt sich im Wasser" width="100%"></p>
 
