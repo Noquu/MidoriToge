@@ -37,8 +37,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Schreintreppe** unter roten Toren | **Badehaus** am Straßenrand |
 | ![Teehaus mit Strohdach und rotem Schirm am Waldrand](bilder/teehaus-sommer.jpg) | ![Teehaus bei Nacht, warmes Licht fällt auf die Straße](bilder/teehaus-nacht.jpg) |
 | **Teehaus** mit Strohdach | **Nachts** leuchtet es warm auf die Straße |
-| ![Bambuswald mit rotem Torii](bilder/bambuswald.jpg) | ![Herbsttag am See mit Schäfchenwolken, Lampions und Laub auf der Straße, dahinter der Vulkan](bilder/herbst.jpg) |
-| **Bambuswald** mit Torii | **Herbst**, Ahornblätter wirbeln durch die Luft |
+| ![Sommertag am Berg, rosa Hortensien über einer Steinmauer, dahinter der Bambuswald](bilder/bambuswald.jpg) | ![Herbsttag am See mit Schäfchenwolken, Lampions und Laub auf der Straße, dahinter der Vulkan](bilder/herbst.jpg) |
+| **Hortensien** vor dem Bambuswald | **Herbst**, Ahornblätter wirbeln durch die Luft |
 | ![Weiße Burg hinter blühenden Kirschbäumen, daneben der Vulkan](bilder/burg.jpg) | ![Burg auf einem verschneiten Hügel im Abendlicht](bilder/burg-winter.jpg) |
 | **Burg** über dem Tal | **Winterabend** auf dem Burghügel |
 | ![Hang mit bunten Blumenreihen in Violett, Gelb und Rot über einer Kurve mit Lampions](bilder/blumenfelder.jpg) | ![Dichter Dampf im Vulkantal hinter einem roten Torii](bilder/vulkantal.jpg) |
