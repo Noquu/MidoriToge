@@ -37,7 +37,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Bambuswald** mit Torii | **Herbst**, Ahornblätter wirbeln durch die Luft |
 | ![Weiße Burg hinter blühenden Kirschbäumen, daneben der Vulkan](bilder/burg.jpg) | ![Burg auf einem verschneiten Hügel im Abendlicht](bilder/burg-winter.jpg) |
 | **Burg** über dem Tal | **Winterabend** auf dem Burghügel |
-| ![Hang mit Blumenfeldern in Violett, Gelb und Rot neben einem Dorf](bilder/blumenfelder.jpg) | ![Dichter Dampf im Vulkantal hinter einem roten Torii](bilder/vulkantal.jpg) |
+| ![Hang mit bunten Blumenreihen in Violett, Gelb und Rot über einer Kurve mit Lampions](bilder/blumenfelder.jpg) | ![Dichter Dampf im Vulkantal hinter einem roten Torii](bilder/vulkantal.jpg) |
 | **Blumenfelder** am Hang | **Vulkantal** mit heißem Dampf |
 | ![Rosa Kirschbäume schließen sich über der Bergstraße](bilder/kirschtunnel.jpg) | ![Kahle, verschneite Bäume bilden einen Tunnel hinter einem roten Torii](bilder/schneetunnel.jpg) |
 | **Baumtunnel** aus Kirschblüten | **Verschneiter Tunnel** im Winter |
