@@ -216,9 +216,11 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst 
 
 </details>
 
-Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei.
+Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot.
 
-<p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz, Hände am Lenkrad" width="100%"></p>
+<p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz am Bergpass, Hände am Lenkrad, ein Navi zeigt die nächste Kurve" width="100%"></p>
+
+<p align="center"><img src="bilder/cockpit-nacht.jpg" alt="Fahrersicht in einer Regennacht in Tokio, rot beleuchtete Instrumente und Tropfen auf der Seitenscheibe" width="100%"></p>
 
 ## Tuning
 
@@ -263,9 +265,11 @@ Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult
 
 ## Mit Freunden cruisen
 
-Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften oder euch beim **Carmeet** treffen. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften oder euch beim **Carmeet** treffen. Am Berg fahrt ihr mit <kbd>X</kbd> auch im **Tandem**: Der Vordere führt, der Hintere hängt sich dicht dran, das Spiel lenkt für ihn, und beide sammeln DP. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
 
 <p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
+
+<p align="center"><img src="bilder/tandem.jpg" alt="Zwei Autos driften im Tandem dicht hintereinander über den verschneiten Bergpass" width="100%"></p>
 
 ## Und außerdem
 
@@ -294,6 +298,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 | <kbd>L</kbd> | Licht an und aus | |
 | <kbd>G</kbd> | Driftmodus in Tokio | |
 | <kbd>N</kbd> | Nächster Song | |
+| <kbd>X</kbd> | Tandem in der Lobby am Berg | Steuerkreuz hoch |
 | <kbd>O</kbd> | Fotomodus | |
 | <kbd>V</kbd> nach dem Crash | Crash in Zeitlupe | |
 | <kbd>R</kbd> | Neu starten | |
