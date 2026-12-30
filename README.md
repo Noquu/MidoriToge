@@ -21,6 +21,10 @@
 
 ## Berg, Autobahn, Parkhaus, Hafen
 
+Im Kassettenregal suchst du aus, wohin es geht. Jede Strecke hat ihr eigenes Titelbild, auf der Rückseite stellst du Wetter, Tageszeit und Verkehr ein.
+
+<p align="center"><img src="bilder/streckenwahl.jpg" alt="Streckenwahl als Kassettenregal, vorn die Hülle von Tokio Traffic mit einem orangefarbenen Sportwagen" width="100%"></p>
+
 ### 峠 Der Bergpass
 
 Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Manchmal schließen sich die Baumkronen zu einem Tunnel über der Straße. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal, und zwischen den Bäumen sitzt eine riesige Buddha-Statue. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Mit etwas Glück siehst du auch Hirsche und Affen. In klaren Herbst- und Winternächten steigen beim **Laternenfest** Hunderte Himmelslaternen auf. Abends zieht das Licht unterwegs von Gold über Abendglut bis zur violetten Dämmerung, und bei Regen wechseln sich Niesel mit Regenbogen und dunkle Schauer ab. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
@@ -266,6 +270,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 | <kbd>S</kbd> | Bremsen, im Stand halten für rückwärts | LT / L2 |
 | <kbd>V</kbd> oder <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
 | Rechte Maustaste halten | Umsehen, im Fahrersitz und hinter dem Auto | Rechter Stick |
+| <kbd>←</kbd> <kbd>→</kbd> in der Streckenwahl | Durch die Strecken blättern | LB und RB / L1 und R1 |
 | <kbd>Q</kbd> | Drehung um 360 Grad, beim Lenken gehalten für Donuts | |
 | <kbd>E</kbd> | Lichthupe, der Verkehr weicht aus | Linken Stick drücken |
 | <kbd>C</kbd> beim Carmeet | Aus- und einsteigen | |
