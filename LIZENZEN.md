@@ -101,6 +101,27 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Motoraufnahmen
+
+```text
+Motoraufnahmen (motor-4.mp3, motor-6.mp3, motor-6s.mp3, motor-8.mp3)
+Alle Quellen erlauben Bearbeiten, Verbreiten und Verkaufen. Lizenzen am 30.12.2026 auf den Seiten bei freesound.org geprüft.
+Bearbeitung: geschnitten, Drehzahl geglättet, zu Schleifen verlängert, Tonhöhe und Klangfarbe angepasst, gemischt.
+
+CC BY 4.0 (Namensnennung nötig), https://creativecommons.org/licenses/by/4.0/
+- "BMWM3_02.wav" von ikbenraar, https://freesound.org/people/ikbenraar/sounds/415275/ (motor-6s, bearbeitet)
+- "V8 Dodge RAM 1500 Engine Starting, Idling, then Driving" von sketchy.dog, https://freesound.org/people/sketchy.dog/sounds/760153/ (motor-8, bearbeitet)
+
+CC0 1.0 (gemeinfrei, Nennung freiwillig)
+- Prüfstandsaufnahmen Vierzylinder von Chippy569, https://freesound.org/people/Chippy569/ , Klänge 162506, 162507, 162509, 162510, 162512, 162513, 162515, 162516, 162518, 162519, 162521, 162522 (motor-4)
+- "Import car revs on Chassis Dyno with Turbo.wav" von editboy23, https://freesound.org/people/editboy23/sounds/496171/ (motor-6)
+- "Inline Six.wav" von dudebrobrodude, https://freesound.org/people/dudebrobrodude/sounds/466715/ (motor-6, motor-6s)
+- "BMW 320 1988..wav" von ninebilly, https://freesound.org/people/ninebilly/sounds/173005/ (motor-6, motor-6s)
+- "DR0000_0011DynoRunUp1250HPChevV8engine.mp3" von Ears68, https://freesound.org/people/Ears68/sounds/177185/ (motor-8)
+
+Zugeschnittene Zwischenfassungen aus den öffentlichen Repositories tamasliptak/driftline (audio/CREDITS.md) und m-brtn/trailforge (assets/audio/CREDITS.md).
+```
+
 ## Motorklang (Glasspack)
 
 ```text
