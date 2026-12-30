@@ -152,6 +152,8 @@ Drifte bei Nacht oder im Abendrot zwischen Kränen, Containern und einem Frachts
 
 <p align="center"><img src="bilder/hafen-abend.jpg" alt="Gelber Sportwagen driftet im Abendrot am Hafen, dahinter jubelnde Zuschauer und das Riesenrad" width="100%"></p>
 
+<p align="center"><img src="bilder/hafen-daemmerung.jpg" alt="Abenddämmerung am Hafen, nasser Boden spiegelt Krane und Neonschrift, daneben getunte Autos und Leute" width="100%"></p>
+
 <p align="center"><img src="bilder/hafen-geist.jpg" alt="Driftzone am Sattelzug, das blaue Geisterauto fährt voraus" width="100%"></p>
 
 <p align="center"><img src="bilder/hafen-bucht.jpg" alt="Blick vom Kai auf eine beleuchtete Fähre, dahinter Riesenrad, Hängebrücke und Skyline" width="100%"></p>
