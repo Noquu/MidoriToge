@@ -23,7 +23,7 @@
 
 ### 峠 Der Bergpass
 
-Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Manchmal schließen sich die Baumkronen zu einem Tunnel über der Straße. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Mit etwas Glück siehst du auch Hirsche und Affen. In klaren Herbst- und Winternächten steigen beim **Laternenfest** Hunderte Himmelslaternen auf. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
+Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Manchmal schließen sich die Baumkronen zu einem Tunnel über der Straße. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal, und zwischen den Bäumen sitzt eine riesige Buddha-Statue. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Mit etwas Glück siehst du auch Hirsche und Affen. In klaren Herbst- und Winternächten steigen beim **Laternenfest** Hunderte Himmelslaternen auf. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
 
 | | |
 |:-:|:-:|
@@ -41,6 +41,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Blumenfelder** am Hang | **Vulkantal** mit heißem Dampf |
 | ![Rosa Kirschbäume schließen sich über der Bergstraße](bilder/kirschtunnel.jpg) | ![Kahle, verschneite Bäume bilden einen Tunnel hinter einem roten Torii](bilder/schneetunnel.jpg) |
 | **Baumtunnel** aus Kirschblüten | **Verschneiter Tunnel** im Winter |
+| ![Riesige grüne Buddha-Statue auf einer Terrasse mit Steinlaternen](bilder/buddha-tag.jpg) | ![Angestrahlte Buddha-Statue in einer Herbstnacht, darüber Himmelslaternen](bilder/buddha-nacht.jpg) |
+| **Buddha-Statue** über dem Tal | **Nachts** wird sie angestrahlt |
 | ![Lampions über der Straße vor der roten Brücke](bilder/lampions.jpg) | ![Verschneiter Berg im Winter](bilder/winter.jpg) |
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
 | ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
@@ -66,12 +68,18 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 Zehn Rivalen warten am Berg auf ein **Drift-Duell**. Ihr fahrt nebeneinander dieselbe Strecke, Punkte gibt es für Winkel, Weg und Combo, und dicht am Rivalen zählt jeder Drift anderthalbfach. Wer im Ziel mehr Punkte hat, gewinnt. Ein Totalschaden heißt verloren. Der erste Sieg bringt je nach Gegner 2.000 bis 35.000 DP und schaltet den nächsten Rivalen frei.
 
+Auf der Stadtautobahn in Tokio warten sechs weitere Rivalen auf ein **Rennen**. Fliegender Start mit 80 km/h mitten im Verkehr, und wer zuerst im Ziel ist, gewinnt. Dicht hinter dem Rivalen zieht dich der Windschatten mit.
+
 Dazu laufen immer drei **Aufträge** gleichzeitig, ein leichter, ein mittlerer und ein schwerer. Nach drei erledigten gibt es den Tagesbonus.
 
 | | |
 |:-:|:-:|
 | ![Mintgrüner Mame R und Hachi nebeneinander vor dem Duell](bilder/duell-start.jpg) | ![Gewonnenes Duell mit 3.000 DP, der nächste Rivale wartet](bilder/duell-gewonnen.jpg) |
 | **Mika** im Mame R vor dem Start | **Gewonnen**, der nächste Rivale ist frei |
+| ![Fliegender Start neben Haru im grünen Shogun JX unter dem Startbogen](bilder/rennen-start.jpg) | ![Rennen bei Sonnenuntergang zwischen Lastwagen und Taxi](bilder/rennen-verkehr.jpg) |
+| **Fliegender Start** in Tokio | **Mitten im Verkehr** ins Ziel |
+
+<p align="center"><img src="bilder/rivalen-auswahl.jpg" alt="Auswahl der sechs Rivalen auf der Stadtautobahn" width="100%"></p>
 
 ### 東京 Tokio Traffic
 
