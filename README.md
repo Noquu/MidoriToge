@@ -23,7 +23,7 @@
 
 ### 峠 Der Bergpass
 
-Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Manchmal schließen sich die Baumkronen zu einem Tunnel über der Straße. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal, und zwischen den Bäumen sitzt eine riesige Buddha-Statue. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Mit etwas Glück siehst du auch Hirsche und Affen. In klaren Herbst- und Winternächten steigen beim **Laternenfest** Hunderte Himmelslaternen auf. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
+Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Manchmal schließen sich die Baumkronen zu einem Tunnel über der Straße. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal, und zwischen den Bäumen sitzt eine riesige Buddha-Statue. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Mit etwas Glück siehst du auch Hirsche und Affen. In klaren Herbst- und Winternächten steigen beim **Laternenfest** Hunderte Himmelslaternen auf. Abends zieht das Licht unterwegs von Gold über Abendglut bis zur violetten Dämmerung, und bei Regen wechseln sich Niesel mit Regenbogen und dunkle Schauer ab. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
 
 | | |
 |:-:|:-:|
@@ -37,7 +37,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Bambuswald** mit Torii | **Herbst**, Ahornblätter wirbeln durch die Luft |
 | ![Weiße Burg hinter blühenden Kirschbäumen, daneben der Vulkan](bilder/burg.jpg) | ![Burg auf einem verschneiten Hügel im Abendlicht](bilder/burg-winter.jpg) |
 | **Burg** über dem Tal | **Winterabend** auf dem Burghügel |
-| ![Hang mit Blumenfeldern in Violett, Gelb und Rot neben einem Dorf](bilder/blumenfelder.jpg) | ![Dampf steigt aus dem Vulkantal, Lampions hängen über der Straße](bilder/vulkantal.jpg) |
+| ![Hang mit Blumenfeldern in Violett, Gelb und Rot neben einem Dorf](bilder/blumenfelder.jpg) | ![Dichter Dampf im Vulkantal hinter einem roten Torii](bilder/vulkantal.jpg) |
 | **Blumenfelder** am Hang | **Vulkantal** mit heißem Dampf |
 | ![Rosa Kirschbäume schließen sich über der Bergstraße](bilder/kirschtunnel.jpg) | ![Kahle, verschneite Bäume bilden einen Tunnel hinter einem roten Torii](bilder/schneetunnel.jpg) |
 | **Baumtunnel** aus Kirschblüten | **Verschneiter Tunnel** im Winter |
@@ -47,6 +47,10 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
 | ![Nachtfahrt im Scheinwerferlicht](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
+| ![Regenbogen über der nassen Bergstraße zwischen Blumenfeldern](bilder/regenbogen.jpg) | ![Mauer aus Feldsteinen an einer nassen Kurve vor einem roten Torii](bilder/steinmauer.jpg) |
+| **Regenbogen** im Nieselregen | **Steinmauern** am Hang |
+
+<p align="center"><img src="bilder/abendglut.jpg" alt="Abendglut am Berg, Kirschbäume rahmen den Vulkan und das Dorf ein, darüber der Mond" width="100%"></p>
 
 <p align="center"><img src="bilder/bergbahn.jpg" alt="Zug auf der roten Eisenbahnbrücke über der Passstraße im Abendlicht, daneben Kirschblüten" width="100%"></p>
 
@@ -66,7 +70,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 ### 対決 Rivalen und Aufträge
 
-Zehn Rivalen warten am Berg auf ein **Drift-Duell**. Ihr fahrt nebeneinander dieselbe Strecke, Punkte gibt es für Winkel, Weg und Combo, und dicht am Rivalen zählt jeder Drift anderthalbfach. Wer im Ziel mehr Punkte hat, gewinnt. Ein Totalschaden heißt verloren. Der erste Sieg bringt je nach Gegner 2.000 bis 35.000 DP und schaltet den nächsten Rivalen frei.
+Zehn Rivalen warten am Berg auf ein **Drift-Duell**. Ihr fahrt nebeneinander dieselbe Strecke, Punkte gibt es für Winkel, Weg und Combo, und dicht am Rivalen zählt jeder Drift anderthalbfach. Wer im Ziel mehr Punkte hat, gewinnt. Ein Totalschaden heißt verloren, nur der erste Gegner ist noch gnädig. Der erste Sieg bringt je nach Gegner 2.000 bis 35.000 DP und schaltet den nächsten Rivalen frei.
 
 Auf der Stadtautobahn in Tokio warten sechs weitere Rivalen auf ein **Rennen**. Fliegender Start mit 80 km/h mitten im Verkehr, und wer zuerst im Ziel ist, gewinnt. Dicht hinter dem Rivalen zieht dich der Windschatten mit.
 
@@ -126,13 +130,13 @@ Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten. Steig mit <kbd>C</k
 
 ### 港 Hafen
 
-Nachtdrift zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers leuchtet die Skyline. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Jeder hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht.
+Nachtdrift zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers leuchtet die Skyline. Fähre, Frachter und Schlepper ziehen vorbei, die Krane arbeiten, und zwischen den Containern sind Hafenarbeiter und ein Gabelstapler unterwegs. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Jeder hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht.
 
 <p align="center"><img src="bilder/hafen-neon.jpg" alt="Nasser Kai bei Nacht, unter dem roten Kran stehen getunte Autos und Leute vor einer Neonschrift" width="100%"></p>
 
 <p align="center"><img src="bilder/hafen-geist.jpg" alt="Driftzone am Sattelzug, das blaue Geisterauto fährt voraus" width="100%"></p>
 
-<p align="center"><img src="bilder/hafen-bucht.jpg" alt="Blick vom Kai über das Wasser auf Riesenrad, Hängebrücke und Skyline" width="100%"></p>
+<p align="center"><img src="bilder/hafen-bucht.jpg" alt="Blick vom Kai auf eine beleuchtete Fähre, dahinter Riesenrad, Hängebrücke und Skyline" width="100%"></p>
 
 ### 映画 Kinomodus
 
