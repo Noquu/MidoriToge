@@ -228,6 +228,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 
 - **Karosserie:** 11 Bodykits für alle Autos und dazu drei eigene für jedes Auto, zusammen 50, außerdem 11 Spoiler, dazu eine Heckjalousie, die zu jedem davon passt, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
 - **Scheiben:** Tönung für jedes Auto, nur hinten oder rundum
+- **Innenraum:** Rückbank raus oder komplett leer, dazu vier Überrollkäfige vom Bügel bis zum Rennkäfig, in Wagenfarbe oder elf eigenen Farben
 - **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop
 - **Räder:** 28 Felgen, sechs davon in glänzendem Chrom, dazu 17 Felgenfarben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
@@ -240,6 +241,8 @@ Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
 <p align="center"><img src="bilder/drift-designs.jpg" alt="Sechs Autos mit Drift-Designs in verschiedenen Farben" width="100%"></p>
 
 <p align="center"><img src="bilder/chromfelgen.jpg" alt="Roter Taifun Turbo in der Garage mit glänzenden Chromfelgen, rechts die Felgenauswahl" width="100%"></p>
+
+<p align="center"><img src="bilder/kaefig.jpg" alt="Weißer Yoru Turbo in der Garage mit pinkem Überrollkäfig und leerem Innenraum, rechts die Käfigfarben" width="100%"></p>
 
 | | |
 |:-:|:-:|
