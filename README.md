@@ -68,6 +68,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 
 <p align="center"><img src="bilder/sternenhimmel.jpg" alt="Winternacht am Berg, über dem Vulkan die Milchstraße und eine Sternschnuppe" width="100%"></p>
 
+<p align="center"><img src="bilder/bambus-winternacht.jpg" alt="Verschneiter Bambuswald bei Nacht, am Ende der Straße ein rotes Torii und Himmelslaternen" width="100%"></p>
+
 <p align="center"><img src="bilder/donut.jpg" alt="Donut im eigenen Reifenrauch" width="100%"></p>
 
 <p align="center"><img src="bilder/bande.jpg" alt="Drift dicht an der Leitplanke im Abendlicht" width="100%"></p>
@@ -114,7 +116,7 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/rastplatz.jpg" alt="Nachtfahrt unter dem Rastplatz, der auf Stützen über der Stadtautobahn steht" width="100%"></p>
 
-<p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, davor die Hängebrücke" width="100%"></p>
+<p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, von der Hängebrücke aus gesehen, links das Riesenrad" width="100%"></p>
 
 <p align="center"><img src="bilder/tokio-abend.jpg" alt="Tokio bei Sonnenuntergang mit hellen Fenstern, bunter Reklame und einer Leuchtwand mit Koi" width="100%"></p>
 
