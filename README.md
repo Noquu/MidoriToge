@@ -71,7 +71,7 @@ Dazu laufen immer drei **Aufträge** gleichzeitig, ein leichter, ein mittlerer u
 
 ### 東京 Tokio Traffic
 
-Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. In der Bucht daneben dreht sich ein Riesenrad, das nachts in vier Lichtmustern leuchtet und die echte Uhrzeit zeigt. Nachts steigen über der Brücke 1.300 Drohnen auf und malen leuchtende Bilder in den Himmel. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
+Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. In der Bucht daneben dreht sich ein Riesenrad, das nachts in vier Lichtmustern leuchtet und die echte Uhrzeit zeigt. Nachts steigen über der Brücke 1.300 Drohnen auf und malen leuchtende Bilder in den Himmel. Unterwegs steht ein ganzer Rastplatz auf Stützen über der Fahrbahn, darunter bleibt es auch bei Regen und Schnee trocken. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
 
 | | |
 |:-:|:-:|
@@ -89,6 +89,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 <p align="center"><img src="bilder/riesenrad.jpg" alt="Riesenrad in Regenbogenfarben auf einer Insel in der Bucht, es spiegelt sich im Wasser" width="100%"></p>
 
 <p align="center"><img src="bilder/tunnel.jpg" alt="Hell erleuchteter Tunnel in Tokio mit Ventilatoren an der Decke" width="100%"></p>
+
+<p align="center"><img src="bilder/rastplatz.jpg" alt="Nachtfahrt unter dem Rastplatz, der auf Stützen über der Stadtautobahn steht" width="100%"></p>
 
 <p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, davor die Hängebrücke" width="100%"></p>
 
