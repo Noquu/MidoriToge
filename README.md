@@ -37,7 +37,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Schreintreppe** unter roten Toren | **Badehaus** am Straßenrand |
 | ![Teehaus mit Strohdach und rotem Schirm am Waldrand](bilder/teehaus-sommer.jpg) | ![Teehaus bei Nacht, warmes Licht fällt auf die Straße](bilder/teehaus-nacht.jpg) |
 | **Teehaus** mit Strohdach | **Nachts** leuchtet es warm auf die Straße |
-| ![Bambuswald mit rotem Torii](bilder/bambuswald.jpg) | ![Passstraße im Herbst mit rotem Ahorn und Efeu an der Stützmauer](bilder/herbst.jpg) |
+| ![Bambuswald mit rotem Torii](bilder/bambuswald.jpg) | ![Herbsttag am See mit Schäfchenwolken, Lampions und Laub auf der Straße, dahinter der Vulkan](bilder/herbst.jpg) |
 | **Bambuswald** mit Torii | **Herbst**, Ahornblätter wirbeln durch die Luft |
 | ![Weiße Burg hinter blühenden Kirschbäumen, daneben der Vulkan](bilder/burg.jpg) | ![Burg auf einem verschneiten Hügel im Abendlicht](bilder/burg-winter.jpg) |
 | **Burg** über dem Tal | **Winterabend** auf dem Burghügel |
