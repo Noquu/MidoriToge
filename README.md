@@ -43,7 +43,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Burg** über dem Tal | **Winterabend** auf dem Burghügel |
 | ![Hang mit bunten Blumenreihen in Violett, Gelb und Rot über einer Kurve mit Lampions](bilder/blumenfelder.jpg) | ![Dichter Dampf im Vulkantal hinter einem roten Torii](bilder/vulkantal.jpg) |
 | **Blumenfelder** am Hang | **Vulkantal** mit heißem Dampf |
-| ![Rosa Kirschbäume schließen sich über der Bergstraße](bilder/kirschtunnel.jpg) | ![Kahle, verschneite Bäume bilden einen Tunnel hinter einem roten Torii](bilder/schneetunnel.jpg) |
+| ![Rosa Kirschbäume mit geschwungenen Ästen vor einem roten Torii](bilder/kirschtunnel.jpg) | ![Kahle, verschneite Bäume neigen sich über die Straße, ihre Schatten liegen auf dem Asphalt](bilder/schneetunnel.jpg) |
 | **Baumtunnel** aus Kirschblüten | **Verschneiter Tunnel** im Winter |
 | ![Riesige grüne Buddha-Statue auf einer Terrasse mit Steinlaternen](bilder/buddha-tag.jpg) | ![Angestrahlte Buddha-Statue in einer Herbstnacht, darüber Himmelslaternen](bilder/buddha-nacht.jpg) |
 | **Buddha-Statue** über dem Tal | **Nachts** wird sie angestrahlt |
