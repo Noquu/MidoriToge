@@ -142,7 +142,7 @@ Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im A
 
 ### 港 Hafen
 
-Drifte bei Nacht oder im Abendrot zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers leuchtet die Skyline. Fähre, Frachter und Schlepper ziehen vorbei, die Krane arbeiten, und zwischen den Containern sind Hafenarbeiter und ein Gabelstapler unterwegs. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Jeder hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht.
+Drifte bei Nacht oder im Abendrot zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers leuchtet die Skyline. Fähre, Frachter und Schlepper ziehen vorbei, die Krane arbeiten, und zwischen den Containern sind Hafenarbeiter und ein Gabelstapler unterwegs. Durch die offenen Tore siehst du in die Lagerhalle mit ihren vollen Hochregalen. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Jeder hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht.
 
 <p align="center"><img src="bilder/hafen-neon.jpg" alt="Nasser Kai bei Nacht, unter dem roten Kran stehen getunte Autos und Leute vor einer Neonschrift" width="100%"></p>
 
