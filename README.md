@@ -198,11 +198,11 @@ Zurücklehnen und zuschauen: Das Auto driftet von allein den Berg hinunter, du s
 
 ## Autos
 
-Du startest mit dem **Hachi** und dem **Kei Tora**. 15 weitere Autos verdienst du dir, vom kleinen Mame R bis zum Tenrai, dem schnellsten Auto im Spiel. Dazu kommen zwei Motorräder. Neue Modelle folgen nach und nach.
+Du startest mit dem **Hachi** und dem **Kei Tora**. 15 weitere Autos verdienst du dir, vom kleinen Mame R bis zum Tenrai, dem schnellsten Auto im Spiel. Dazu kommen zwei Motorräder. Bevor du kaufst, darfst du jedes Fahrzeug einmal **Probe fahren**. Neue Modelle folgen nach und nach.
 
 <p align="center"><img src="bilder/hachi.jpg" alt="Schwarz-weißer Hachi auf der Passstraße, am Hang blühen Hortensien" width="100%"></p>
 
-<p align="center"><img src="bilder/autohaus.jpg" alt="Autohaus mit 17 Autos und 2 Motorrädern" width="100%"></p>
+<p align="center"><img src="bilder/autohaus.jpg" alt="Autohaus mit 17 Autos nach Preis geordnet, rechts der Raijin mit dem Knopf Einmal Probe fahren" width="100%"></p>
 
 <p align="center"><img src="bilder/baron.jpg" alt="Baron V8 mit Fastback-Heck auf der Stadtautobahn in Tokio" width="100%"></p>
 
@@ -255,7 +255,7 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. 15 weitere Autos verdienst d
 | ![Motorrad in tiefer Schräglage unter einem roten Torii im Bambuswald](bilder/motorrad.jpg) | ![Blick über den Lenker eines blauen Motorrads in einer verschneiten Kurve](bilder/motorrad-lenker.jpg) |
 | **Tonbo R** im Bambuswald | **Kamakiri** aus der Fahrersicht |
 
-Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot. Das große Display in der Mitte zeigt, welche Musik du gerade auf deinem PC hörst, mit Titel und Cover. Das bleibt auf deinem PC und lässt sich in den Einstellungen abschalten.
+Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die linke greift beim Schalten sichtbar zum Schalthebel, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot. Das große Display in der Mitte zeigt, welche Musik du gerade auf deinem PC hörst, mit Titel und Cover. Das bleibt auf deinem PC und lässt sich in den Einstellungen abschalten. Abstand, Höhe, Neigung und Blickfeld der Kamera stellst du für innen und außen getrennt ein.
 
 <p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz am Bergpass, das Navi zeigt die nächste Kurve und das Display die laufende Musik" width="100%"></p>
 
@@ -283,6 +283,8 @@ Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
 <p align="center"><img src="bilder/chromfelgen.jpg" alt="Roter Taifun Turbo in der Garage mit glänzenden Chromfelgen, rechts die Felgenauswahl" width="100%"></p>
 
 <p align="center"><img src="bilder/kaefig.jpg" alt="Weißer Yoru Turbo in der Garage mit pinkem Überrollkäfig und leerem Innenraum, rechts die Käfigfarben" width="100%"></p>
+
+<p align="center"><img src="bilder/figur.jpg" alt="Eigene Figur mit Helm und rotem Kapuzenpulli neben dem Hachi, rechts die Auswahl der Helme" width="100%"></p>
 
 <p align="center"><img src="bilder/motorraum.jpg" alt="Yoru Turbo in der Garage mit offener Haube, offenen Türen und rotem Ventildeckel, daneben die eigene Figur mit Helm" width="100%"></p>
 
