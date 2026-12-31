@@ -216,11 +216,11 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst 
 
 </details>
 
-Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot.
+Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot. Das große Display in der Mitte zeigt, welche Musik du gerade auf deinem PC hörst, mit Titel und Cover. Das bleibt auf deinem PC und lässt sich in den Einstellungen abschalten.
 
-<p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz am Bergpass, Hände am Lenkrad, ein Navi zeigt die nächste Kurve" width="100%"></p>
+<p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz am Bergpass, das Navi zeigt die nächste Kurve und das Display die laufende Musik" width="100%"></p>
 
-<p align="center"><img src="bilder/cockpit-nacht.jpg" alt="Fahrersicht in einer Regennacht in Tokio, rot beleuchtete Instrumente und Tropfen auf der Seitenscheibe" width="100%"></p>
+<p align="center"><img src="bilder/cockpit-nacht.jpg" alt="Fahrersicht bei Nacht in Tokio, rot beleuchtete Instrumente und das Display mit der laufenden Musik" width="100%"></p>
 
 ## Tuning
 
