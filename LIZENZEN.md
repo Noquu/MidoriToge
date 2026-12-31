@@ -241,6 +241,24 @@ https://sketchfab.com/3d-models/nissan-180sx-game-ready-0d599d12d6fb4b12b4f54972
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Karosserieform an Front, Haube, Kotflügeln, Dach und Heckschürze verändert, Klappscheinwerfer halb geöffnet, Leuchten und Kühlergrill neu gestaltet, Flächen verfeinert, Lackierung, Räder, Bremsen, Heckflügel, Auspuff, Kennzeichen und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken.
 
+Fahrzeugmodell "Rotary" (modelle/rotary.bin, modelle/rotary-s.bin)
+Bearbeitung von "Mazda RX-7" von wallon
+https://sketchfab.com/3d-models/mazda-rx-7-45cb02e634ed477a9a04bb19813443f2
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Kotflügeln, Dach und Heck verändert, Leuchten neu gestaltet, Klappscheinwerfer beweglich gemacht, Flächen verfeinert, Lackierung, Räder, Bremsen, Auspuff, Kennzeichen, Embleme, Schriftzüge, Heckwischer und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Kaeru Turbo" (modelle/kaeru.bin, modelle/kaeru-s.bin)
+Bearbeitung von "Porsche 911 (930) Turbo 1975" von Lexyc16
+https://sketchfab.com/3d-models/porsche-911-930-turbo-1975-de1ffd344c41481892511f7fd332c136
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Dach, Kotflügeln und Heck verändert, Scheinwerfer, Rückleuchten und Heckblende neu gestaltet, Stoßstangenecken geglättet, Lamellen vor die hinteren Seitenfenster gesetzt, Heckflügel durch eine glatte Klappe mit zwei Gittern ersetzt, Lackierung, Räder, Auspuff, Kennzeichen, Embleme, Schriftzüge und Innenraum entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Tenrai" (modelle/tenrai.bin, modelle/tenrai-s.bin)
+Bearbeitung von "Koenigsegg One1 low poly" von jkazulyblanco
+https://sketchfab.com/3d-models/koenigsegg-one1-low-poly-8d253a7f43404113838d72c7fc9cfa94
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform leicht verändert, Embleme, Schriftzüge, Räder, Bremsen, Kennzeichen und Innenraum entfernt, Lackierung und Leuchten neu, Motorklappe im Heck eingeschnitten, Spiegelglas ergänzt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken, vereinfachte Fassung ergänzt.
+
 Verkehrsautos (modelle/npc.bin)
 Vereinfachte Fassungen der oben genannten Modelle Falke Kaiser, Raijin, Ryu GT, Taifun Turbo, Kitsune V6 und Mame R. Ersteller, Quellen und Lizenz (CC BY 4.0) wie dort angegeben.
 Änderungen: zusätzlich zu den dort genannten Dreiecke verringert, Teile zusammengefasst, Räder und Innenraum weggelassen, Farben des Verkehrs.
@@ -281,6 +299,12 @@ Bearbeitung von "Tech Scavenger Hood" von Lagst
 https://sketchfab.com/3d-models/tech-scavenger-hood-e5c7706f40604a0aad36e366c400c67b
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: an die Spielfigur angepasst, Maske dunkel gefärbt, Textur verkleinert, vereinfachte Fassungen ergänzt.
+
+Fahrzeugmodell "Tsubame" (modelle/tsubame.bin, modelle/tsubame-s.bin)
+Bearbeitung von "1991 Honda Civic EG6" von rifdanzz
+https://sketchfab.com/3d-models/1991-honda-civic-eg6-f81da34570b145deb463fa091604d251
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Karosserieform an Front, Haube und Kotflügeln verändert, Flächen verfeinert, Leuchten und Kühlergrill neu gestaltet, Dachspoiler, Räder, Auspuff und Kennzeichen entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken.
 ```
 
 ## Texturen und Himmel
