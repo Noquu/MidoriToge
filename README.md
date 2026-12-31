@@ -27,7 +27,7 @@ Im Kassettenregal suchst du aus, wohin es geht. Jede Strecke hat ihr eigenes Tit
 
 ### 峠 Der Bergpass
 
-Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Manchmal schließen sich die Baumkronen zu einem Tunnel über der Straße. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode, ein Glockenturm, ein dampfender Ramen-Wagen, eine alte Bushaltestelle oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal, und zwischen den Bäumen sitzt eine riesige Buddha-Statue. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Mit etwas Glück siehst du auch Hirsche und Affen. In klaren Herbst- und Winternächten steigen beim **Laternenfest** Hunderte Himmelslaternen auf. Abends zieht das Licht unterwegs von Gold über Abendglut bis zur violetten Dämmerung, und bei Regen wechseln sich Niesel mit Regenbogen und dunkle Schauer ab. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
+Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er sein Gesicht: Kirschallee, Bergwiese, alte Zedern, Birkenwald, bunte Blumenfelder, ein dampfendes Vulkantal. Manchmal schließen sich die Baumkronen zu einem Tunnel über der Straße. Hinter der nächsten Kurve liegt ein Bambuswald, ein Dorf mit Strohdächern, ein Wasserfall, ein Badehaus, ein Teehaus, eine Pagode, ein Glockenturm, ein dampfender Ramen-Wagen, eine alte Bushaltestelle oder eine rote Bogenbrücke über einem Gebirgsbach, und unten im Tal glitzert ein See. Auf einem Hügel gegenüber wacht eine weiße Burg über das Tal, und zwischen den Bäumen sitzt eine riesige Buddha-Statue. Hoch über der Straße fährt ein kleiner Zug über eine rote Eisenbahnbrücke. Am Straßenrand sitzen Krähen, Tauben und Silberreiher und fliegen auf, wenn du kommst. Mit etwas Glück siehst du auch Hirsche und Affen. In klaren Herbst- und Winternächten steigen beim **Laternenfest** Hunderte Himmelslaternen auf. Vom 31. Dezember bis 2. Januar gibt es nachts dazu ein **Silvesterfeuerwerk**, am Berg und in Tokio, und das Garagentor ist festlich geschmückt. Abends zieht das Licht unterwegs von Gold über Abendglut bis zur violetten Dämmerung, und bei Regen wechseln sich Niesel mit Regenbogen und dunkle Schauer ab. Je dichter du an der Bande driftest, desto mehr DP gibt es, bis zum Dreifachen. Wer mit weniger Fahrhilfe driftet, bekommt noch mehr. In den Torii-Zonen zählt jeder Drift doppelt, und an den Lampion-Kurven jubeln Zuschauer für Extra-DP. Und wenn die Straße frei ist, drehst du mit <kbd>Q</kbd> ein paar Donuts.
 
 | | |
 |:-:|:-:|
@@ -78,6 +78,11 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 <p align="center"><img src="bilder/voegel.jpg" alt="Tauben fliegen vor dem Auto auf, dahinter ein rotes Torii und der See" width="100%"></p>
 
 <p align="center"><img src="bilder/laternenfest.jpg" alt="Laternenfest in einer Herbstnacht, leuchtende Himmelslaternen über der Bergstraße" width="100%"></p>
+
+| | |
+|:-:|:-:|
+| ![Feuerwerk und Himmelslaternen über dem verschneiten See](bilder/silvester.jpg) | ![Garagentor mit Strohseil und Bambusschmuck, dahinter der Garten](bilder/neujahr-garage.jpg) |
+| **Silvester** am Berg | **Neujahrsschmuck** am Garagentor |
 
 <p align="center"><img src="bilder/sternenhimmel.jpg" alt="Winternacht am Berg, über dem Vulkan die Milchstraße und eine Sternschnuppe" width="100%"></p>
 
