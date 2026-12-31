@@ -300,6 +300,9 @@ https://sketchfab.com/3d-models/tech-scavenger-hood-e5c7706f40604a0aad36e366c400
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: an die Spielfigur angepasst, Maske dunkel gefärbt, Textur verkleinert, vereinfachte Fassungen ergänzt.
 
+Geh- und Laufbewegungen: Aufnahmen 07_04, 07_01, 07_12, 35_17 und 16_46 aus der CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), umgerechnet.
+Freigegeben für Forschung und kommerzielle Projekte. The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
 Fahrzeugmodell "Tsubame" (modelle/tsubame.bin, modelle/tsubame-s.bin)
 Bearbeitung von "1991 Honda Civic EG6" von rifdanzz
 https://sketchfab.com/3d-models/1991-honda-civic-eg6-f81da34570b145deb463fa091604d251
