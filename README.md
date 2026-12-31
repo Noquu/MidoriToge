@@ -113,7 +113,7 @@ Dazu laufen immer drei **Aufträge** gleichzeitig, ein leichter, ein mittlerer u
 
 ### 東京 Tokio Traffic
 
-Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. In der Bucht daneben dreht sich ein Riesenrad, das nachts in vier Lichtmustern leuchtet und die echte Uhrzeit zeigt. Nachts steigen über der Brücke 1.300 Drohnen auf und malen leuchtende Bilder in den Himmel. Unterwegs steht ein ganzer Rastplatz auf Stützen über der Fahrbahn, darunter bleibt es auch bei Regen und Schnee trocken. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen, bunten Lastwagen von acht erfundenen Firmen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Am linken Rand gibt es Haltebuchten für eine Pause, und nach einem Crash geht es an derselben Stelle weiter. Abzweige führen durch einen Tunnel auf die Gegenfahrbahn, wo dir der Verkehr entgegenkommt. Wer mag, schaltet in der Streckenwahl **Street Racer** ein: Ab und zu ziehen getunte Autos vorbei, und wenn du dranbleibst oder ihnen Lichthupe gibst, fährst du mit der Crew und sammelst DP. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
+Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hängebrücke. In der Bucht daneben dreht sich ein Riesenrad, das nachts in vier Lichtmustern leuchtet und die echte Uhrzeit zeigt. In einigen Tunneln ziehen sich LED-Linien an den Wänden entlang, die langsam von Türkis über Blau nach Pink wechseln. Nachts steigen über der Brücke 1.300 Drohnen auf und malen leuchtende Bilder in den Himmel. Unterwegs steht ein ganzer Rastplatz auf Stützen über der Fahrbahn, darunter bleibt es auch bei Regen und Schnee trocken. Hier geht es um Tempo und Lücken im Verkehr, zwischen Taxis, Bussen mit Fahrgästen, bunten Lastwagen von acht erfundenen Firmen und einem Streifenwagen. Wer länger schnell und sauber fährt, sammelt immer mehr DP. Mit <kbd>G</kbd> schaltest du den Driftmodus dazu. Am linken Rand gibt es Haltebuchten für eine Pause, und nach einem Crash geht es an derselben Stelle weiter. Abzweige führen durch einen Tunnel auf die Gegenfahrbahn, wo dir der Verkehr entgegenkommt. Wer mag, schaltet in der Streckenwahl **Street Racer** ein: Ab und zu ziehen getunte Autos vorbei, und wenn du dranbleibst oder ihnen Lichthupe gibst, fährst du mit der Crew und sammelst DP. Auch die Straßenbäume folgen den Jahreszeiten, von der Kirschblüte bis zum verschneiten Ast.
 
 | | |
 |:-:|:-:|
@@ -131,6 +131,8 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **3D-Leuchtwände** um die Hausecke | **Mautstellen** mit leuchtendem Dach |
 | ![Drohnen bilden ein rotes Torii mit Kirschblüten über der Hängebrücke](bilder/drohnen-torii.jpg) | ![Drohnen bilden ein rotes Driftauto am Nachthimmel über der Bucht](bilder/drohnen-auto.jpg) |
 | **Drohnenshow** über der Brücke | **Driftauto** aus lauter Lichtern |
+
+<p align="center"><img src="bilder/led-tunnel.jpg" alt="Fahrt durch einen Tunnel in Tokio, LED-Linien leuchten in Türkis und Violett an den Wänden und spiegeln sich auf der Straße" width="100%"></p>
 
 <p align="center"><img src="bilder/tokio-nacht.jpg" alt="Regennacht in Tokio, Neonreklamen spiegeln sich auf der nassen Autobahn" width="100%"></p>
 
