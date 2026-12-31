@@ -176,7 +176,7 @@ Zurücklehnen und zuschauen: Das Auto driftet von allein den Berg hinunter, du s
 
 ## Autos
 
-Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Neue Modelle kommen nach und nach dazu.
+Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Dazu kommen zwei Motorräder. Neue Modelle folgen nach und nach.
 
 <p align="center"><img src="bilder/hachi.jpg" alt="Schwarz-weißer Hachi auf der Passstraße, am Hang blühen Hortensien" width="100%"></p>
 
@@ -196,7 +196,7 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst 
 | **Yoru Turbo** mit Supercharger | **Falke Kaiser** |
 
 <details>
-<summary><b>Alle Autos und Preise</b></summary>
+<summary><b>Alle Autos, Motorräder und Preise</b></summary>
 
 | Auto | Was es ist | Preis |
 |:--|:--|--:|
@@ -213,8 +213,17 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst 
 | **Falke Kaiser** | Viertürige Sportlimousine mit Biturbo | 140.000 DP |
 | **Ryu GT** | Leichter Mittelmotor-Sportler | 170.000 DP |
 | **Oni GT** | Flacher Supersportler | 240.000 DP |
+| **Tonbo R** | Supersport-Motorrad | 52.000 DP |
+| **Kamakiri** | Kantiges Motorrad | 85.000 DP |
 
 </details>
+
+**Motorräder:** Mit dem Tonbo R und dem Kamakiri legst du dich tief in die Kurve. Leertaste mit Gas hebt das Vorderrad, und für Wheelies und Schräglage gibt es DP.
+
+| | |
+|:-:|:-:|
+| ![Motorrad in tiefer Schräglage unter einem roten Torii im Bambuswald](bilder/motorrad.jpg) | ![Blick über den Lenker eines blauen Motorrads in einer verschneiten Kurve](bilder/motorrad-lenker.jpg) |
+| **Tonbo R** im Bambuswald | **Kamakiri** aus der Fahrersicht |
 
 Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot. Das große Display in der Mitte zeigt, welche Musik du gerade auf deinem PC hörst, mit Titel und Cover. Das bleibt auf deinem PC und lässt sich in den Einstellungen abschalten.
 
@@ -234,7 +243,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Räder:** 28 Felgen, sechs davon in glänzendem Chrom, dazu 17 Felgenfarben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
-- **Figur:** Helme, Kleidung und Farben für deinen Fahrer
+- **Figur:** Mann oder Frau, mit Helmen, Masken, Kapuzen, Kleidung und Farben
 - **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
 
 Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
@@ -271,7 +280,7 @@ Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult
 
 ## Mit Freunden cruisen
 
-Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften oder euch beim **Carmeet** treffen. Am Berg fahrt ihr mit <kbd>X</kbd> auch im **Tandem**: Der Vordere führt, der Hintere hängt sich dicht dran, das Spiel lenkt für ihn, und beide sammeln DP. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften oder euch beim **Carmeet** treffen. In Tokio kann der Host Street Racer einschalten. Am Berg fahrt ihr mit <kbd>X</kbd> auch im **Tandem**: Der Vordere führt, der Hintere hängt sich dicht dran, das Spiel lenkt für ihn, und beide sammeln DP. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
 
 <p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
 
@@ -292,7 +301,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 | Taste | | Controller |
 |:-:|:--|:-:|
 | <kbd>A</kbd> <kbd>D</kbd> oder <kbd>←</kbd> <kbd>→</kbd> | Lenken | Linker Stick |
-| <kbd>Leertaste</kbd> | Driften (halten) | A / Kreuz |
+| <kbd>Leertaste</kbd> | Driften (halten), auf dem Motorrad mit Gas das Vorderrad heben | A / Kreuz |
 | <kbd>W</kbd> | Vollgas halten, sonst gibt das Auto selbst Gas | RT / R2 |
 | <kbd>S</kbd> | Bremsen, im Stand halten für rückwärts | LT / L2 |
 | <kbd>V</kbd> oder <kbd>C</kbd> | Kamera wechseln | Y / Dreieck |
