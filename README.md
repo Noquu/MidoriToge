@@ -176,11 +176,11 @@ Zurücklehnen und zuschauen: Das Auto driftet von allein den Berg hinunter, du s
 
 ## Autos
 
-Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst du dir, vom kleinen Mame R bis zum flachen Oni GT. Dazu kommen zwei Motorräder. Neue Modelle folgen nach und nach.
+Du startest mit dem **Hachi** und dem **Kei Tora**. 15 weitere Autos verdienst du dir, vom kleinen Mame R bis zum Tenrai, dem schnellsten Auto im Spiel. Dazu kommen zwei Motorräder. Neue Modelle folgen nach und nach.
 
 <p align="center"><img src="bilder/hachi.jpg" alt="Schwarz-weißer Hachi auf der Passstraße, am Hang blühen Hortensien" width="100%"></p>
 
-<p align="center"><img src="bilder/autohaus.jpg" alt="Autohaus mit allen 13 Autos" width="100%"></p>
+<p align="center"><img src="bilder/autohaus.jpg" alt="Autohaus mit 17 Autos und 2 Motorrädern" width="100%"></p>
 
 <p align="center"><img src="bilder/baron.jpg" alt="Baron V8 mit Fastback-Heck auf der Stadtautobahn in Tokio" width="100%"></p>
 
@@ -194,6 +194,10 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst 
 | **Mame R** | **Falke** |
 | ![Weißer Yoru Turbo mit Supercharger in der Garage](bilder/yoru.jpg) | ![Grüner Falke Kaiser in der Garage](bilder/falke-kaiser.jpg) |
 | **Yoru Turbo** mit Supercharger | **Falke Kaiser** |
+| ![Gelber Rotary auf der Bergstraße vor blühenden Hortensien](bilder/rotary.jpg) | ![Roter Tsubame auf der Bergstraße](bilder/tsubame.jpg) |
+| **Rotary** | **Tsubame** |
+| ![Grüner Kaeru Turbo von hinten mit Flammen aus dem Auspuff](bilder/kaeru.jpg) | ![Roter Tenrai von hinten in der Dämmerung, eine Flamme schlägt aus dem Auspuff](bilder/tenrai.jpg) |
+| **Kaeru Turbo** | **Tenrai** |
 
 <details>
 <summary><b>Alle Autos, Motorräder und Preise</b></summary>
@@ -203,16 +207,20 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. Elf weitere Autos verdienst 
 | **Hachi** | Leichtes Coupé, Heckantrieb | dabei |
 | **Kei Tora** | Mini-Pick-up vom Reisbauern | dabei |
 | **Mame R** | Kleiner Flitzer, dreht hoch | 25.000 DP |
+| **Tsubame** | Leichter Kompakter, auf Heckantrieb umgebaut | 28.000 DP |
 | **Yoru Turbo** | Leichtes Driftcoupé mit Schlafaugen | 34.000 DP |
 | **Shogun JX** | Viertürige Driftlimousine | 38.000 DP |
 | **Falke** | Kompaktes Coupé mit Reihensechser | 48.000 DP |
 | **Kitsune V6** | Breites Coupé mit kurzem Heck | 60.000 DP |
+| **Rotary** | Runde Form, Wankelmotor, Klappscheinwerfer | 65.000 DP |
 | **Taifun Turbo** | Rundes Turbo-Coupé mit Reihensechser | 90.000 DP |
+| **Kaeru Turbo** | Heckmotor-Coupé, auf Wunsch extrem breit | 95.000 DP |
 | **Baron V8** | Fastback aus den Sechzigern mit Achtzylinder | 98.000 DP |
 | **Raijin** | Kantiger Kraftprotz | 120.000 DP |
 | **Falke Kaiser** | Viertürige Sportlimousine mit Biturbo | 140.000 DP |
 | **Ryu GT** | Leichter Mittelmotor-Sportler | 170.000 DP |
 | **Oni GT** | Flacher Supersportler | 240.000 DP |
+| **Tenrai** | Hypercar mit Biturbo-Achtzylinder | 750.000 DP |
 | **Tonbo R** | Supersport-Motorrad | 52.000 DP |
 | **Kamakiri** | Kantiges Motorrad | 85.000 DP |
 
@@ -235,11 +243,11 @@ Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter
 
 Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 
-- **Karosserie:** 11 Bodykits für alle Autos und dazu drei eigene für jedes Auto, zusammen 50, außerdem 11 Spoiler, dazu eine Heckjalousie, die zu jedem davon passt, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
+- **Karosserie:** 11 Bodykits für alle Autos und dazu drei eigene für jedes Auto, zusammen 62, außerdem 11 Spoiler, dazu eine Heckjalousie, die zu jedem davon passt, Motorhauben mit Lufthutze, Schlitzen, aus Carbon oder mit Supercharger, dessen Klappen mit dem Gas öffnen
 - **Scheiben:** Tönung für jedes Auto, nur hinten oder rundum
 - **Innenraum:** Rückbank raus oder komplett leer, dazu vier Überrollkäfige vom Bügel bis zum Rennkäfig, in Wagenfarbe oder elf eigenen Farben
 - **Motorraum:** Haube und Türen lassen sich öffnen. Darunter liegt ein richtiger Motor, bei den meisten Autos mit Ventildeckel, Ansaugung und Motorraum nach deinem Geschmack
-- **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop
+- **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop, auch der Rotary hat Klappscheinwerfer
 - **Räder:** 28 Felgen, sechs davon in glänzendem Chrom, dazu 17 Felgenfarben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
