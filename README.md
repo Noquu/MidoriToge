@@ -312,11 +312,13 @@ Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult
 
 ## Mit Freunden cruisen
 
-Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften oder euch beim **Carmeet** treffen. In Tokio kann der Host Street Racer einschalten. Am Berg fahrt ihr mit <kbd>X</kbd> auch im **Tandem**: Der Vordere führt, der Hintere hängt sich dicht dran, das Spiel lenkt für ihn, und beide sammeln DP. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften oder euch beim **Carmeet** treffen. In Tokio kann der Host Street Racer einschalten. Am Berg fahrt ihr mit <kbd>X</kbd> auch im **Tandem**: Der Vordere führt, der Hintere hängt sich dicht dran, das Spiel lenkt für ihn, und beide sammeln DP. Wer es wissen will, fordert mit <kbd>B</kbd> einen Freund zum **Drift-Duell** heraus: Ihr wählt den Einsatz bis 50.000 DP und eine Strecke von ein bis drei Kilometern, und wer im Ziel mehr Driftpunkte hat, bekommt die DP des anderen. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
 
 <p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
 
 <p align="center"><img src="bilder/tandem.jpg" alt="Zwei Autos driften im Tandem dicht hintereinander über den verschneiten Bergpass" width="100%"></p>
+
+<p align="center"><img src="bilder/freunde-duell.jpg" alt="Drift-Duell am Bergpass, ein rotes Auto im Rauch neben dem blauen Auto eines Freundes, oben die Punkte beider Fahrer" width="100%"></p>
 
 ## Und außerdem
 
@@ -347,6 +349,7 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 | <kbd>G</kbd> | Driftmodus in Tokio | |
 | <kbd>N</kbd> | Nächster Song | |
 | <kbd>X</kbd> | Tandem in der Lobby am Berg | Steuerkreuz hoch |
+| <kbd>B</kbd> | Drift-Duell in der Lobby am Berg | Pause, dann Lobby |
 | <kbd>O</kbd> | Fotomodus | |
 | <kbd>V</kbd> nach dem Crash | Crash in Zeitlupe | |
 | <kbd>R</kbd> | Neu starten | |
