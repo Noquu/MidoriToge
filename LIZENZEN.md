@@ -172,7 +172,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Fahrzeugmodelle
+## Fahrzeugmodelle und Figuren
 
 ```text
 Innenraum (Sitze und Lenkrad) in Oni GT, Raijin, Falke und Baron V8
@@ -256,6 +256,31 @@ Bearbeitung von "Isuzu Erga Mio bus" von own.guest
 https://sketchfab.com/3d-models/isuzu-erga-mio-bus-050e8acd0bbc4da0902a8a874ef10fca
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: nur die Form verwendet, Größe und Verhältnisse angepasst, Räder und das gesamte Bild entfernt, Zeichnung mit Fenstern, Türen, Leuchten, Zielanzeige und Aufschriften neu gestaltet, vereinfachte Fassung ergänzt.
+
+Fahrzeugmodell "Tonbo R" (modelle/tonbo.bin, modelle/tonbo-s.bin)
+Bearbeitung von "Motorcycle Ducati Racing sportbike" von 3dUVpro
+https://sketchfab.com/3d-models/motorcycle-ducati-racing-sportbike-9950645796dd4a7a879e4b22a2c2e383
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Embleme, Schriftzüge und alle Bilder entfernt, Lackierung, Räder, Leuchten, Lenker und Display neu gestaltet, Teile neu gruppiert, vereinfachte Fassung ergänzt. Laut Ersteller mit Hilfe von KI (Meshy) erzeugt.
+
+Fahrzeugmodell "Kamakiri" (modelle/kamakiri.bin, modelle/kamakiri-s.bin)
+Bearbeitung von "BMW RR 1000" von lsalcedo
+https://sketchfab.com/3d-models/bmw-rr-1000-a182dd8acd07492f8f87bcc88637ddbb
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: nur die Form verwendet, Embleme, Schriftzüge und alle Bilder entfernt, Lackierung, Räder, Leuchten und Display neu gestaltet, Teile neu gruppiert, vereinfachte Fassung ergänzt.
+
+
+Spielfiguren (modelle/figur.bin)
+Bearbeitung von "Spider Girl, Streetwear 3D Character" von vsevideovalera
+https://sketchfab.com/3d-models/spider-girl-streetwear-3d-character-1fb5577456334fd582e09fcab22c5e5d
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: Maske, Augen, Muster und alle Zeichen entfernt, Kleidung in einzelne Teile getrennt und zu weiteren Kleidungsstücken umgebaut, eigene Helme, Masken und Zubehör ergänzt, Farben, Stoffe und Haltung neu, vereinfachte Fassungen ergänzt.
+
+Technikmaske und Kapuze "Schrottsammler" (modelle/figur.bin, modelle/figur.webp)
+Bearbeitung von "Tech Scavenger Hood" von Lagst
+https://sketchfab.com/3d-models/tech-scavenger-hood-e5c7706f40604a0aad36e366c400c67b
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Änderungen: an die Spielfigur angepasst, Maske dunkel gefärbt, Textur verkleinert, vereinfachte Fassungen ergänzt.
 ```
 
 ## Texturen und Himmel
