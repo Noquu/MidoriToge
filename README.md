@@ -81,6 +81,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | ![Hachi auf der Bergstraße im Herbst, Lampions über der Kurve und dahinter der Fuji mit Schnee am Gipfel](bilder/fuji-herbst.jpg) | ![Bergstraße zwischen bunten Blumenfeldern, darüber eine Seilbahn und im Dunst der Fuji](bilder/fuji-blumen.jpg) |
 | **Fuji** im Herbst | **Seilbahn** über den Blumenfeldern |
 
+<p align="center"><img src="bilder/holzplatz.jpg" alt="Holzplatz an der Bergstraße mit Baumstämmen, gelbem Greifbagger und zwei Waldarbeitern, dahinter Blumenfelder" width="100%"></p>
+
 <p align="center"><img src="bilder/voegel.jpg" alt="Tauben fliegen vor dem Auto auf, dahinter ein rotes Torii und der See" width="100%"></p>
 
 <p align="center"><img src="bilder/laternenfest.jpg" alt="Laternenfest in einer Herbstnacht, leuchtende Himmelslaternen über der Bergstraße" width="100%"></p>
@@ -163,7 +165,9 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 ### 駐車場 Carmeet
 
-Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im Abendrot. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen. Danach driftest du über die runden Rampen wieder hinunter.
+Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im Abendrot. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen und siehst sie neben dir lenken. Danach driftest du über die runden Rampen wieder hinunter.
+
+<p align="center"><img src="bilder/mitfahren.jpg" alt="Blick vom Beifahrersitz im Parkhaus, daneben lenkt ein Freund mit weißem Helm und roter Jacke" width="100%"></p>
 
 <p align="center"><img src="bilder/carmeet.jpg" alt="Fahrt durch das Parkhaus, links und rechts getunte Autos mit Unterbodenlicht und Leute" width="100%"></p>
 
