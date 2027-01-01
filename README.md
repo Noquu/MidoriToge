@@ -80,8 +80,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Fuchsschrein** mit Torii-Gasse | **Automatenecke** mit alter Telefonzelle |
 | ![Hachi fährt durch eine Galerie, rechts rote Holzstützen mit gelben Papierlaternen](bilder/galerie-laternen.jpg) | ![Galerie mit dunklen Holzbalken, zwischen den Stützen ein altes Dorfhaus](bilder/galerie-holz.jpg) |
 | **Galerie** mit Papierlaternen | **Galerie** mit dunklen Holzbalken |
-| ![Hachi auf der Bergstraße im Herbst, Lampions über der Kurve und dahinter der Fuji mit Schnee am Gipfel](bilder/fuji-herbst.jpg) | ![Bergstraße zwischen bunten Blumenfeldern, darüber eine Seilbahn und im Dunst der Fuji](bilder/fuji-blumen.jpg) |
-| **Fuji** im Herbst | **Seilbahn** über den Blumenfeldern |
+| ![Hachi in einer Kurve am See, rechts eine rote Pagode, dahinter im Dunst der Fuji](bilder/fuji-see.jpg) | ![Hachi vor einem Hang voller violetter, gelber und rosa Blumen, links ein Dorf mit Strohdachhaus](bilder/blumenhang.jpg) |
+| **Fuji** über dem See | **Blumenhang** hinter dem Dorf |
 | ![Hachi fährt auf eine Wassermühle mit Reetdach zu, daneben weißes Blütengras, dahinter Seilbahn und Fuji](bilder/wassermuehle.jpg) | ![Wassermühle im roten Abendlicht, dahinter der Fuji](bilder/wassermuehle-abend.jpg) |
 | **Wassermühle** in der Kurve | **Abendrot** hinter der Mühle |
 | ![Hachi im Herbst vor einem Dorf mit Strohdachhaus, am Himmel drei Heißluftballons](bilder/ballons-herbst.jpg) | ![Leuchtende Heißluftballons in der Dämmerung über dem Birkenwald und dem Fuji](bilder/ballons-abend.jpg) |
@@ -347,7 +347,7 @@ Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen. Was s
 
 <p align="center"><img src="bilder/figur.jpg" alt="Eigene Figur in der Garage mit weißem Helm, rot-weißer Kapuzenjacke und Jeans neben dem Hachi" width="100%"></p>
 
-<p align="center"><img src="bilder/fahrer.jpg" alt="Eigene Figur mit weißem Helm und roter Jacke am Steuer eines silberblauen Autos, dahinter eine Bushaltestelle" width="100%"></p>
+<p align="center"><img src="bilder/fahrer.jpg" alt="Eigene Figur mit weißem Helm und roter Jacke am Steuer eines blauen Autos, dahinter eine Bushaltestelle" width="100%"></p>
 
 <p align="center"><img src="bilder/motorraum.jpg" alt="Yoru Turbo in der Garage mit offener Haube, offenen Türen und rotem Ventildeckel, daneben die eigene Figur mit Helm" width="100%"></p>
 
