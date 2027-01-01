@@ -55,6 +55,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Frühlingsnacht** unter Kirschblüten | **Herbstnacht** unter rotem Ahorn |
 | ![Regenbogen über der nassen Bergstraße zwischen Blumenfeldern](bilder/regenbogen.jpg) | ![Mauer aus Feldsteinen an einer nassen Kurve vor einem roten Torii](bilder/steinmauer.jpg) |
 | **Regenbogen** im Nieselregen | **Steinmauern** am Hang |
+| ![Hachi in einer Sommerkurve unter grünen Bäumen, ihre Schatten liegen auf dem Asphalt](bilder/sommerkurve.jpg) | ![Hachi fährt bei Sonnenuntergang auf ein Dorf zu, darüber Heißluftballons](bilder/dorf-abend.jpg) |
+| **Sommer** im Schatten der Bäume | **Abendsonne** über dem Dorf |
 
 <p align="center"><img src="bilder/abendglut.jpg" alt="Abendglut am Berg, Kirschbäume rahmen den Vulkan und das Dorf ein, darüber der Mond" width="100%"></p>
 
@@ -426,6 +428,8 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 | <kbd>F</kbd> | Bilder pro Sekunde anzeigen | |
 | <kbd>F11</kbd> | Vollbild | |
 | <kbd>Esc</kbd> | Pause | Start / Options |
+
+Die Tasten am Controller kannst du in den Einstellungen unter **Controller** ändern.
 
 ## Updates
 
