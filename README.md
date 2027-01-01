@@ -209,7 +209,7 @@ Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im A
 
 ### 港 Hafen
 
-Drifte am Tag, im Abendrot oder bei Nacht zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers steht die Skyline, die abends im Abendrot glüht und nachts leuchtet. Fähre, Frachter und Schlepper ziehen vorbei, in der Bucht dreht sich der Lichtstrahl eines Leuchtturms, am Kai fliegen Möwen vor dem Auto auf, die Krane arbeiten, und zwischen den Containern sind Hafenarbeiter und ein Gabelstapler unterwegs, dazu stehen dort ein großer Containerstapler und Sattelzüge. Durch die offenen Tore siehst du in die Lagerhalle mit ihren vollen Hochregalen. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Jeder hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht, und wenn es regnet, spannen die Leute bunte Schirme auf.
+Drifte am Tag, im Abendrot oder bei Nacht zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers steht die Skyline, die abends im Abendrot glüht und nachts leuchtet. Fähre, Frachter und Schlepper ziehen vorbei, in der Bucht dreht sich der Lichtstrahl eines Leuchtturms, am Kai fliegen Möwen vor dem Auto auf, die Krane arbeiten, und zwischen den Containern sind Hafenarbeiter und ein Gabelstapler unterwegs, dazu stehen dort ein großer Containerstapler und Sattelzüge. Durch die offenen Tore siehst du in die Lagerhalle mit ihren vollen Hochregalen. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Zwei große LED-Wände zeigen beim Driften live deinen Winkel und die Punkte, sonst Zone, Zeit und Bestzeit. Jeder Kurs hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht, und wenn es regnet, spannen die Leute bunte Schirme auf.
 
 <p align="center"><img src="bilder/hafen-neon.jpg" alt="Nasser Kai bei Nacht, unter dem roten Kran stehen getunte Autos und Leute vor einer Neonschrift" width="100%"></p>
 
@@ -225,6 +225,8 @@ Drifte am Tag, im Abendrot oder bei Nacht zwischen Kränen, Containern und einem
 | **Sattelzug** unter dem Kran | **Abend** zwischen den Containern |
 | ![Blauer und roter Hafenkran mit Treppen und Laufstegen im Abendrot, dahinter das Containerschiff](bilder/hafenkrane.jpg) | ![Gelber Containerstapler vor hohen Stapeln bunter Container](bilder/containerstapler.jpg) |
 | **Krane** mit Treppen und Laufstegen | **Containerstapler** auf dem Platz |
+| ![Große LED-Wand über den Containern zeigt Driftwinkel und Punkte, auf dem nassen Boden spiegelt sie sich](bilder/led-wand-drift.jpg) | ![Hachi vor der zweiten LED-Wand mit dem Schriftzug Harbor Drift, daneben eine leuchtende Driftzone](bilder/led-wand.jpg) |
+| **LED-Wand** mit Winkel und Punkten | **Harbor Drift** vor dem Start |
 
 <p align="center"><img src="bilder/hafen-abend.jpg" alt="Gelber Sportwagen driftet im Abendrot am Hafen, dahinter jubelnde Zuschauer und das Riesenrad" width="100%"></p>
 
