@@ -321,7 +321,7 @@ Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
 
 ## Deine Garage
 
-Fünf Garagen, vom Hinterhof-Schuppen für drei Autos bis zur Hafenhalle aus Seecontainern für zehn. Dazu über 30 Deko-Stücke, vom Reifenstapel über Koi-Aquarium und Jukebox bis zur Samurai-Rüstung, und Hallenlicht in mehreren Farben. Vor dem Tor liegt ein ruhiger Garten, der sich mit Tageszeit und Jahreszeit verändert.
+Fünf Garagen, vom Hinterhof-Schuppen für drei Autos bis zur Hafenhalle aus Seecontainern für zehn. Dazu über 30 Deko-Stücke, vom Reifenstapel über Koi-Aquarium, Jukebox und Rennsimulator bis zur Samurai-Rüstung und einem Modell des Bergpasses, auf dem zwei Mini-Autos driften, und Hallenlicht in mehreren Farben. Vor dem Tor liegt ein ruhiger Garten, der sich mit Tageszeit und Jahreszeit verändert.
 
 Jedes Auto und jedes Motorrad führt sein eigenes **Fahrtenbuch**: gefahrene Kilometer, Höchsttempo, längster Drift oder Wheelie und beste Combo.
 
@@ -329,6 +329,8 @@ Jedes Auto und jedes Motorrad führt sein eigenes **Fahrtenbuch**: gefahrene Kil
 |:-:|:-:|
 | ![Garage bei Nacht mit spiegelndem Boden](bilder/garage.jpg) | ![Auswahl der Hallenlichter in der Garage](bilder/tuning.jpg) |
 | Der Boden spiegelt den ganzen Raum | **Hallenlicht** nach deinem Geschmack |
+| ![Hachi in der Garage, rechts ein Rennsimulator, an der Wand eine leuchtende Streckenkarte](bilder/garagendeko.jpg) | ![Modell des Bergpasses unter Glas mit Serpentinen, Bäumen und rotem Torii](bilder/diorama.jpg) |
+| **Rennsimulator** und Leuchtkarte | **Bergpass-Diorama** mit Mini-Autos |
 
 <p align="center"><img src="bilder/berg-loft.jpg" alt="Berg-Loft mit Holzwand und Blick in den Garten mit Steinlaternen, davor der Hachi und die eigene Figur mit Helm" width="100%"></p>
 
