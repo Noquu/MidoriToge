@@ -308,6 +308,32 @@ Bearbeitung von "1991 Honda Civic EG6" von rifdanzz
 https://sketchfab.com/3d-models/1991-honda-civic-eg6-f81da34570b145deb463fa091604d251
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Karosserieform an Front, Haube und Kotflügeln verändert, Flächen verfeinert, Leuchten und Kühlergrill neu gestaltet, Dachspoiler, Räder, Auspuff und Kennzeichen entfernt, Innenraum aus "Car Concept" (Khronos Group, CC BY 4.0, siehe oben) eingesetzt, Teile neu gruppiert, Schatten eingebacken.
+
+Kleidung, Kapuze und Schuhe (modelle/figur.bin, modelle/figur-kleid.webp)
+Bearbeitung von Figuren aus der "Microsoft Rocketbox Avatar Library", https://github.com/microsoft/Microsoft-Rocketbox
+Änderungen: nur Kleidung verwendet, auf die Spielfigur umgerechnet, Schriftzüge und Zeichen entfernt, Farben frei wählbar gemacht.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ## Texturen und Himmel

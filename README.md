@@ -277,7 +277,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Räder:** 28 Felgen, sechs davon in glänzendem Chrom, dazu 17 Felgenfarben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe
-- **Figur:** Mann oder Frau, mit Helmen, Masken, Kapuzen, Kleidung und Farben
+- **Figur:** Mann oder Frau, mit Helmen, Masken, Kapuzen und Farben, die Kleidung mit echten Falten, Nähten und Stoffen
 - **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
 
 Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
@@ -288,7 +288,7 @@ Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
 
 <p align="center"><img src="bilder/kaefig.jpg" alt="Weißer Yoru Turbo in der Garage mit pinkem Überrollkäfig und leerem Innenraum, rechts die Käfigfarben" width="100%"></p>
 
-<p align="center"><img src="bilder/figur.jpg" alt="Eigene Figur mit Helm und rotem Kapuzenpulli neben dem Hachi, rechts die Auswahl der Helme" width="100%"></p>
+<p align="center"><img src="bilder/figur.jpg" alt="Eigene Figur in der Garage mit weißem Helm, rot-weißer Kapuzenjacke und Jeans neben dem Hachi" width="100%"></p>
 
 <p align="center"><img src="bilder/motorraum.jpg" alt="Yoru Turbo in der Garage mit offener Haube, offenen Türen und rotem Ventildeckel, daneben die eigene Figur mit Helm" width="100%"></p>
 
