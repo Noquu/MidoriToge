@@ -57,6 +57,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Regenbogen** im Nieselregen | **Steinmauern** am Hang |
 | ![Hachi auf einer Sommerstraße unter grünen Bäumen, links eine Steinmauer, vorn Lampions](bilder/sommerkurve.jpg) | ![Hachi fährt bei Sonnenuntergang auf ein Dorf zu, darüber Heißluftballons](bilder/dorf-abend.jpg) |
 | **Sommer** im Schatten der Bäume | **Abendsonne** über dem Dorf |
+| ![Hachi vor einem Hang mit grünen Teereihen, dahinter eine Betongalerie und der Fuji](bilder/teefeld.jpg) | ![Hachi von schräg hinten vor einem alten Haus mit Ziegeldach, dahinter Zedern](bilder/dorf-mittag.jpg) |
+| **Teefelder** über der Steinmauer | **Ziegeldächer** am Dorfrand |
 
 <p align="center"><img src="bilder/abendglut.jpg" alt="Abendglut am Berg, Kirschbäume rahmen den Vulkan und das Dorf ein, darüber der Mond" width="100%"></p>
 
