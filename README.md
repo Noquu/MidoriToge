@@ -269,12 +269,14 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. 15 weitere Autos verdienst d
 
 </details>
 
-**Motorräder:** Mit dem Tonbo R und dem Kamakiri legst du dich tief in die Kurve. Leertaste mit Gas hebt das Vorderrad, und für Wheelies und Schräglage gibt es DP.
+**Motorräder:** Mit dem Tonbo R und dem Kamakiri legst du dich tief in die Kurve. Leertaste mit Gas hebt das Vorderrad, und für Wheelies und Schräglage gibt es DP. Das Display am Lenker zeigt Drehzahl, Gang, deine Schräglage und die nächste Kurve.
 
 | | |
 |:-:|:-:|
 | ![Motorrad in tiefer Schräglage unter einem roten Torii im Bambuswald](bilder/motorrad.jpg) | ![Blick über den Lenker eines roten Motorrads im Birkenwald, schwarze Handschuhe greifen um den Lenker](bilder/motorrad-lenker.jpg) |
 | **Tonbo R** im Bambuswald | **Tonbo R** aus der Fahrersicht |
+| ![Blick über den Lenker des blauen Kamakiri auf die Straße durch den Bambuswald](bilder/kamakiri-lenker.jpg) | ![Display am Motorrad mit Drehzahl, Tempo, Gang, nächster Kurve und 36 Grad Schräglage](bilder/motorrad-display.jpg) |
+| **Kamakiri** aus der Fahrersicht | **Display** mit Schräglage und nächster Kurve |
 
 Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die linke greift beim Schalten sichtbar zum Schalthebel, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot. Das große Display in der Mitte zeigt, welche Musik du gerade auf deinem PC hörst, mit Titel und Cover. Das bleibt auf deinem PC und lässt sich in den Einstellungen abschalten. Abstand, Höhe, Neigung und Blickfeld der Kamera stellst du für innen und außen getrennt ein.
 
