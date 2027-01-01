@@ -301,7 +301,9 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Figur:** Mann oder Frau, mit Helmen, Masken, Kapuzen und Farben, die Kleidung mit echten Falten, Nähten und Stoffen. So sitzt sie auch am Steuer, hält das Lenkrad und schaut in die Kurve
 - **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
 
-Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
+Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen. Was sie bringen, zeigt der **Leistungsprüfstand** in der Garage: Dein Auto oder Motorrad dreht auf Rollen hoch, und du siehst PS, Drehmoment und die Kurve im Vergleich zum Zustand ab Werk.
+
+<p align="center"><img src="bilder/leistung-messen.jpg" alt="Shogun JX auf dem Prüfstand in der Garage, Flammen aus dem Auspuff, rechts die Leistungskurve mit 634 PS und dem Vergleich ab Werk" width="100%"></p>
 
 <p align="center"><img src="bilder/drift-designs.jpg" alt="Sechs Autos mit Drift-Designs in verschiedenen Farben" width="100%"></p>
 
