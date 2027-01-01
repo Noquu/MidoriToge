@@ -55,7 +55,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Frühlingsnacht** unter Kirschblüten | **Herbstnacht** unter rotem Ahorn |
 | ![Regenbogen über der nassen Bergstraße zwischen Blumenfeldern](bilder/regenbogen.jpg) | ![Mauer aus Feldsteinen an einer nassen Kurve vor einem roten Torii](bilder/steinmauer.jpg) |
 | **Regenbogen** im Nieselregen | **Steinmauern** am Hang |
-| ![Hachi in einer Sommerkurve unter grünen Bäumen, ihre Schatten liegen auf dem Asphalt](bilder/sommerkurve.jpg) | ![Hachi fährt bei Sonnenuntergang auf ein Dorf zu, darüber Heißluftballons](bilder/dorf-abend.jpg) |
+| ![Hachi auf einer Sommerstraße unter grünen Bäumen, links eine Steinmauer, vorn Lampions](bilder/sommerkurve.jpg) | ![Hachi fährt bei Sonnenuntergang auf ein Dorf zu, darüber Heißluftballons](bilder/dorf-abend.jpg) |
 | **Sommer** im Schatten der Bäume | **Abendsonne** über dem Dorf |
 
 <p align="center"><img src="bilder/abendglut.jpg" alt="Abendglut am Berg, Kirschbäume rahmen den Vulkan und das Dorf ein, darüber der Mond" width="100%"></p>
@@ -325,15 +325,17 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Motorraum:** Haube und Türen lassen sich öffnen. Darunter liegt ein richtiger Motor, bei den meisten Autos mit Ventildeckel, Ansaugung und Motorraum nach deinem Geschmack
 - **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop, auch der Rotary hat Klappscheinwerfer
 - **Räder:** 28 Felgen, sechs davon in glänzendem Chrom, dazu 17 Felgenfarben, bunte Bremssättel, Tieferlegung und Drift-Sturz
-- **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
+- **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben. Im Lack spiegeln sich Waldrand, Häuser, Himmel und Straße
 - **Kennzeichen:** für jedes Auto mit eigener Aufschrift bis sieben Zeichen und in acht Farben, auch deine Mitspieler sehen es
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe. Nach hartem Bremsen und langen Drifts glühen die Bremsscheiben durch die Felgen
-- **Figur:** Mann oder Frau, mit Helmen, Masken, Kapuzen und Farben, die Kleidung mit echten Falten, Nähten und Stoffen. So sitzt sie auch am Steuer, hält das Lenkrad und schaut in die Kurve
+- **Figur:** Mann oder Frau, mit Helmen samt Gebrauchsspuren, Masken, Kapuzen und Farben, die Kleidung mit echten Falten, Nähten und Stoffen. So sitzt sie auch am Steuer, hält das Lenkrad und schaut in die Kurve
 - **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
 
 Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen. Was sie bringen, zeigt der **Leistungsprüfstand** in der Garage: Dein Auto oder Motorrad dreht auf Rollen hoch, und du siehst PS, Drehmoment und die Kurve im Vergleich zum Zustand ab Werk.
 
 <p align="center"><img src="bilder/leistung-messen.jpg" alt="Shogun JX auf dem Prüfstand in der Garage, Flammen aus dem Auspuff, rechts die Leistungskurve mit 634 PS und dem Vergleich ab Werk" width="100%"></p>
+
+<p align="center"><img src="bilder/lack-spiegelung.jpg" alt="Blauer Sportwagen von der Seite auf der Bergstraße, im Lack spiegeln sich Himmel und Waldrand" width="100%"></p>
 
 <p align="center"><img src="bilder/drift-designs.jpg" alt="Sechs Autos mit Drift-Designs in verschiedenen Farben" width="100%"></p>
 

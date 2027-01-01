@@ -289,13 +289,18 @@ Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: nur die Form verwendet, Embleme, Schriftzüge und alle Bilder entfernt, Lackierung, Räder, Leuchten und Display neu gestaltet, Teile neu gruppiert, vereinfachte Fassung ergänzt.
 
 
+Köpfe (figur-kopf.webp, figur-kopf-n.webp, Teile in figur.bin), stark bearbeitet:
+- "Flight Helmet" von Gary Hsu (Microsoft, 2018), CC0, aus den glTF Sample Assets der Khronos Group
+- "SciFi Helmet" von Michael Pavlovic (2017), glTF von Norbert Nopper, CC0, aus den glTF Sample Assets der Khronos Group
+- Sturmhaube und Schutzbrille aus Microsoft Rocketbox, MIT (Text unten)
+
 Spielfiguren (modelle/figur.bin)
 Bearbeitung von "Spider Girl, Streetwear 3D Character" von vsevideovalera
 https://sketchfab.com/3d-models/spider-girl-streetwear-3d-character-1fb5577456334fd582e09fcab22c5e5d
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Änderungen: Maske, Augen, Muster und alle Zeichen entfernt, Kleidung in einzelne Teile getrennt und zu weiteren Kleidungsstücken umgebaut, eigene Helme, Masken und Zubehör ergänzt, Farben, Stoffe und Haltung neu, vereinfachte Fassungen ergänzt.
 
-Technikmaske und Kapuze "Schrottsammler" (modelle/figur.bin, modelle/figur.webp)
+Technikmaske und Kapuze "Schrottsammler" (modelle/figur.bin)
 Bearbeitung von "Tech Scavenger Hood" von Lagst
 https://sketchfab.com/3d-models/tech-scavenger-hood-e5c7706f40604a0aad36e366c400c67b
 Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
