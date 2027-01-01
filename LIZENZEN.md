@@ -128,12 +128,12 @@ SOFTWARE.
 ## Motoraufnahmen
 
 ```text
-Motoraufnahmen (motor-4.mp3, motor-6.mp3, motor-6s.mp3, motor-8.mp3)
+Motoraufnahmen (motor-4.mp3, motor-6.mp3, motor-6s.mp3, motor-8.mp3, motor-8f.mp3)
 Alle Quellen erlauben Bearbeiten, Verbreiten und Verkaufen. Lizenzen am 30.12.2026 auf den Seiten bei freesound.org geprüft.
 Bearbeitung: geschnitten, Drehzahl geglättet, zu Schleifen verlängert, Tonhöhe und Klangfarbe angepasst, gemischt.
 
 CC BY 4.0 (Namensnennung nötig), https://creativecommons.org/licenses/by/4.0/
-- "BMWM3_02.wav" von ikbenraar, https://freesound.org/people/ikbenraar/sounds/415275/ (motor-6s, bearbeitet)
+- "BMWM3_02.wav" von ikbenraar, https://freesound.org/people/ikbenraar/sounds/415275/ (motor-6s, motor-8f, bearbeitet)
 - "V8 Dodge RAM 1500 Engine Starting, Idling, then Driving" von sketchy.dog, https://freesound.org/people/sketchy.dog/sounds/760153/ (motor-8, bearbeitet)
 
 CC0 1.0 (gemeinfrei, Nennung freiwillig)
@@ -144,6 +144,7 @@ CC0 1.0 (gemeinfrei, Nennung freiwillig)
 - "DR0000_0011DynoRunUp1250HPChevV8engine.mp3" von Ears68, https://freesound.org/people/Ears68/sounds/177185/ (motor-8)
 
 Zugeschnittene Zwischenfassungen aus den öffentlichen Repositories tamasliptak/driftline (audio/CREDITS.md) und m-brtn/trailforge (assets/audio/CREDITS.md).
+- Dazu CC0 1.0: "Ferrari 360 Spider - engine sound" von PritzProductions, https://freesound.org/people/PritzProductions/sounds/241083/ (motor-8f), Zwischenfassung aus developerdoodles/slipstreet (CREDITS.md)
 ```
 
 ## Motorklang (Glasspack)
