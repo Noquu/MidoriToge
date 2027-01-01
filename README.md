@@ -59,8 +59,10 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Sommer** im Schatten der Bäume | **Abendsonne** über dem Dorf |
 | ![Hachi vor einem Hang mit grünen Teereihen, dahinter eine Betongalerie und der Fuji](bilder/teefeld.jpg) | ![Hachi von schräg hinten vor einem alten Haus mit Ziegeldach, dahinter Zedern](bilder/dorf-mittag.jpg) |
 | **Teefelder** über der Steinmauer | **Ziegeldächer** am Dorfrand |
+| ![Hachi fährt im Frühling unter einem roten Torii durch, dahinter Teefeld, Kirschbäume und gelbe Blumen](bilder/fruehling-torii.jpg) | ![Hachi an einem sonnigen Wintertag, rechts ein verschneiter Hang mit Zedern](bilder/winter-tag.jpg) |
+| **Torii** im Frühling | **Wintertag** mit klarem Himmel |
 
-<p align="center"><img src="bilder/abendglut.jpg" alt="Abendglut am Berg, Kirschbäume rahmen den Vulkan und das Dorf ein, darüber der Mond" width="100%"></p>
+<p align="center"><img src="bilder/abendsonne.jpg" alt="Goldene Abendsonne am Berg, Hachi zwischen Hortensien, darüber eine Seilbahn, dahinter der Fuji" width="100%"></p>
 
 <p align="center"><img src="bilder/galerie-drift.jpg" alt="Hachi driftet im Abendlicht auf eine Betongalerie zu, Rauch und Herbstlaub wirbeln auf, dahinter der Vulkan" width="100%"></p>
 
@@ -330,7 +332,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben. Im Lack spiegeln sich Waldrand, Häuser, Himmel und Straße
 - **Kennzeichen:** für jedes Auto mit eigener Aufschrift bis sieben Zeichen und in acht Farben, auch deine Mitspieler sehen es
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe. Nach hartem Bremsen und langen Drifts glühen die Bremsscheiben durch die Felgen
-- **Figur:** Mann oder Frau, mit Helmen samt Gebrauchsspuren, Masken, Kapuzen und Farben, die Kleidung mit echten Falten, Nähten und Stoffen. So sitzt sie auch am Steuer, hält das Lenkrad und schaut in die Kurve
+- **Figur:** Mann oder Frau, mit Helmen samt Gebrauchsspuren, Sturmhaube, Kapuzen und Farben, die Kleidung mit echten Falten, Nähten und Stoffen. So sitzt sie auch am Steuer, hält das Lenkrad und schaut in die Kurve
 - **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
 
 Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen. Was sie bringen, zeigt der **Leistungsprüfstand** in der Garage: Dein Auto oder Motorrad dreht auf Rollen hoch, und du siehst PS, Drehmoment und die Kurve im Vergleich zum Zustand ab Werk.
@@ -349,7 +351,7 @@ Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen. Was s
 
 <p align="center"><img src="bilder/figur.jpg" alt="Eigene Figur in der Garage mit weißem Helm, rot-weißer Kapuzenjacke und Jeans neben dem Hachi" width="100%"></p>
 
-<p align="center"><img src="bilder/fahrer.jpg" alt="Eigene Figur mit weißem Helm und roter Jacke am Steuer eines blauen Autos, dahinter eine Bushaltestelle" width="100%"></p>
+<p align="center"><img src="bilder/fahrer.jpg" alt="Eigene Figur mit weißem Helm und roter Jacke am Steuer eines blauen Autos, dahinter Hortensien und Bäume" width="100%"></p>
 
 <p align="center"><img src="bilder/motorraum.jpg" alt="Yoru Turbo in der Garage mit offener Haube, offenen Türen und rotem Ventildeckel, daneben die eigene Figur mit Helm" width="100%"></p>
 

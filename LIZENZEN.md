@@ -291,7 +291,6 @@ Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
 Köpfe (figur-kopf.webp, figur-kopf-n.webp, Teile in figur.bin), stark bearbeitet:
 - "Flight Helmet" von Gary Hsu (Microsoft, 2018), CC0, aus den glTF Sample Assets der Khronos Group
-- "SciFi Helmet" von Michael Pavlovic (2017), glTF von Norbert Nopper, CC0, aus den glTF Sample Assets der Khronos Group
 - Sturmhaube und Schutzbrille aus Microsoft Rocketbox, MIT (Text unten)
 
 Spielfiguren (modelle/figur.bin)
