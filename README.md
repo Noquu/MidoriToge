@@ -51,8 +51,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
 | ![Nachtfahrt durch ein rotes Torii, im Scheinwerferlicht blühen Kirschbäume](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
-| ![Kirschbäume und Lampions leuchten in der Nacht über der Straße](bilder/kirschtunnel-nacht.jpg) | ![Roter Ahorn unter Lampions in einer Herbstnacht](bilder/ahorn-nacht.jpg) |
-| **Frühlingsnacht** unter Kirschblüten | **Herbstnacht** unter rotem Ahorn |
+| ![Kirschbäume und Lampions leuchten in der Nacht über der Straße](bilder/kirschtunnel-nacht.jpg) | ![Hachi in einer Herbstnacht unter warmweißen Lampions, am Himmel Himmelslaternen](bilder/herbstnacht.jpg) |
+| **Frühlingsnacht** unter Kirschblüten | **Herbstnacht** unter Lampions |
 | ![Regenbogen über der nassen Bergstraße zwischen Blumenfeldern](bilder/regenbogen.jpg) | ![Mauer aus Feldsteinen an einer nassen Kurve vor einem roten Torii](bilder/steinmauer.jpg) |
 | **Regenbogen** im Nieselregen | **Steinmauern** am Hang |
 | ![Hachi auf einer Sommerstraße unter grünen Bäumen, links eine Steinmauer, vorn Lampions](bilder/sommerkurve.jpg) | ![Hachi fährt bei Sonnenuntergang auf ein Dorf zu, darüber Heißluftballons](bilder/dorf-abend.jpg) |
@@ -183,7 +183,7 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 <p align="center"><img src="bilder/skyline.jpg" alt="Skyline von Tokio am Tag, von der Hängebrücke aus gesehen, links das Riesenrad" width="100%"></p>
 
-<p align="center"><img src="bilder/tokio-tag.jpg" alt="Hachi auf der Stadtautobahn in Tokio am Tag, ringsum Hochhäuser mit bunten Schildern" width="100%"></p>
+<p align="center"><img src="bilder/tokio-tag.jpg" alt="Hachi auf der Stadtautobahn in Tokio am Tag, vorn die große Hängebrücke, dahinter Hochhäuser im Dunst" width="100%"></p>
 
 <p align="center"><img src="bilder/tokio-abend.jpg" alt="Tokio bei Sonnenuntergang mit hellen Fenstern, bunter Reklame und einer Leuchtwand mit Koi" width="100%"></p>
 
