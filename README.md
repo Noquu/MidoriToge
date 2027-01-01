@@ -309,6 +309,7 @@ Vom dezenten Straßenauto bis zum Kaido Racer mit Heckturm:
 - **Yoru Turbo:** auf Wunsch mit Klappscheinwerfern und Hardtop, auch der Rotary hat Klappscheinwerfer
 - **Räder:** 28 Felgen, sechs davon in glänzendem Chrom, dazu 17 Felgenfarben, bunte Bremssättel, Tieferlegung und Drift-Sturz
 - **Lack und Folie:** Metallic, Matt, Perleffekt und Chrom, dazu Folierungen von Kirschblüten bis zur großen Welle und vier Drift-Designs in 16 Farben
+- **Kennzeichen:** für jedes Auto mit eigener Aufschrift bis sieben Zeichen und in acht Farben, auch deine Mitspieler sehen es
 - **Effekte:** Auspuffflammen in sieben Farben oder als Regenbogen, farbiger Reifenrauch, Licht unter dem Auto, Scheinwerfer in deiner Farbe. Nach hartem Bremsen und langen Drifts glühen die Bremsscheiben durch die Felgen
 - **Figur:** Mann oder Frau, mit Helmen, Masken, Kapuzen und Farben, die Kleidung mit echten Falten, Nähten und Stoffen. So sitzt sie auch am Steuer, hält das Lenkrad und schaut in die Kurve
 - **Technik:** Motor, Bremsen, Reifen, Lenkung und Karosserie in mehreren Stufen, dazu zwei Klang-Kits für jedes Auto: Das **Ansaug-Kit** brüllt beim Gasgeben und heult beim Schalten, das **Flex-Kit** knallt aus dem offenen Auspuff, im Tunnel richtig laut
