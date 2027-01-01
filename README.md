@@ -9,7 +9,7 @@
 **Midori Tōge** (緑峠, „grüner Bergpass“) ist ein Driftspiel für Windows. Die Straße führt endlos den Berg hinunter, durch Wälder, Dörfer und Torii. Wer quer fährt, sammelt **DP**, die DriftPoints. Damit kaufst du neue Autos, tunst sie und machst aus einem Holzschuppen eine Halle voller Neon. Wer in die Leitplanke fährt, sieht das seinem Auto auch an.
 
 <p align="center">
-  <a href="#berg-autobahn-parkhaus-hafen">Strecken</a> ·
+  <a href="#berg-autobahn-parkhaus-hafen-rennstrecke">Strecken</a> ·
   <a href="#対決-rivalen-und-aufträge">Rivalen</a> ·
   <a href="#autos">Autos</a> ·
   <a href="#tuning">Tuning</a> ·
@@ -19,7 +19,7 @@
   <a href="#updates">Updates</a>
 </p>
 
-## Berg, Autobahn, Parkhaus, Hafen
+## Berg, Autobahn, Parkhaus, Hafen, Rennstrecke
 
 Im Kassettenregal suchst du aus, wohin es geht. Jede Strecke hat ihr eigenes Titelbild, auf der Rückseite stellst du Wetter, Tageszeit und Verkehr ein.
 
@@ -246,6 +246,17 @@ Drifte am Tag, im Abendrot oder bei Nacht zwischen Kränen, Containern und einem
 
 <p align="center"><img src="bilder/hafen-feuerwerk.jpg" alt="Neujahrsfeuerwerk am Hafen, die bunten Funken spiegeln sich auf dem nassen Kai" width="100%"></p>
 
+### 競走 Rennen
+
+Auf dem **Midori Ring** zählt nicht der Winkel, sondern der Platz. 2,7 Kilometer, 14 Kurven, ein Torii als Starttor, dazu Boxen, volle Tribünen und Flutlicht, zu jeder Tages- und Jahreszeit, auch bei Regen und Schnee. Die Ampel geht aus, und du fährst gegen drei, fünf oder sieben Gegner, auf Leicht, Mittel oder Schwer und über zwei bis acht Runden. Für jede Runde gibt es DP, je besser der Platz, desto mehr, und dein Rundenrekord bleibt stehen. In der Lobby fahrt ihr das Rennen gegeneinander, der Sieger startet beim nächsten Mal hinten.
+
+<p align="center"><img src="bilder/ring-start.jpg" alt="Startaufstellung auf dem Midori Ring, bunte getunte Autos vor einer vollen Tribüne mit Lampions" width="100%"></p>
+
+| | |
+|:-:|:-:|
+| ![Hachi auf dem Midori Ring mit Flamme aus dem Auspuff, vor ihm die Gegner, am Rand Platzierung und Streckenkarte](bilder/ring-strecke.jpg) | ![Rennen im Regen aus dem Cockpit, vorn ein rotes und ein blaues Auto](bilder/ring-regen.jpg) |
+| **Aufholjagd** von Platz sechs | **Regenrennen** aus dem Cockpit |
+
 ### 映画 Kinomodus
 
 Zurücklehnen und zuschauen: Das Auto driftet von allein den Berg hinunter, du schaust dich um und sammelst dabei 30.000 DP pro Stunde, auch wenn das Fenster minimiert ist.
@@ -390,7 +401,7 @@ Driften ist leicht zu lernen, aber der Berg verzeiht nicht alles. Blech verbeult
 
 ## Mit Freunden cruisen
 
-Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften oder euch beim **Carmeet** treffen. In Tokio kann der Host Street Racer einschalten. Am Hafen und im Carmeet stellt der Host auch die Tageszeit ein. Am Berg fahrt ihr mit <kbd>X</kbd> auch im **Tandem**: Der Vordere führt, der Hintere hängt sich dicht dran, das Spiel lenkt für ihn, und beide sammeln DP. Wer es wissen will, fordert mit <kbd>B</kbd> einen Freund zum **Drift-Duell** heraus: Ihr wählt den Einsatz bis 50.000 DP und eine Strecke von ein bis drei Kilometern, und wer im Ziel mehr Driftpunkte hat, bekommt die DP des anderen. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ohne Runden, ohne Rangliste und ohne Konto. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
+Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen, in **Tokio Traffic** durch denselben Verkehr fahren, am **Hafen** driften, auf dem **Midori Ring** ein Rennen fahren oder euch beim **Carmeet** treffen. Dafür brauchen alle dieselbe aktuelle Version, der Launcher lädt sie beim Start. In Tokio kann der Host Street Racer einschalten. Am Hafen und im Carmeet stellt der Host auch die Tageszeit ein. Am Berg fahrt ihr mit <kbd>X</kbd> auch im **Tandem**: Der Vordere führt, der Hintere hängt sich dicht dran, das Spiel lenkt für ihn, und beide sammeln DP. Wer es wissen will, fordert mit <kbd>B</kbd> einen Freund zum **Drift-Duell** heraus: Ihr wählt den Einsatz bis 50.000 DP und eine Strecke von ein bis drei Kilometern, und wer im Ziel mehr Driftpunkte hat, bekommt die DP des anderen. Ob ihr euch gegenseitig crashen könnt, entscheidet der Host. Ein Konto brauchst du nicht. Jeder steigt ein und aus, wann er will, und kann zwischendurch in die Garage. Eure PCs verbinden sich direkt, deshalb können Mitfahrer deine IP-Adresse sehen. Lade nur Leute ein, denen du vertraust. Deinen Spitznamen für die anderen gibst du im Launcher ein.
 
 <p align="center"><img src="bilder/lobby.jpg" alt="Lobby mit den Autos von zwei Freunden" width="100%"></p>
 
