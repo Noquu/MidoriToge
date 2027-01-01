@@ -177,7 +177,7 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 
 ### 駐車場 Carmeet
 
-Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im Abendrot. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen und siehst sie neben dir lenken. Auf dem Dach läuft ein Leistungsprüfstand mit Auspuffflammen und einer Tafel, die Leistung und Drehmoment zeigt. Danach driftest du über die runden Rampen wieder hinunter.
+Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im Abendrot. Steig mit <kbd>C</kbd> aus, lauf herum und sieh dir die Autos aus der Nähe an, allein oder mit Freunden. Bei Freunden kannst du auch als Beifahrer einsteigen und siehst sie neben dir lenken. Auf dem Dach läuft ein Leistungsprüfstand mit Auspuffflammen und einer Tafel, die Leistung und Drehmoment zeigt, und am Ramen-Imbisswagen stehen Gäste unter Lampions. Danach driftest du über die runden Rampen wieder hinunter.
 
 <p align="center"><img src="bilder/mitfahren.jpg" alt="Blick vom Beifahrersitz im Parkhaus, daneben lenkt ein Freund mit weißem Helm und roter Jacke" width="100%"></p>
 
@@ -189,6 +189,8 @@ Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im A
 | **Runde Rampen** zum Driften | **Das Dach** mit Blick über die Stadt |
 | ![Auto auf dem Leistungsprüfstand, eine Flamme schlägt aus dem Auspuff, ringsum jubeln Zuschauer](bilder/pruefstand.jpg) | ![Leuchttafel mit Leistungskurve und 535 PS, davor zwei Zuschauer](bilder/pruefstand-tafel.jpg) |
 | **Leistungsprüfstand** auf dem Dach | **Tafel** mit Leistungskurve |
+| ![Ramen-Imbisswagen mit roten Lampions auf dem Parkhausdach bei Nacht, daneben getunte Autos](bilder/carmeet-ramen.jpg) | ![Gäste vor der beleuchteten Theke des Ramen-Wagens, darüber eine Lichterkette](bilder/carmeet-ramen-nah.jpg) |
+| **Ramen-Imbiss** auf dem Dach | **Gäste** unter Lampions |
 
 <p align="center"><img src="bilder/carmeet-abend.jpg" alt="Dach des Parkhauses im Abendrot mit getunten Autos, Leuten und einer leuchtenden Schrift" width="100%"></p>
 
