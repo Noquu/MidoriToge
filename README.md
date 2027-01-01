@@ -303,6 +303,11 @@ Gekaufte Teile kannst du jederzeit ausbauen und kostenlos wieder einbauen.
 
 | | |
 |:-:|:-:|
+| ![Roter Tsubame mit offener Fahrertür und offener Haube, am Steuer die eigene Figur mit Schutzhelm](bilder/tuer-fahrer.jpg) | ![Roter Tsubame mit offener Beifahrertür, innen Armaturenbrett, Navi und Schalthebel](bilder/tuer-beifahrer.jpg) |
+| **Fahrertür** offen, die Figur am Steuer | **Innenraum** mit Navi, Instrumenten und Schalthebel |
+
+| | |
+|:-:|:-:|
 | ![Roter Yoru Turbo mit ausgeklappten Scheinwerfern im Parkhaus](bilder/klappscheinwerfer.jpg) | ![Roter Yoru Turbo von hinten mit Hardtop und dunklen Scheiben](bilder/hardtop.jpg) |
 | **Klappscheinwerfer** | **Hardtop** und Scheibentönung |
 
