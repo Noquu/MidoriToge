@@ -192,7 +192,7 @@ Ein Parkhaus in Tokio mit über 100 Autos und vielen Leuten, bei Nacht oder im A
 
 ### 港 Hafen
 
-Drifte am Tag, im Abendrot oder bei Nacht zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers steht die Skyline, die abends im Abendrot glüht und nachts leuchtet. Fähre, Frachter und Schlepper ziehen vorbei, in der Bucht dreht sich der Lichtstrahl eines Leuchtturms, am Kai fliegen Möwen vor dem Auto auf, die Krane arbeiten, und zwischen den Containern sind Hafenarbeiter und ein Gabelstapler unterwegs. Durch die offenen Tore siehst du in die Lagerhalle mit ihren vollen Hochregalen. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Jeder hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht.
+Drifte am Tag, im Abendrot oder bei Nacht zwischen Kränen, Containern und einem Frachtschiff, auf der anderen Seite des Wassers steht die Skyline, die abends im Abendrot glüht und nachts leuchtet. Fähre, Frachter und Schlepper ziehen vorbei, in der Bucht dreht sich der Lichtstrahl eines Leuchtturms, am Kai fliegen Möwen vor dem Auto auf, die Krane arbeiten, und zwischen den Containern sind Hafenarbeiter und ein Gabelstapler unterwegs, am Kai stehen große Sattelzüge. Durch die offenen Tore siehst du in die Lagerhalle mit ihren vollen Hochregalen. Vier Kurse führen durch leuchtende Driftzonen: Hafenrunde, Donutrunde, Kaimeile und Außenrunde. Jeder hat seine eigene Bestzeit und Medaillen, und deine beste Fahrt fährt als **Geisterauto** mit. Zwischendurch steigst du aus und siehst dir die Autos am Kai an. Auf Wunsch ist der Boden nass und spiegelt das ganze Neonlicht.
 
 <p align="center"><img src="bilder/hafen-neon.jpg" alt="Nasser Kai bei Nacht, unter dem roten Kran stehen getunte Autos und Leute vor einer Neonschrift" width="100%"></p>
 
@@ -202,6 +202,8 @@ Drifte am Tag, im Abendrot oder bei Nacht zwischen Kränen, Containern und einem
 |:-:|:-:|
 | ![Rotes Auto von hinten am sonnigen Kai, links das beladene Containerschiff, darüber rote und blaue Krane](bilder/hafen-tag.jpg) | ![Zwei Hafenarbeiter mit Schutzhelm und Warnweste am Kai, dahinter das Containerschiff](bilder/hafenarbeiter.jpg) |
 | **Tag** am Kai | **Hafenarbeiter** bei der Pause |
+| ![Blaugrüner Sattelzug mit rotem Container unter einem blauen Kran, dahinter Schiff und Fuji](bilder/sattelzug-tag.jpg) | ![Weißer Sattelzug mit rotem Container im Abendlicht vor einer Wand aus bunten Containern](bilder/sattelzug-abend.jpg) |
+| **Sattelzug** unter dem Kran | **Abend** zwischen den Containern |
 
 <p align="center"><img src="bilder/hafen-abend.jpg" alt="Gelber Sportwagen driftet im Abendrot am Hafen, dahinter jubelnde Zuschauer und das Riesenrad" width="100%"></p>
 
