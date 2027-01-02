@@ -326,7 +326,7 @@ Du startest mit dem **Hachi** und dem **Kei Tora**. 15 weitere Autos verdienst d
 
 Mit <kbd>V</kbd> setzt du dich ans Steuer und siehst dich mit gehaltener rechter Maustaste im Innenraum um. Die Hände lenken mit, die linke greift beim Schalten sichtbar zum Schalthebel, die Spiegel zeigen, was hinter dir passiert, und bei Regen räumen die Wischer die Scheibe frei. Ein Navi auf dem Armaturenbrett kündigt die nächste Kurve mit dem passenden Tempo an, am Spiegel baumelt ein Glücksbringer, und nachts leuchten die Instrumente rot. Das große Display in der Mitte zeigt, welche Musik du gerade auf deinem PC hörst, mit Titel und Cover. Das bleibt auf deinem PC und lässt sich in den Einstellungen abschalten. Abstand, Höhe, Neigung und Blickfeld der Kamera stellst du für innen und außen getrennt ein.
 
-<p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz am Bergpass, das Navi zeigt die nächste Kurve und das Display die laufende Musik" width="100%"></p>
+<p align="center"><img src="bilder/cockpit.jpg" alt="Blick vom Fahrersitz am Bergpass im Herbst, das Navi zeigt die nächste Kurve, rechts Dampf und der Fuji" width="100%"></p>
 
 <p align="center"><img src="bilder/cockpit-nacht.jpg" alt="Fahrersicht bei Nacht in Tokio, rot beleuchtete Instrumente und das Display mit der laufenden Musik" width="100%"></p>
 
