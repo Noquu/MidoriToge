@@ -84,8 +84,8 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Fuchsschrein** mit Torii-Gasse | **Automatenecke** mit alter Telefonzelle |
 | ![Hachi fährt durch eine Galerie, rechts rote Holzstützen mit gelben Papierlaternen](bilder/galerie-laternen.jpg) | ![Galerie mit dunklen Holzbalken, zwischen den Stützen ein altes Dorfhaus](bilder/galerie-holz.jpg) |
 | **Galerie** mit Papierlaternen | **Galerie** mit dunklen Holzbalken |
-| ![Hachi zwischen rosa Hortensien, darüber eine Seilbahn, dahinter Heißluftballons und im Dunst der Fuji](bilder/fuji-sommer.jpg) | ![Hachi vor einem Hang voller violetter, gelber und rosa Blumen, links ein Dorf mit Strohdachhaus](bilder/blumenhang.jpg) |
-| **Fuji** und Seilbahn im Sommer | **Blumenhang** hinter dem Dorf |
+| ![Hachi zwischen rosa Hortensien, darüber eine Seilbahn, dahinter Heißluftballons und im Dunst der Fuji](bilder/fuji-sommer.jpg) | ![Hachi im Frühling vor einem Hang mit rosa und blauen Blumen, darüber Karpfenfahnen und Lampions](bilder/blumenhang.jpg) |
+| **Fuji** und Seilbahn im Sommer | **Blumenhang** im Frühling |
 | ![Hachi fährt auf eine Wassermühle mit Reetdach zu, daneben weißes Blütengras, dahinter Seilbahn und Fuji](bilder/wassermuehle.jpg) | ![Wassermühle im roten Abendlicht, dahinter der Fuji](bilder/wassermuehle-abend.jpg) |
 | **Wassermühle** in der Kurve | **Abendrot** hinter der Mühle |
 | ![Hachi im Herbst vor einem Dorf mit Strohdachhaus, am Himmel drei Heißluftballons](bilder/ballons-herbst.jpg) | ![Leuchtende Heißluftballons in der Dämmerung über dem Birkenwald und dem Fuji](bilder/ballons-abend.jpg) |
