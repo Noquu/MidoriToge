@@ -37,7 +37,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Schreintreppe** unter roten Toren | **Badehaus** am Straßenrand |
 | ![Teehaus mit Strohdach und rotem Schirm am Waldrand](bilder/teehaus-sommer.jpg) | ![Teehaus bei Nacht, warmes Licht fällt auf die Straße](bilder/teehaus-nacht.jpg) |
 | **Teehaus** mit Strohdach | **Nachts** leuchtet es warm auf die Straße |
-| ![Sommertag am Berg, rosa Hortensien über einer Steinmauer, dahinter der Bambuswald](bilder/bambuswald.jpg) | ![Hachi an einem Herbsttag unter Lampions, vorn ein Zug auf der roten Eisenbahnbrücke, dahinter der See](bilder/herbst.jpg) |
+| ![Hachi in einer Kurve durch den dichten Bambuswald, Sonnenflecken und Kirschblüten auf der Straße](bilder/bambuswald.jpg) | ![Hachi an einem Herbsttag unter Lampions, vorn ein Zug auf der roten Eisenbahnbrücke, dahinter der See](bilder/herbst.jpg) |
 | **Hortensien** vor dem Bambuswald | **Herbst**, Ahornblätter wirbeln durch die Luft |
 | ![Weiße Burg hinter blühenden Kirschbäumen, daneben der Vulkan](bilder/burg.jpg) | ![Burg auf einem verschneiten Hügel im Abendlicht](bilder/burg-winter.jpg) |
 | **Burg** über dem Tal | **Winterabend** auf dem Burghügel |
