@@ -59,7 +59,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Sommer** im Schatten der Bäume | **Abendsonne** über dem Dorf |
 | ![Hachi vor einem Hang mit grünen Teereihen, dahinter eine Betongalerie und der Fuji](bilder/teefeld.jpg) | ![Hachi von schräg hinten vor einem alten Haus mit Ziegeldach, dahinter Zedern](bilder/dorf-mittag.jpg) |
 | **Teefelder** über der Steinmauer | **Ziegeldächer** am Dorfrand |
-| ![Hachi fährt im Frühling unter einem roten Torii durch, dahinter Teefeld, Kirschbäume und gelbe Blumen](bilder/fruehling-torii.jpg) | ![Hachi an einem sonnigen Wintertag zwischen verschneiten Birken und Felsen, am Himmel Heißluftballons](bilder/winter-tag.jpg) |
+| ![Hachi fährt im Frühling auf ein großes rotes Torii zu, links rosa Kirschbäume, am Rand Steinlaternen](bilder/fruehling-torii.jpg) | ![Hachi an einem sonnigen Wintertag zwischen verschneiten Birken und Felsen, am Himmel Heißluftballons](bilder/winter-tag.jpg) |
 | **Torii** im Frühling | **Wintertag** mit klarem Himmel |
 
 <p align="center"><img src="bilder/abendsonne.jpg" alt="Goldene Abendsonne am Berg, Hachi zwischen Hortensien, darüber eine Seilbahn, dahinter der Fuji" width="100%"></p>
