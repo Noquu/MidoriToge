@@ -49,7 +49,7 @@ Keine Runde gleicht der anderen, der Berg hört nie auf. Unterwegs wechselt er s
 | **Buddha-Statue** über dem Tal | **Nachts** wird sie angestrahlt |
 | ![Lampions über der Straße vor der roten Brücke](bilder/lampions.jpg) | ![Verschneiter Berg im Winter](bilder/winter.jpg) |
 | **Lampions** vor der roten Bogenbrücke | **Vier Jahreszeiten**, im Winter mit Schnee |
-| ![Nachtfahrt durch ein rotes Torii, im Scheinwerferlicht blühen Kirschbäume](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
+| ![Hachi in einer Sternennacht vor einem großen roten Torii, das im Scheinwerferlicht leuchtet](bilder/nacht.jpg) | ![Drift im Regen](bilder/drift-regen.jpg) |
 | **Nachts** siehst du nur, was deine Scheinwerfer treffen | **Regen** macht die Straße zum Spiegel |
 | ![Kirschbäume und Lampions leuchten in der Nacht über der Straße](bilder/kirschtunnel-nacht.jpg) | ![Hachi in einer Herbstnacht unter warmweißen Lampions, am Himmel Himmelslaternen](bilder/herbstnacht.jpg) |
 | **Frühlingsnacht** unter Kirschblüten | **Herbstnacht** unter Lampions |
