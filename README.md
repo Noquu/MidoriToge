@@ -154,7 +154,7 @@ Eine endlose Stadtautobahn durch Neonviertel, Tunnel und über die große Hänge
 | **Dekotora**, der geschmückte Lastwagen | **Verfolgung** auf der Brücke |
 | ![Schwarzer Van mit Riesenflügel, hohen Auspuffrohren und pinken Leuchtleisten in einer Neonstraße](bilder/vanning.jpg) | ![Weißer Handwerker-Van mit Leitkegeln und Rohren auf dem Dach](bilder/handwerker-van.jpg) |
 | **Vanning**, umgebaute Vans | **Handwerker** auf dem Heimweg |
-| ![Fahrt auf die beleuchtete Hängebrücke, links das bunte Riesenrad](bilder/bruecke-nacht.jpg) | ![Tunnelportal in Tokio mit Warntafeln und grünen Pfeilen über den Spuren](bilder/tunnelportal.jpg) |
+| ![Hachi auf der beleuchteten Hängebrücke, links das bunte Riesenrad, rechts ein Fuji aus Drohnen](bilder/bruecke-nacht.jpg) | ![Tunnelportal in Tokio mit Warntafeln und grünen Pfeilen über den Spuren](bilder/tunnelportal.jpg) |
 | **Hängebrücke** im Licht der Nacht | **Tunnel** mit eigenem Portal |
 | ![Neonstraße in Tokio bei Nacht, pinker Schein liegt auf dem Auto, daneben eine Leuchtwand mit Koi](bilder/neonschein.jpg) | ![Fahrt durch einen golden beleuchteten Tunnel, die Lampen spiegeln sich auf der Straße](bilder/goldener-tunnel.jpg) |
 | **Neonschein** auf dem Lack | **Goldener Tunnel** mit warmem Licht |
