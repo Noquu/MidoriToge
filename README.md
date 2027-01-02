@@ -448,7 +448,12 @@ Lobby öffnen, Einladung per Chat verschicken, zusammen den Berg hinunterrollen,
 
 Die Tasten am Controller kannst du in den Einstellungen unter **Controller** ändern.
 
-Gehst du vor einer Kurve vom Gas oder bremst, wandert das Gewicht nach vorn und das Auto lenkt enger ein.
+Gehst du vor einer Kurve vom Gas oder bremst, wandert das Gewicht nach vorn und das Auto lenkt enger ein. In Senken hat es mehr Halt, über Kuppen wird es leicht, und wer hart bremst, verliert Seitenhalt.
+
+| | |
+|:-:|:-:|
+| ![Hachi driftet am Tag durch eine Kurve, dichter Reifenrauch und eine Flamme aus dem Auspuff](bilder/drift-tag.jpg) | ![Drift in einer Sternennacht, die Rückleuchten färben den Reifenrauch rot](bilder/drift-nacht.jpg) |
+| **Quer** durch die Kurve | **Nachts** leuchtet der Rauch |
 
 ## Updates
 
